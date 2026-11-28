@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-label="Cobb-Douglas Production Function">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="60%" stop-color="#0c0f15"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f59b" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#ffb84d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00f59b" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="676" height="216" rx="18" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="20" y="14" width="120" height="22" rx="11" fill="#00f59b" fill-opacity="0.12" stroke="#00f59b" stroke-opacity="0.4"/>
+  <text x="80" y="29" text-anchor="middle" fill="#00f59b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">UNIT III · PRODUCTION</text>
+  <text x="154" y="29" fill="#e6ecf2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">Cobb-Douglas Production Function</text>
+  <line x1="20" y1="45" x2="660" y2="45" stroke="url(#sheen)" stroke-width="1"/>
+  
+    <text x="120" y="118" fill="#00f59b" font-family="ui-monospace, monospace" font-size="26" font-weight="700">Q</text>
+    <text x="155" y="118" fill="#ffb84d" font-family="system-ui, sans-serif" font-size="25" font-weight="700">=</text>
+    <text x="190" y="118" fill="#f3f6fa" font-family="ui-monospace, monospace" font-size="26" font-weight="700">A · L</text>
+    <text x="271" y="102" fill="#00f59b" font-family="ui-monospace, monospace" font-size="16" font-weight="700">α</text>
+    <text x="292" y="118" fill="#f3f6fa" font-family="ui-monospace, monospace" font-size="26" font-weight="700">· K</text>
+    <text x="342" y="102" fill="#ffb84d" font-family="ui-monospace, monospace" font-size="16" font-weight="700">β</text>
+    <rect x="405" y="76" width="240" height="72" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="422" y="100" fill="#00f59b" font-family="system-ui, sans-serif" font-size="13" font-weight="700">α + β = 1 → Constant Returns</text>
+    <text x="422" y="120" fill="#ffb84d" font-family="system-ui, sans-serif" font-size="13" font-weight="700">α + β &gt; 1 → Increasing Returns</text>
+    <text x="422" y="140" fill="#dce3ea" font-family="system-ui, sans-serif" font-size="13" font-weight="600">α + β &lt; 1 → Decreasing Returns</text>
+    
+  <line x1="20" y1="182" x2="660" y2="182" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="24" y="204" fill="#9aa6b4" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.5">Q: Output · A: Total Factor Productivity · L: Labour · K: Capital · α, β: Output Elasticities</text>
+</svg>

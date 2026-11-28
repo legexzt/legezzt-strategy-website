@@ -87,6 +87,7 @@ AWS Bedrock — Kimi K3 model integrated into the site (plan to be given separat
 - AWS shape (S3+CloudFront vs Amplify; EC2 vs RDS) — AGY proposes in Phase 4.
 - Bedrock Kimi K3 integration plan — user will give it before Phase 5.
 - Drive upload of all source papers (Main vs Backlog folders) — queued, runs alongside the build.
+- **GitHub repo (created 29 Nov 2026 ~01:44 IST, public): https://github.com/legexzt/legezzt-strategy-website — first push `b72577e` (scaffold + data + blueprint). Push again after each phase so future changes stay versioned. gh authed as legexzt (HTTPS).**
 - **ChatGPT blueprint from the user (coming):** the user will share a ChatGPT-made blueprint of how the site should look / what it should contain. When it arrives, merge it into this blueprint and brief AGY on the changes before the next phase.
 
 ## 10. UPDATE — 29 Nov 2026, 01:38 IST (user's voice note)
