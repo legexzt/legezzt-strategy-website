@@ -1,0 +1,2868 @@
+{
+ "subject": "AI",
+ "subject_full": "Artificial Intelligence",
+ "exam": "Wed 9 Dec 2026, 10:00 AM-1:00 PM",
+ "method": "Grouped by topic across Lords LR21 papers (2023-2025). HIGH: 2-3 years AND in imp/model paper. MEDIUM: 1 year + in imp, or 2 years without imp. LOW: 1 year only, or imp only. NEW = never asked before but in imp (counted under LOW with is_new=true).",
+ "honest_limits": [
+  "Dec 2026 is the FIRST LR24 V-sem SEE, so no 3-year LR24 V-sem pattern exists.",
+  "This prediction uses LR21 papers where AI sat in other semesters (IV, V, VI).",
+  "AI base: V-sem papers Feb 2024 (CSD), Aug 2024 (CSD), 2025 (CSD) + VI-sem 2024/2025 + PE-II 2025.",
+  "Pattern-based prediction, NOT a guarantee."
+ ],
+ "papers": [
+  {
+   "id": "P1",
+   "file": "2023_IV_AI_Final_42b468ef.pdf",
+   "year": 2023,
+   "semester": "IV",
+   "department": "AIML + CSM",
+   "course_code": "U21CM402",
+   "exam": "B.E IV-SEM SEE (Regular) Aug-2023",
+   "date": "11/08/2023",
+   "question_count": 18
+  },
+  {
+   "id": "P2",
+   "file": "2024_Aug._2024_VI_CSE_Artificial_Intelligence_LR21_5d397716.pdf",
+   "year": 2024,
+   "semester": "VI",
+   "department": "CSE",
+   "course_code": "U21CS605",
+   "exam": "B.E VI-SEM SEE (Regular) Aug/Sept-2024",
+   "date": "24-08-2024",
+   "question_count": 16
+  },
+  {
+   "id": "P3",
+   "file": "2024_Aug._2024_VI_IT_AIIT_6f3db51e.pdf",
+   "year": 2024,
+   "semester": "VI",
+   "department": "IT",
+   "course_code": "U21IT601",
+   "exam": "B.E VI-SEM SEE (Regular) Aug/Sept-2024",
+   "date": "20-08-2024",
+   "question_count": 16
+  },
+  {
+   "id": "P4",
+   "file": "2024_Aug_2024_V_CSD_AI_CSD_67815aab.pdf",
+   "year": 2024,
+   "semester": "V",
+   "department": "CSD",
+   "course_code": "U21CD501",
+   "exam": "B.E V-SEM SEE (Backlog) Aug/Sept-2024",
+   "date": "03-09-2024",
+   "question_count": 16
+  },
+  {
+   "id": "P5",
+   "file": "2024_Feb2024_V_CSD_Artificial_Intelligence_LR21_fb182884.pdf",
+   "year": 2024,
+   "semester": "V",
+   "department": "CSD",
+   "course_code": "U21CD501",
+   "exam": "B.E V-SEM SEE (Regular) Feb-2024",
+   "date": "20/02/2024",
+   "question_count": 15
+  },
+  {
+   "id": "P6",
+   "file": "2025_FEB_2025_VI_ARTIFICIAL_INTELLIGENCE_583e7d3e.pdf",
+   "year": 2025,
+   "semester": "VI",
+   "department": "IT",
+   "course_code": "U21IT601",
+   "exam": "B.E VI-SEM SEE (Backlog) Jan/Feb-2025",
+   "date": "04-02-2025",
+   "question_count": 18
+  },
+  {
+   "id": "P7",
+   "file": "2025_FEB_2025_VI_ARTIFICIAL_INTELLIGENCE_PE-II_f1948232.pdf",
+   "year": 2025,
+   "semester": "VI",
+   "department": "CSE (PE-II)",
+   "course_code": "U21CS605",
+   "exam": "B.E VI-SEM SEE (Backlog) Jan/Feb-2025",
+   "date": "08-02-2025",
+   "question_count": 16
+  },
+  {
+   "id": "P8",
+   "file": "2025_IV_CSE_ALLIED_ARTIFICIAL_INTELLIGENCE_CSM_AIML_caa0637c.pdf",
+   "year": 2025,
+   "semester": "IV",
+   "department": "CSM & AIML",
+   "course_code": "U21CM402",
+   "exam": "B.E IV-SEM SEE (Backlog) Jan/Feb-2025",
+   "date": "06-02-2025",
+   "question_count": 18
+  },
+  {
+   "id": "P9",
+   "file": "2025_V_CSD_Artificial_Intelligence_7a0b3fee.pdf",
+   "year": 2025,
+   "semester": "V",
+   "department": "CSD",
+   "course_code": "U21CD501",
+   "exam": "B.E V-SEM SEE (Main & Backlog) Jan/Feb-2025",
+   "date": "28-01-2025",
+   "question_count": 18
+  }
+ ],
+ "blocked": [
+  {
+   "file": "2024_Aug_2024_IV_CSM_AIML_Artificial_Intelligence_212_0e876a94.pdf",
+   "year": 2024,
+   "sem": "IV",
+   "dept": "CSM/AIML",
+   "reason": "Image-only scan, no text layer (pdftotext returns 1 byte); pdfimages confirms scanned JPEG/CCITT images. Not used; questions NOT guessed."
+  },
+  {
+   "file": "2024_Aug_2024_IV_CSM_AIML_Artificial_Intelligence_LR211_63c3f764.pdf",
+   "year": 2024,
+   "sem": "IV",
+   "dept": "CSM/AIML",
+   "reason": "Image-only scan, no text layer (pdftotext returns 1 byte). Near-duplicate name of the file above; content could not be compared without OCR, so NOT deduped by content — both excluded."
+  },
+  {
+   "file": "combined_packets/2024_Aug_2024_IV_OSAI_OR_MIII_forcsd-2_e62693e3.pdf",
+   "year": 2024,
+   "sem": "IV",
+   "dept": "CSD (combined packet)",
+   "reason": "Supporting evidence only; image-only scan, no text layer. Its AI questions could not be read, so none are used."
+  }
+ ],
+ "questions": [
+  {
+   "paper": "P1",
+   "qno": "1a",
+   "text": "What is Intelligence in AI?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1b",
+   "text": "Differentiate between Uninformed and Informed Search Technique.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1c",
+   "text": "What do you mean by atomic sentence and complex sentence?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1d",
+   "text": "Define the property of coordination?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1e",
+   "text": "List out various applications of Software Agent?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1f",
+   "text": "Write about Searching with Partial Observation.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "2a",
+   "text": "Differentiate Between Simple Agent and AI Agent.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "2b",
+   "text": "What Comprises to Artificial Intelligence? Explain",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "3a",
+   "text": "Discuss about A* Algorithm with an Example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "3b",
+   "text": "What is reasoning? Explain Types of Reasoning.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "4a",
+   "text": "Convert the following sentences in F.O.L (First Order Logic): (i) John likes all kind of food (ii) Apple and vegetable are food (iii) Anything anyone eats and not killed is food (iv) Anil eats peanuts and still alive (v) Harry eats everything that Anil eats (vi) John likes Peanuts",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "4b",
+   "text": "Explain the different techniques of knowledge representation.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "5a",
+   "text": "Create and design the architecture on intelligence agent with an example?",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "5b",
+   "text": "Narrate argumentation among agents in details?",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "6a",
+   "text": "Explain how to translate text from one natural language (the source) to another (the target) with example?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "6b",
+   "text": "What is planning and moving? Explain with example?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "7a",
+   "text": "Explain Alpha-Beta Pruning Algorithm with a suitable Example",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "7b",
+   "text": "Discuss about Genetic Algorithm.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1a",
+   "text": "Discuss the application of AI.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1b",
+   "text": "Explain about the breadth first search.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1c",
+   "text": "Explain about the first logic order.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1d",
+   "text": "Define Expert Systems and state few of its Examples?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1e",
+   "text": "Explain about speech recognition.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1f",
+   "text": "Discuss about alpha-beta pruning.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "2a",
+   "text": "Explain in detail about the structure of agents.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "2b",
+   "text": "List out the problems in AI",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "3a",
+   "text": "Explain A* Algorithm and apply to given problem (graph: most cost-effective path from start state A to final state J)",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "3b",
+   "text": "Explain Minimax search Algorithm in detail with an Example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "4a",
+   "text": "Describe Belief Network & Inference in Bayesian Network.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "4b",
+   "text": "Differentiate Propositional logic & Predicate Logic",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "5",
+   "text": "Discuss about the phases in building expert System in detail, with an example.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "6a",
+   "text": "Differentiate NLP & Speech Recognition in AI.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "6b",
+   "text": "Write about Reinforcement Learning with Examples.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "7",
+   "text": "Differentiate BFS & DFS in detail with example.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1a",
+   "text": "Define artificial intelligence. Mention the applications of AI.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1b",
+   "text": "List the heuristics and exhaustive search techniques",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1c",
+   "text": "Use preposition resolution refutation method to prove that (C V D) can be proved from {A V B, ~A V D, C V ~B}",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1d",
+   "text": "What are the applications of expert systems",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1e",
+   "text": "Define NLP and Mention the phases of NLP.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1f",
+   "text": "What is Axiomatic System in AI",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "2a",
+   "text": "Write short notes on production system",
+   "marks": 4,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "2b",
+   "text": "State water jug problem and describe its Solution?",
+   "marks": 8,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "3",
+   "text": "Write and explain A* algorithm using appropriate example",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "4a",
+   "text": "How to resolve clauses? Explain it?",
+   "marks": 8,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "4b",
+   "text": "Find resolvent of the clauses in the set {AVB, ~AVD, CV~B}",
+   "marks": 4,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "5",
+   "text": "With the neat figure explain the architecture of Expert System in detail.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "6a",
+   "text": "Supervised Learning",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "6b",
+   "text": "Unsupervised Learning",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "—",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "7a",
+   "text": "What are Intelligent Agents? Explain different types of Agents.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "7b",
+   "text": "Elaborate idea about hill climbing?",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1a",
+   "text": "Define AI. list some of its applications.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1b",
+   "text": "What are the advantages of Breadth First Search and Depth First Search?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1c",
+   "text": "What is knowledge-based agent?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1d",
+   "text": "List the characteristic features of an expert system.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1e",
+   "text": "Differentiate between Supervised learning and Unsupervised learning?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1f",
+   "text": "What are the elements of propositional logic?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "2",
+   "text": "Describe various AI problems and ways available to deal with these problems?",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "3a",
+   "text": "Assess A* algorithm and the various observations about algorithm in detail?",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "3b",
+   "text": "Describe alpha beta pruning procedure.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "4a",
+   "text": "Describe the Issues in knowledge representation.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "4b",
+   "text": "Discuss Bayesian Network in detail.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "5",
+   "text": "Draw the schematic diagram of an expert system. Explain all the relevant components.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2,4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "6a",
+   "text": "Elaborate passive reinforcement learning?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "6b",
+   "text": "Explain speech recognition with models.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "7a",
+   "text": "Explain Uninformed search strategies with an example",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "7b",
+   "text": "What is knowledge acquisition? Explain in detail.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1a",
+   "text": "Define in your own words: (i) Intelligence, (ii) Artificial intelligence (iii) Agent (iv) Learning.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1b",
+   "text": "Differentiate uniformed and informed search?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1c",
+   "text": "Define Uncertainty and Explain Causes of Uncertainty.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1d",
+   "text": "Mention some of the key applications of Expert system.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1e",
+   "text": "What is Reinforcement learning? Explain with its applications.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1f",
+   "text": "Analyze the logic behind Best-First Search (BFS) and Depth-First Search (DFS).",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "2",
+   "text": "Illustrate intelligent agents and environments with suitable diagrams.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "3",
+   "text": "Identify the problems encountered during A* and list the ways available to deal with these problems?",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "4a",
+   "text": "Describe how you will represent Drawback in propositional logic and overcome in predicate logic with an example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "4b",
+   "text": "Explain in detail about Bayes' rule Theorem and its use.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "5a",
+   "text": "Depict various phases of expert system development.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "5b",
+   "text": "Discuss Knowledge Acquisition process in expert systems.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "6",
+   "text": "Discuss various language models and task of text classification in Natural Language Processing (NLP).",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "7a",
+   "text": "Illustrate Problems related to AI and explain their solving Techniques.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "7b",
+   "text": "Explain about components of AI agent and its Types",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1a",
+   "text": "Define AI? List subareas of AI.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1b",
+   "text": "Differentiate between BFS and DFS",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1c",
+   "text": "Show that the statement 'If it is humid then it will rain and since it is humid today it will rain' is a valid argument.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1d",
+   "text": "What are the two types of inference engine?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1e",
+   "text": "What is Rote Learning?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1f",
+   "text": "Explain State Space Search.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "2a",
+   "text": "State Turing Test. Explain its relevance in AI.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "2b",
+   "text": "What is ELIZA used for in artificial intelligence explain it briefly.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "3a",
+   "text": "Explain the steps of Alpha-Beta pruning.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "3b",
+   "text": "Compare and contrast game problem and state space problem.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "4a",
+   "text": "Enumerate the logical predicate calculus.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "4b",
+   "text": "Write notes on well-formed formula.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "5a",
+   "text": "Differentiate between traditional system and expert systems.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "5b",
+   "text": "List out the Advantages & Disadvantages of Expert Systems.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "6a",
+   "text": "What are the components of Semantic web?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "6b",
+   "text": "Discuss Resource Description Framework.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "7a",
+   "text": "Enumerate the rule of Natural Detection System. [as printed; likely Natural Deduction]",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "7b",
+   "text": "Prove that An(BVC) is deduced from AnB.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "1a",
+   "text": "Explain about subareas of AI.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "1b",
+   "text": "What is Heuristic Search?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "1c",
+   "text": "Explain the concept of semantic nets.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "1d",
+   "text": "List out the applications of expert system.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "1e",
+   "text": "Describe the Features of Machine Learning?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "1f",
+   "text": "Explain the process of stochastic search.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "2a",
+   "text": "Write about Foundation of AI.",
+   "marks": 4,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "2b",
+   "text": "Explain the Intelligent system and types of Agent.",
+   "marks": 8,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "3a",
+   "text": "Explain in detail on Hill-Climbing Algorithm with example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "3b",
+   "text": "What is Heuristic? Explain A* Algorithm with example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "4",
+   "text": "Define Naive Bayes algorithm and apply to the given problem (1000 fruits: banana / orange / other; features Long, Sweet, Yellow).",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "5a",
+   "text": "What is Expert System? Describe the Architecture of Expert System?",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "5b",
+   "text": "Explain Applications of Expert System in detail",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "6",
+   "text": "Define Machine Learning? Explain types of Machine Learning with algorithms.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "7a",
+   "text": "Elaborate Applications of AI.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P7",
+   "qno": "7b",
+   "text": "Explain advantages & disadvantages of AI",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "1a",
+   "text": "How can you improve the performance of an agent.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "1b",
+   "text": "List the differences between informed search and uninformed search techniques.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "1c",
+   "text": "Summarize the importance of knowledge representation in artificial intelligence.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "1d",
+   "text": "Illustrate Agent Architecture.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "1e",
+   "text": "Elaborate the learning rule of Perceptron with a relevant example.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "1f",
+   "text": "Mention basic hardware components of a robot.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "2a",
+   "text": "Describe the structure of an Agent with PEAS representation.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "2b",
+   "text": "Define in your own words the following terms: agent function, rationality, reflex agent, model-based agent, goal-based agent, learning agent.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "3a",
+   "text": "Explain the Heuristic Search Strategies with suitable examples.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "3b",
+   "text": "Write a simple backtracking algorithm for constraint satisfaction problems",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "4a",
+   "text": "Discuss the significance of Resolution in inference in First-Order Logic (FOL).",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "4b",
+   "text": "Write a short note on events and processes with examples.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "5a",
+   "text": "Distinguish between negotiation and bargaining.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "5b",
+   "text": "Elaborate Multi Agent systems.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "6a",
+   "text": "Explain different language models in detail.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "6b",
+   "text": "Compare information extraction and information retrieval.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "7a",
+   "text": "Outline Alpha-Beta pruning with the help of an example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P8",
+   "qno": "7b",
+   "text": "Analyze Depth First Search with an example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "1a",
+   "text": "Define Intelligent Systems.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "1b",
+   "text": "Compare Depth-First and Breadth-First Search.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "1c",
+   "text": "How does inference work in a Bayesian network?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "1d",
+   "text": "List AI Applications.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "1e",
+   "text": "Define Machine Learning Systems.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "1f",
+   "text": "Define Artificial Intelligence.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "2a",
+   "text": "Explain types of Agents.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "2b",
+   "text": "Summarize the historical development of AI.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "3a",
+   "text": "Demonstrate on stochastic search methods.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "3b",
+   "text": "Define A* search? and explain its algorithm.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "4a",
+   "text": "Analyze the applications of frames in AI systems.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "4b",
+   "text": "Solve a simple problem using Bayes' rule.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "5a",
+   "text": "Demonstrate how AI can be used for data extraction in e-commerce.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "5b",
+   "text": "Analyze the role of expert systems in supply chain management.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "6a",
+   "text": "Design a machine learning system for email spam detection.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "6b",
+   "text": "What is the role of AI in Natural Language Processing (NLP)?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "7a",
+   "text": "Demonstrate Alpha-Beta Pruning on a small game tree.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P9",
+   "qno": "7b",
+   "text": "Write short notes on stochastic search methods.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  }
+ ],
+ "topics": [
+  {
+   "topic": "A* Search algorithm — explain with an example / apply to a graph problem",
+   "unit": "Unit II",
+   "question": "A* Search algorithm — explain with an example / apply to a graph problem",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 3a",
+    "P2 3a",
+    "P3 3",
+    "P4 3a",
+    "P5 3",
+    "P7 3b",
+    "P9 3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ10, LAQ11",
+    "cie1 LAQ5",
+    "qb II-B 02, 11"
+   ]
+  },
+  {
+   "topic": "Alpha-Beta Pruning — explain with an example / game tree",
+   "unit": "Unit II",
+   "question": "Alpha-Beta Pruning — explain with an example / game tree",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 7a",
+    "P2 1f",
+    "P4 3b",
+    "P6 3a",
+    "P8 7a",
+    "P9 7a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ13",
+    "qb II-B 09"
+   ]
+  },
+  {
+   "topic": "BFS vs DFS — compare / differentiate; Uninformed vs Informed Search",
+   "unit": "Unit II",
+   "question": "BFS vs DFS — compare / differentiate; Uninformed vs Informed Search",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 1b",
+    "P2 7",
+    "P4 1b, 7a",
+    "P5 1b, 1f",
+    "P6 1b",
+    "P8 1b, 7b",
+    "P9 1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ8, LAQ9",
+    "cie1 LAQ1, LAQ2",
+    "qb II-B 05"
+   ]
+  },
+  {
+   "topic": "Define Artificial Intelligence — goals, applications, subareas",
+   "unit": "Unit I",
+   "question": "Define Artificial Intelligence — goals, applications, subareas",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 1a, 2b",
+    "P2 1a",
+    "P3 1a",
+    "P4 1a",
+    "P5 1a",
+    "P6 1a",
+    "P7 1a, 7a",
+    "P9 1d, 1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ1",
+    "cie1 SAQ1",
+    "qb I-A 06, 07"
+   ]
+  },
+  {
+   "topic": "Intelligent Agents — types, structure, architecture, PEAS, environments",
+   "unit": "Unit I",
+   "question": "Intelligent Agents — types, structure, architecture, PEAS, environments",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 2a, 5a",
+    "P2 2a",
+    "P3 7a",
+    "P5 2, 7b",
+    "P7 2b",
+    "P8 1a, 1d, 2a, 2b",
+    "P9 2a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ1, LAQ2, LAQ6, LAQ7",
+    "cie1 LAQ2, LAQ3, LAQ4",
+    "qb I-A 01-05, I-B 01, 02, 08, 12"
+   ]
+  },
+  {
+   "topic": "First-Order Logic / Predicate Logic — convert sentences to FOL, quantifiers",
+   "unit": "Unit III",
+   "question": "First-Order Logic / Predicate Logic — convert sentences to FOL, quantifiers",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 4a",
+    "P2 1c",
+    "P6 4a, 7b",
+    "P8 4a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ17",
+    "qb III-B 03, 06"
+   ]
+  },
+  {
+   "topic": "Knowledge Representation — techniques and issues",
+   "unit": "Unit III",
+   "question": "Knowledge Representation — techniques and issues",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 4b",
+    "P4 4a",
+    "P8 1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ11",
+    "cie1 SAQ1",
+    "qb III-B 02"
+   ]
+  },
+  {
+   "topic": "Propositional Logic vs Predicate Logic — operators, truth table, drawback of propositional logic",
+   "unit": "Unit III",
+   "question": "Propositional Logic vs Predicate Logic — operators, truth table, drawback of propositional logic",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2 4b",
+    "P3 1c, 4a, 4b",
+    "P4 1f",
+    "P5 4a",
+    "P6 4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ16, LAQ17, LAQ23",
+    "qb III-A 02-05, III-B 03, 05, 06, 10"
+   ]
+  },
+  {
+   "topic": "Bayesian Network / Bayes' Theorem — belief network, inference, solve a problem",
+   "unit": "Unit III",
+   "question": "Bayesian Network / Bayes' Theorem — belief network, inference, solve a problem",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2 4a",
+    "P4 4b",
+    "P5 4b",
+    "P9 1c, 4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ22",
+    "qb III-B 12, 13"
+   ]
+  },
+  {
+   "topic": "Resolution and Inference Rules — Modus Ponens, Modus Tollens, resolution refutation",
+   "unit": "Unit III",
+   "question": "Resolution and Inference Rules — Modus Ponens, Modus Tollens, resolution refutation",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P3 1c, 4a, 4b",
+    "P8 4a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ12",
+    "qb III-B 07"
+   ]
+  },
+  {
+   "topic": "Expert Systems — architecture, phases of building, applications, characteristics",
+   "unit": "Unit IV",
+   "question": "Expert Systems — architecture, phases of building, applications, characteristics",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2 1d, 5",
+    "P3 1d, 5",
+    "P4 1d, 5",
+    "P5 1d, 5a",
+    "P6 5a, 5b",
+    "P7 1d, 5a, 5b",
+    "P9 5b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ21",
+    "qb Unit IV (all)"
+   ]
+  },
+  {
+   "topic": "Natural Language Processing — language models, text classification, information extraction, speech recognition",
+   "unit": "Unit IV",
+   "question": "Natural Language Processing — language models, text classification, information extraction, speech recognition",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1 6a",
+    "P2 1e, 6a",
+    "P3 1e",
+    "P4 6b",
+    "P5 6",
+    "P6 6a",
+    "P8 6a, 6b",
+    "P9 6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ18, LAQ27, LAQ28, LAQ29",
+    "qb Unit V"
+   ]
+  },
+  {
+   "topic": "Machine Learning — types; Supervised vs Unsupervised Learning",
+   "unit": "Unit V",
+   "question": "Machine Learning — types; Supervised vs Unsupervised Learning",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P3 6a, 6b",
+    "P4 1e",
+    "P7 1e, 6",
+    "P9 1e, 6a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "qb V-A 01, 03, 04; V-B 01, 02, 03, 05, 08"
+   ]
+  },
+  {
+   "topic": "Heuristic Search — heuristic function, strategies, 8-puzzle example",
+   "unit": "Unit II",
+   "question": "Heuristic Search — heuristic function, strategies, 8-puzzle example",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P3 1b",
+    "P7 1b, 3b",
+    "P8 3a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ10",
+    "qb II-A 07, II-B 01"
+   ]
+  },
+  {
+   "topic": "Hill Climbing algorithm — explain with example, limitations / drawbacks",
+   "unit": "Unit II",
+   "question": "Hill Climbing algorithm — explain with example, limitations / drawbacks",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P3 7b",
+    "P7 3a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ8",
+    "cie1 LAQ4",
+    "qb II-B 01"
+   ]
+  },
+  {
+   "topic": "Minimax Search algorithm — explain with a game-tree example",
+   "unit": "Unit II",
+   "question": "Minimax Search algorithm — explain with a game-tree example",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2 3b",
+    "P6 3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ12",
+    "qb II-B 08"
+   ]
+  },
+  {
+   "topic": "History / evolution / foundations of AI; Turing Test; ELIZA",
+   "unit": "Unit I",
+   "question": "History / evolution / foundations of AI; Turing Test; ELIZA",
+   "marks": 4,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P6 2a, 2b",
+    "P7 2a",
+    "P9 2b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ2",
+    "qb I-B 09"
+   ]
+  },
+  {
+   "topic": "Rational agent and rationality — define with an example",
+   "unit": "Unit I",
+   "question": "Rational agent and rationality — define with an example",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL1",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P8 2b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ4"
+   ]
+  },
+  {
+   "topic": "State-space representation / State Space Search — explain with an example",
+   "unit": "Unit I",
+   "question": "State-space representation / State Space Search — explain with an example",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P6 1f, 3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ4"
+   ]
+  },
+  {
+   "topic": "Uncertainty in knowledge representation — define and explain its causes",
+   "unit": "Unit III",
+   "question": "Uncertainty in knowledge representation — define and explain its causes",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P5 1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_detail": [
+    "v2 SAQ15"
+   ]
+  },
+  {
+   "topic": "Knowledge-based agent / architecture of Knowledge-Based Systems",
+   "unit": "Unit III",
+   "question": "Knowledge-based agent / architecture of Knowledge-Based Systems",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P4 1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_detail": [
+    "v2 LAQ15",
+    "qb III-A 01, III-B 01, 04, 08"
+   ]
+  },
+  {
+   "topic": "Frames and Semantic Networks — representation with an example",
+   "unit": "Unit III",
+   "question": "Frames and Semantic Networks — representation with an example",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P7 1c",
+    "P9 4a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_detail": [
+    "v2 SAQ13, LAQ20",
+    "qb III-B 11, 14"
+   ]
+  },
+  {
+   "topic": "Constraint Satisfaction Problems — cryptarithmetic (SEND+MORE=MONEY), backtracking",
+   "unit": "Unit II",
+   "question": "Constraint Satisfaction Problems — cryptarithmetic (SEND+MORE=MONEY), backtracking",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P8 3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_detail": [
+    "v2 LAQ14",
+    "qb II-A 03, 06; II-B 03, 12, 13"
+   ]
+  },
+  {
+   "topic": "Reinforcement Learning — explain with examples; passive reinforcement learning",
+   "unit": "Unit V",
+   "question": "Reinforcement Learning — explain with examples; passive reinforcement learning",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2 6b",
+    "P4 6a",
+    "P5 1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_detail": [
+    "qb V-B 04"
+   ]
+  },
+  {
+   "topic": "Speech Recognition — explain with models",
+   "unit": "Unit V",
+   "question": "Speech Recognition — explain with models",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2 1e, 6a",
+    "P4 6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_detail": [
+    "qb V-B 06"
+   ]
+  },
+  {
+   "topic": "Knowledge Acquisition in expert systems — explain the process",
+   "unit": "Unit IV",
+   "question": "Knowledge Acquisition in expert systems — explain the process",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P4 7b",
+    "P5 5b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_detail": [
+    "qb IV-A 06"
+   ]
+  },
+  {
+   "topic": "AI Planning — what is planning, its components, steps and applications",
+   "unit": "Unit IV",
+   "question": "AI Planning — what is planning, its components, steps and applications",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P1 6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, IMP]",
+   "imp_detail": [
+    "v2 SAQ16, SAQ17, LAQ25, LAQ26"
+   ]
+  },
+  {
+   "topic": "Multi-Agent Systems — negotiation vs bargaining, argumentation among agents",
+   "unit": "Unit IV",
+   "question": "Multi-Agent Systems — negotiation vs bargaining, argumentation among agents",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "P1 5b",
+    "P8 5a, 5b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, 2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Problems in AI and ways / techniques to deal with them",
+   "unit": "Unit I",
+   "question": "Problems in AI and ways / techniques to deal with them",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2 2b",
+    "P4 2",
+    "P5 7a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2024]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Production System and Water Jug Problem — state and describe its solution",
+   "unit": "Unit I",
+   "question": "Production System and Water Jug Problem — state and describe its solution",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P3 2a, 2b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2024]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Types of Reasoning — what is reasoning, explain its types",
+   "unit": "Unit II",
+   "question": "Types of Reasoning — what is reasoning, explain its types",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P1 3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2023]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Genetic Algorithm — discuss",
+   "unit": "Unit II",
+   "question": "Genetic Algorithm — discuss",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P1 7b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2023]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Stochastic Search methods — demonstrate / short notes",
+   "unit": "Unit II",
+   "question": "Stochastic Search methods — demonstrate / short notes",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P7 1f",
+    "P9 3a, 7b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Naive Bayes algorithm — define and apply (fruit classification problem)",
+   "unit": "Unit III",
+   "question": "Naive Bayes algorithm — define and apply (fruit classification problem)",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P7 4"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Semantic Web and Resource Description Framework (RDF)",
+   "unit": "Unit V",
+   "question": "Semantic Web and Resource Description Framework (RDF)",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P6 6a, 6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Perceptron — learning rule with a relevant example",
+   "unit": "Unit V",
+   "question": "Perceptron — learning rule with a relevant example",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P8 1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Robot — basic hardware components",
+   "unit": "Unit I",
+   "question": "Robot — basic hardware components",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P8 1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Axiomatic System in AI",
+   "unit": "Unit III",
+   "question": "Axiomatic System in AI",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P3 1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2024]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Atomic sentence and complex sentence — what do they mean?",
+   "unit": "Unit III",
+   "question": "Atomic sentence and complex sentence — what do they mean?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P1 1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2023]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Advantages and disadvantages of AI",
+   "unit": "Unit I",
+   "question": "Advantages and disadvantages of AI",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P7 7b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "How to improve the performance of an agent",
+   "unit": "Unit I",
+   "question": "How to improve the performance of an agent",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P8 1a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_detail": []
+  },
+  {
+   "topic": "Generative AI — characteristics and applications in different fields",
+   "unit": "Unit V",
+   "question": "Generative AI — characteristics and applications in different fields",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ24, LAQ31"
+   ]
+  },
+  {
+   "topic": "Large Language Models — what are they, explain working with a diagram",
+   "unit": "Unit V",
+   "question": "Large Language Models — what are they, explain working with a diagram",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL1",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 LAQ32"
+   ]
+  },
+  {
+   "topic": "LLM vs RAG-based systems; Retrieval-Augmented Generation (RAG) with architecture",
+   "unit": "Unit V",
+   "question": "LLM vs RAG-based systems; Retrieval-Augmented Generation (RAG) with architecture",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ22, LAQ34"
+   ]
+  },
+  {
+   "topic": "Prompt Engineering and different prompting techniques",
+   "unit": "Unit V",
+   "question": "Prompt Engineering and different prompting techniques",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 LAQ33"
+   ]
+  },
+  {
+   "topic": "Explainable AI (XAI) and its importance",
+   "unit": "Unit V",
+   "question": "Explainable AI (XAI) and its importance",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ23"
+   ]
+  },
+  {
+   "topic": "Responsible AI — principles; ethical issues and fairness; privacy and security in AI",
+   "unit": "Unit V",
+   "question": "Responsible AI — principles; ethical issues and fairness; privacy and security in AI",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 LAQ36, LAQ37, LAQ38"
+   ]
+  },
+  {
+   "topic": "Future trends in Artificial Intelligence",
+   "unit": "Unit V",
+   "question": "Future trends in Artificial Intelligence",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 LAQ39"
+   ]
+  },
+  {
+   "topic": "Chatbots — rule-based vs AI-based; applications; architecture of a Conversational Agent",
+   "unit": "Unit IV",
+   "question": "Chatbots — rule-based vs AI-based; applications; architecture of a Conversational Agent",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ20, SAQ21, LAQ30"
+   ]
+  },
+  {
+   "topic": "STRIPS and PDDL planning languages; Forward and Backward State Space Planning",
+   "unit": "Unit IV",
+   "question": "STRIPS and PDDL planning languages; Forward and Backward State Space Planning",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 LAQ25, LAQ26"
+   ]
+  },
+  {
+   "topic": "Uniform Cost Search; Iterative Deepening Search; Beam Search; Greedy Best-First Search",
+   "unit": "Unit II",
+   "question": "Uniform Cost Search; Iterative Deepening Search; Beam Search; Greedy Best-First Search",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ6, SAQ7, SAQ9, LAQ10"
+   ]
+  },
+  {
+   "topic": "Ontology — define and explain its role in AI",
+   "unit": "Unit III",
+   "question": "Ontology — define and explain its role in AI",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ14"
+   ]
+  },
+  {
+   "topic": "Syntax Analysis vs Semantic Analysis",
+   "unit": "Unit IV",
+   "question": "Syntax Analysis vs Semantic Analysis",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL4",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 SAQ19"
+   ]
+  },
+  {
+   "topic": "Autonomous Systems — define and explain their components",
+   "unit": "Unit V",
+   "question": "Autonomous Systems — define and explain their components",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL1",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "v2 LAQ35"
+   ]
+  },
+  {
+   "topic": "Wumpus World problem — agent's five sensors",
+   "unit": "Unit III",
+   "question": "Wumpus World problem — agent's five sensors",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_detail": [
+    "qb III-A 07"
+   ]
+  }
+ ],
+ "tier_counts": {
+  "HIGH": 16,
+  "MEDIUM": 12,
+  "LOW": 27
+ },
+ "new_count": 14,
+ "top5_high": [
+  {
+   "topic": "Define Artificial Intelligence — goals, applications, subareas",
+   "unit": "Unit I",
+   "question": "Define Artificial Intelligence — goals, applications, subareas",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  },
+  {
+   "topic": "A* Search algorithm — explain with an example / apply to a graph problem",
+   "unit": "Unit II",
+   "question": "A* Search algorithm — explain with an example / apply to a graph problem",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  },
+  {
+   "topic": "BFS vs DFS — compare / differentiate; Uninformed vs Informed Search",
+   "unit": "Unit II",
+   "question": "BFS vs DFS — compare / differentiate; Uninformed vs Informed Search",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  },
+  {
+   "topic": "Intelligent Agents — types, structure, architecture, PEAS, environments",
+   "unit": "Unit I",
+   "question": "Intelligent Agents — types, structure, architecture, PEAS, environments",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  },
+  {
+   "topic": "Alpha-Beta Pruning — explain with an example / game tree",
+   "unit": "Unit II",
+   "question": "Alpha-Beta Pruning — explain with an example / game tree",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  }
+ ],
+ "imp_sources": {
+  "combined_v2": "AI_SAQ_LAQ_Questions_Units_I_V_Combined_v2.pdf — 63 Qs (SAQ 24 + LAQ 39)",
+  "cie1": "AI_CIE-1_Question_Bank_-2026-27_0_c23d.docx — 30 Qs, Units I-III",
+  "lords_qb": "DocScanner_27-Nov-2026_07-44_PM.pdf pp.4-8 ONLY (U21CS605, VI sem, 2025-26) — 102 Qs, Units I-V; pp.2-3 (JNTUH papers) excluded completely"
+ },
+ "notes": "CO/BTL recorded exactly as printed on each paper, including apparent misprints (P4 7b printed CO2; P8 1d printed CO4; P9 1d printed CO4). Topic table re-maps CO to the LR24 syllabus (U24CS605). | No separate official LR24 AI model paper (SET-1/SET-2) was found in the workspace, so no 'Model Paper' evidence tag is used. IMP = the three imp sources above. | LR24 Units IV (Planning+NLP) and V (GenAI/Ethics) are new vs LR21, so their topics sit in NEW (14 topics, e.g. GenAI, LLMs, RAG, XAI, Prompt Engineering, Responsible AI, Chatbots, STRIPS/PDDL)."
+}

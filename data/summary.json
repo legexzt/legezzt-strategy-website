@@ -1,0 +1,397 @@
+{
+ "project": "Mastermind prediction Dec 2026 (website input)",
+ "subjects_order": [
+  "BEFA",
+  "OS",
+  "AI",
+  "BDS",
+  "CN"
+ ],
+ "subjects": {
+  "BEFA": {
+   "status": "ready",
+   "analysis_json": "work/BEFA_analysis.json",
+   "exam": "Tue 1 Dec 2026, 10:00 AM-1:00 PM",
+   "papers_used": 6,
+   "questions_extracted": 83,
+   "topics": 41,
+   "tier_counts": {
+    "HIGH": 24,
+    "MEDIUM": 11,
+    "LOW": 6
+   },
+   "new_count": 5,
+   "blocked": [
+    {
+     "file": "2024_Aug_2024_IV_Mech_Business_Economics_and_Financial_Analysis_LR21_7349e4b9.pdf",
+     "reason": "Image-only PDF (scanned, no text layer: 1 page, 1240x1753 grey JPEG + CCITT stencil). Questions NOT extracted, NOT guessed.",
+     "year": 2024,
+     "exam": "B.E IV-SEM SEE - Aug 2024, Mechanical Engineering"
+    }
+   ],
+   "top5_high": [
+    {
+     "topic": "Business Entities / Business Structure - types",
+     "unit": "Unit I",
+     "question": "Define Business Structure. Explain the different types of Business Entities.",
+     "marks": 12,
+     "co": "CO1",
+     "btl": "BTL4",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "Business Cycle - meaning, features and phases",
+     "unit": "Unit I",
+     "question": "What is a business cycle? Discuss the features and phases of the business cycle.",
+     "marks": 12,
+     "co": "CO1",
+     "btl": "BTL4",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, IMP, Model Paper"
+    },
+    {
+     "topic": "Inflation - meaning, types, effect on the economy",
+     "unit": "Unit I",
+     "question": "Explain the concept of Inflation and its effect on the economy.",
+     "marks": 6,
+     "co": "CO1",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "Sources of Capital / Finance for a business entity",
+     "unit": "Unit I",
+     "question": "What are the different sources of capital for a company (business entity)? Explain the internal and external sources of finance in detail.",
+     "marks": 12,
+     "co": "CO1",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "Elasticity of Demand - types",
+     "unit": "Unit II",
+     "question": "Define Law of Demand. Explain the various types of Elasticity of Demand.",
+     "marks": 12,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    }
+   ]
+  },
+  "OS": {
+   "status": "ready",
+   "analysis_json": "work/OS_analysis.json",
+   "exam": "Mon 7 Dec 2026, 10:00 AM-1:00 PM",
+   "papers_used": 10,
+   "questions_extracted": 139,
+   "topics": 69,
+   "tier_counts": {
+    "HIGH": 33,
+    "MEDIUM": 16,
+    "LOW": 20
+   },
+   "new_count": 14,
+   "blocked": [
+    {
+     "id": "P2024_IV_AUG",
+     "file": "2024_Aug_2024_IV_Operating_Systems_LR21_d79f33e2.pdf",
+     "year": 2024,
+     "exam": "B.E IV-SEM SEE Aug 2024",
+     "reason": "Scanned image PDF, no text layer (8 pages, Canon scan); tesseract/ocrmypdf not installed; questions NOT extracted, NOT guessed."
+    },
+    {
+     "id": "P2024_COMBINED",
+     "file": "combined_packets/2024_Aug_2024_IV_OSAI_OR_MIII_forcsd-2_e62693e3.pdf",
+     "year": 2024,
+     "exam": "B.E IV-SEM SEE Aug 2024 (combined packet, supporting only)",
+     "reason": "Scanned image PDF, no text layer (1 page); questions NOT extracted, NOT guessed. Supporting-only anyway."
+    }
+   ],
+   "top5_high": [
+    {
+     "topic": "CPU scheduling — numericals (Gantt chart, avg waiting / turnaround time)",
+     "unit": "Unit II",
+     "question": "Draw Gantt charts and calculate average waiting time and average turnaround time using FCFS, SJF and Round Robin (time quantum q=3) for the given processes. Model-paper data (SET-2 Q3b): P1 arrival 2 burst 8; P2 0/6; P3 2/1; P4 5/9; P5 3/3.",
+     "marks": null,
+     "co": "CO2",
+     "btl": "BTL3",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+    },
+    {
+     "topic": "Demand paging and page-fault handling",
+     "unit": "Unit III",
+     "question": "Explain demand paging in detail. Discuss page faults and page-fault handling with neat diagrams.",
+     "marks": null,
+     "co": "CO3",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+    },
+    {
+     "topic": "Page replacement algorithms — FIFO, LRU, Optimal (+ numerical)",
+     "unit": "Unit III",
+     "question": "Explain page replacement algorithms — FIFO, LRU and Optimal — with examples. Apply them to a reference string and compare the number of page faults. Model-paper data (SET-1 Q4b): string 7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1, three-page frames.",
+     "marks": null,
+     "co": "CO3",
+     "btl": "BTL3",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+    },
+    {
+     "topic": "Disk scheduling — algorithms and numericals (head movement)",
+     "unit": "Unit IV",
+     "question": "Explain disk scheduling algorithms (FCFS, SSTF, SCAN, LOOK, C-SCAN, C-LOOK) and calculate total head movement for a given disk queue. Typical data: head at 53, queue 98, 183, 37, 122, 14, 124, 65, 67.",
+     "marks": null,
+     "co": "CO4",
+     "btl": "BTL4",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    },
+    {
+     "topic": "Deadlock — necessary conditions",
+     "unit": "Unit II",
+     "question": "Define deadlock and explain the necessary conditions for deadlock to occur.",
+     "marks": null,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    }
+   ]
+  },
+  "AI": {
+   "status": "ready",
+   "analysis_json": "work/AI_analysis.json",
+   "exam": "Wed 9 Dec 2026, 10:00 AM-1:00 PM",
+   "papers_used": 9,
+   "questions_extracted": 151,
+   "topics": 55,
+   "tier_counts": {
+    "HIGH": 16,
+    "MEDIUM": 12,
+    "LOW": 27
+   },
+   "new_count": 14,
+   "blocked": [
+    {
+     "file": "2024_Aug_2024_IV_CSM_AIML_Artificial_Intelligence_212_0e876a94.pdf",
+     "year": 2024,
+     "sem": "IV",
+     "dept": "CSM/AIML",
+     "reason": "Image-only scan, no text layer (pdftotext returns 1 byte); pdfimages confirms scanned JPEG/CCITT images. Not used; questions NOT guessed."
+    },
+    {
+     "file": "2024_Aug_2024_IV_CSM_AIML_Artificial_Intelligence_LR211_63c3f764.pdf",
+     "year": 2024,
+     "sem": "IV",
+     "dept": "CSM/AIML",
+     "reason": "Image-only scan, no text layer (pdftotext returns 1 byte). Near-duplicate name of the file above; content could not be compared without OCR, so NOT deduped by content — both excluded."
+    },
+    {
+     "file": "combined_packets/2024_Aug_2024_IV_OSAI_OR_MIII_forcsd-2_e62693e3.pdf",
+     "year": 2024,
+     "sem": "IV",
+     "dept": "CSD (combined packet)",
+     "reason": "Supporting evidence only; image-only scan, no text layer. Its AI questions could not be read, so none are used."
+    }
+   ],
+   "top5_high": [
+    {
+     "topic": "Define Artificial Intelligence — goals, applications, subareas",
+     "unit": "Unit I",
+     "question": "Define Artificial Intelligence — goals, applications, subareas",
+     "marks": 2,
+     "co": "CO1",
+     "btl": "BTL1",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    },
+    {
+     "topic": "A* Search algorithm — explain with an example / apply to a graph problem",
+     "unit": "Unit II",
+     "question": "A* Search algorithm — explain with an example / apply to a graph problem",
+     "marks": 6,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    },
+    {
+     "topic": "BFS vs DFS — compare / differentiate; Uninformed vs Informed Search",
+     "unit": "Unit II",
+     "question": "BFS vs DFS — compare / differentiate; Uninformed vs Informed Search",
+     "marks": 2,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    },
+    {
+     "topic": "Intelligent Agents — types, structure, architecture, PEAS, environments",
+     "unit": "Unit I",
+     "question": "Intelligent Agents — types, structure, architecture, PEAS, environments",
+     "marks": 6,
+     "co": "CO1",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    },
+    {
+     "topic": "Alpha-Beta Pruning — explain with an example / game tree",
+     "unit": "Unit II",
+     "question": "Alpha-Beta Pruning — explain with an example / game tree",
+     "marks": 6,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "[2023, 2024, 2025, IMP]"
+    }
+   ]
+  },
+  "BDS": {
+   "status": "ready",
+   "analysis_json": "work/BDS_analysis.json",
+   "exam": "Fri 11 Dec 2026, 10:00 AM-1:00 PM",
+   "papers_used": 5,
+   "questions_extracted": 78,
+   "topics": 44,
+   "tier_counts": {
+    "HIGH": 19,
+    "MEDIUM": 12,
+    "LOW": 13
+   },
+   "new_count": 10,
+   "blocked": [
+    {
+     "file": "2024_Aug_2024_IV_CSD_Basics_of_Data_Science_LR21_2afbd012.pdf",
+     "reason": "Scanned image only (1 page, JPEG image, no text layer); pdftotext returns empty. Questions NOT guessed — paper excluded from counts.",
+     "exam": "B.E. IV-SEM SEE Aug-2024, CSD"
+    }
+   ],
+   "top5_high": [
+    {
+     "topic": "What is Data Science — definition, need, applications, three basic areas",
+     "unit": "Unit I",
+     "question": "Define Data Science, write its three basic areas, and explain the need and applications of Data Science.",
+     "marks": 2,
+     "co": "CO1",
+     "btl": "BTL1",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+     "unit": "Unit I",
+     "question": "What is structured and unstructured data? Mention examples of each. How can unstructured data be converted to structured data?",
+     "marks": 6,
+     "co": "CO1",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "Data frame — definition, syntax for rows/columns, first 5 rows (pandas)",
+     "unit": "Unit II",
+     "question": "State what is a data frame and write the syntax for finding rows and columns of a data set. Write the syntax for finding the first 5 rows of a data set using pandas.",
+     "marks": 12,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "OLTP vs OLAP",
+     "unit": "Unit III",
+     "question": "Compare / differentiate between OLTP and OLAP. Write the applications of OLAP.",
+     "marks": 6,
+     "co": "CO3",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    },
+    {
+     "topic": "Similarity coefficients — Euclidean distance, Jaccard's Index, Cosine Similarity",
+     "unit": "Unit IV",
+     "question": "Explain Euclidean distance, Jaccard's Index and Cosine Similarity. State when each measure is suitable. (Short form: Define Jaccard's Index value and Cosine similarity.)",
+     "marks": 12,
+     "co": "CO4",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2023, 2024, 2025, IMP, Model Paper"
+    }
+   ]
+  },
+  "CN": {
+   "status": "ready",
+   "analysis_json": "work/CN_analysis.json",
+   "exam": "Tue 15 Dec 2026, 10:00 AM-1:00 PM",
+   "papers_used": 4,
+   "questions_extracted": 69,
+   "topics": 45,
+   "tier_counts": {
+    "HIGH": 3,
+    "MEDIUM": 11,
+    "LOW": 31
+   },
+   "new_count": 13,
+   "blocked": [],
+   "top5_high": [
+    {
+     "topic": "CSMA / CSMA-CD",
+     "unit": "Unit 2",
+     "question": "Describe how random access is achieved using the CSMA technique. Describe the CSMA/CD technique.",
+     "marks": 6,
+     "co": "CO2",
+     "btl": "BTL2",
+     "tier": "HIGH",
+     "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+    },
+    {
+     "topic": "Distance Vector Routing",
+     "unit": "Unit 3",
+     "question": "Describe the Distance Vector Routing algorithm with an example. Draw a subnet graph, develop the routing table, and state the drawbacks of the algorithm.",
+     "marks": 6,
+     "co": "CO3",
+     "btl": "BTL3",
+     "tier": "HIGH",
+     "evidence": "2024, 2025, IMP"
+    },
+    {
+     "topic": "Transport layer services / elements",
+     "unit": "Unit 4",
+     "question": "List the transport layer services. List out the elements of the Transport layer.",
+     "marks": 2,
+     "co": "CO4",
+     "btl": "BTL1",
+     "tier": "HIGH",
+     "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+    },
+    {
+     "topic": "TCP/IP reference model",
+     "unit": "Unit 1",
+     "question": "Illustrate the TCP/IP reference model with a neat diagram. What are the functions of each layer?",
+     "marks": 7,
+     "co": "CO1",
+     "btl": "BTL2",
+     "tier": "MEDIUM",
+     "evidence": "2024, Related DCN 2024, Model Paper"
+    },
+    {
+     "topic": "OSI reference model",
+     "unit": "Unit 1",
+     "question": "Examine the OSI architecture in detail with a neat diagram. What are the functions of each layer?",
+     "marks": 6,
+     "co": "CO1",
+     "btl": "BTL2",
+     "tier": "MEDIUM",
+     "evidence": "2025, Related DCN 2024, 2025, Model Paper"
+    }
+   ]
+  }
+ }
+}

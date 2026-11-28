@@ -1,0 +1,3123 @@
+{
+ "subject": "OS",
+ "subject_full": "Operating Systems",
+ "exam": "Mon 7 Dec 2026, 10:00 AM-1:00 PM",
+ "method": "Grouped by topic across Lords LR21 papers (2023-2025). HIGH: 2-3 years AND in imp/model paper. MEDIUM: 1 year + in imp, or 2 years without imp. LOW: 1 year only, or imp only. NEW = never asked before but in imp (counted under LOW with is_new=true).",
+ "honest_limits": [
+  "Dec 2026 is the FIRST LR24 V-sem SEE, so no 3-year LR24 V-sem pattern exists.",
+  "This prediction uses LR21 papers where OS sat in other semesters (III, IV, V).",
+  "OS has real V-sem papers Feb 2024, Aug 2024, Jan 2025 — the strongest base of the five subjects.",
+  "Pattern-based prediction, NOT a guarantee.",
+  "One 2025 paper (Jan 2025, III CSD) is LR23, not LR21 — flagged in the data.",
+  "Old LR21 papers number COs differently from the LR24 model papers (e.g. security = CO5 in the imp bank vs CO6 in the model papers).",
+  "SET-2 Q3b's process table IS present in the model-paper docx (verified by raw XML read) — P1 arr 2/burst 8, P2 0/6, P3 2/1, P4 5/9, P5 3/3, RR q=3.",
+  "2024 evidence is 3 papers instead of 4 (one IV-sem paper blocked, image-only)."
+ ],
+ "papers": [
+  {
+   "id": "P2023_III_CSD",
+   "file": "2023_III_CSD_Operating_Systems_LR21_94e736ac.pdf",
+   "year": 2023,
+   "semester": "III",
+   "department": "CSD",
+   "course_code": "U21CD301",
+   "exam": "B.E III-SEM SEE (Regular) Jan/Feb 2023",
+   "date": "01/02/2023",
+   "status": "extracted",
+   "question_count": 20
+  },
+  {
+   "id": "P2023_IV",
+   "file": "2023_IV_OS1_0e31a298.pdf",
+   "year": 2023,
+   "semester": "IV",
+   "department": "IT, CSM, AIML",
+   "course_code": "U21IT403",
+   "exam": "B.E IV-SEM SEE (Regular) Aug 2023",
+   "date": "17/08/2023",
+   "status": "extracted",
+   "question_count": 18
+  },
+  {
+   "id": "P2024_V_FEB",
+   "file": "2024_Feb2024_V_CSE_Operating_Systems_LR21_3e214c83.pdf",
+   "year": 2024,
+   "semester": "V",
+   "department": "CSE",
+   "course_code": "U21CS503",
+   "exam": "B.E V-SEM SEE (Regular) Feb 2024",
+   "date": "20/02/2024",
+   "status": "extracted",
+   "question_count": 17
+  },
+  {
+   "id": "P2024_III_CSD",
+   "file": "2024_Feb_2024_III_CSD_Operating_Systems_LR21_92ae5691.pdf",
+   "year": 2024,
+   "semester": "III",
+   "department": "CSD",
+   "course_code": "U21CD301",
+   "exam": "B.E III-SEM SEE (Regular & Backlog) Mar 2024",
+   "date": "14/03/2024",
+   "status": "extracted",
+   "question_count": 18
+  },
+  {
+   "id": "P2024_V_AUG",
+   "file": "2024_Aug_2024_V_CSE_OS_CSE_ca75d5da.pdf",
+   "year": 2024,
+   "semester": "V",
+   "department": "CSE",
+   "course_code": "U21CS503",
+   "exam": "B.E V-SEM SEE (Backlog) Aug/Sep 2024",
+   "date": "03/09/2024",
+   "status": "extracted",
+   "question_count": 17
+  },
+  {
+   "id": "P2025_IV",
+   "file": "2025_IV_CSE_ALLIED_OPERATING_SYSTEMS_IT_CSM_AIML_04173067.pdf",
+   "year": 2025,
+   "semester": "IV",
+   "department": "IT, CSM, AIML",
+   "course_code": "U21IT403",
+   "exam": "B.E IV-SEM SEE (Backlog) Jan/Feb 2025",
+   "date": "10/02/2025",
+   "status": "extracted",
+   "question_count": 17
+  },
+  {
+   "id": "P2025_III_CSD",
+   "file": "2025_JAN_2025_III_CSE_ALLIED_OPERATING_SYSTEMS_CSD_0750b8f3.pdf",
+   "year": 2025,
+   "semester": "III",
+   "department": "CSD",
+   "course_code": "U23CD301",
+   "exam": "B.E III-SEM SEE (Main) Jan/Feb 2025",
+   "date": "21/01/2025",
+   "status": "extracted",
+   "question_count": 17
+  },
+  {
+   "id": "P2025_V",
+   "file": "2025_V_CSE_OPERATING_SYSTEMS_b0e33ae9.pdf",
+   "year": 2025,
+   "semester": "V",
+   "department": "CSE",
+   "course_code": "U21CS503",
+   "exam": "B.E V-SEM SEE (Main & Backlog) Jan/Feb 2025",
+   "date": "28/01/2025",
+   "status": "extracted",
+   "question_count": 15
+  },
+  {
+   "id": "P2024_IV_AUG",
+   "file": "2024_Aug_2024_IV_Operating_Systems_LR21_d79f33e2.pdf",
+   "year": 2024,
+   "semester": "IV",
+   "department": "?",
+   "course_code": "?",
+   "exam": "B.E IV-SEM SEE Aug 2024 (per filename)",
+   "date": "?",
+   "status": "BLOCKED — scanned image PDF, no text layer (8 pages, Canon scan); tesseract/ocrmypdf not installed; questions NOT extracted, NOT guessed",
+   "question_count": 0
+  },
+  {
+   "id": "P2024_COMBINED",
+   "file": "combined_packets/2024_Aug_2024_IV_OSAI_OR_MIII_forcsd-2_e62693e3.pdf",
+   "year": 2024,
+   "semester": "IV",
+   "department": "CSD",
+   "course_code": "?",
+   "exam": "Combined packet Aug 2024 (OS + AI/M-III) — supporting evidence only",
+   "date": "?",
+   "status": "BLOCKED — scanned image PDF, no text layer (1 page, iLovePDF); questions NOT extracted, NOT guessed",
+   "question_count": 0
+  }
+ ],
+ "blocked": [
+  {
+   "id": "P2024_IV_AUG",
+   "file": "2024_Aug_2024_IV_Operating_Systems_LR21_d79f33e2.pdf",
+   "year": 2024,
+   "exam": "B.E IV-SEM SEE Aug 2024",
+   "reason": "Scanned image PDF, no text layer (8 pages, Canon scan); tesseract/ocrmypdf not installed; questions NOT extracted, NOT guessed."
+  },
+  {
+   "id": "P2024_COMBINED",
+   "file": "combined_packets/2024_Aug_2024_IV_OSAI_OR_MIII_forcsd-2_e62693e3.pdf",
+   "year": 2024,
+   "exam": "B.E IV-SEM SEE Aug 2024 (combined packet, supporting only)",
+   "reason": "Scanned image PDF, no text layer (1 page); questions NOT extracted, NOT guessed. Supporting-only anyway."
+  }
+ ],
+ "questions": [
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "1a",
+   "text": "Distinguish between Preemptive & Non-Preemptive Multiprogramming.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "1b",
+   "text": "What are the necessary conditions for a Deadlock.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "1c",
+   "text": "What are the primary reasons for Thrashing.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "1d",
+   "text": "What are the components of Disk I/O Read-write Time.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "1e",
+   "text": "Differentiate between Security and Protection.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "1f",
+   "text": "What is Belady's Anomaly.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "2a",
+   "text": "What are various Operating Systems? Discuss.",
+   "marks": 4,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "2b",
+   "text": "Define process. What are the different states in which process can be in during its lifetime, explain three process state diagram.",
+   "marks": 8,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "3a",
+   "text": "What are various scheduling criteria.",
+   "marks": 3,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "3b",
+   "text": "Discuss about FCFS, SJF with example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "3c",
+   "text": "How is deadlock prevented?",
+   "marks": 3,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "4a",
+   "text": "Differentiate between Paging & Segmentation.",
+   "marks": 4,
+   "co": "CO3",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "4b",
+   "text": "How is virtual Memory implemented?",
+   "marks": 3,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "4c",
+   "text": "If memory access time is 1 microsec & Page fault service time is 10 millisec, then for a 99.99% page hit ratio, what is effective memory access time.",
+   "marks": 5,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "5a",
+   "text": "Describe the physical structure of Hard-Disk.",
+   "marks": 5,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "5b",
+   "text": "What is the maximum file size supported by a file system with 16 direct blocks, single indirect and one Double indirect blocks. Disk Block size is 512 bytes, disk block numbers is 4 bytes in size.",
+   "marks": 7,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "6a",
+   "text": "Discuss the usage of firewalls in protecting system & Networks.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "6b",
+   "text": "What is cryptography? How can it help as a security tool.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "7a",
+   "text": "Explain the following system calls: (i) Fork (ii) Exec (iii) Stat (iv) lseek.",
+   "marks": 4,
+   "co": "CO2",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2023_III_CSD",
+   "qno": "7b",
+   "text": "Explain FIFO and LRU Page replacement algorithm using simple example.",
+   "marks": 8,
+   "co": "CO3",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "1a",
+   "text": "Define a System Call. List any Five System Calls.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "1b",
+   "text": "What is Resource Allocation Graph? Describe its components.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "1c",
+   "text": "Define Thrashing? Propose a solution for thrashing?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "1d",
+   "text": "What is a File Control Block? List its contents.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "1e",
+   "text": "What is Domain Protection? Give Example.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "1f",
+   "text": "Describe Sniffing.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "2a",
+   "text": "Describe Layered structure of Operating System in detail with the help of diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "2b",
+   "text": "What is IPC? Explain about the following in detail: (i) Sockets (ii) Pipes (iii) Shared Memory.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "3a",
+   "text": "Explain about deadlock. Elaborate the necessary condition for deadlock to occur? Explain Deadlock Prevention Technique.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "3b",
+   "text": "Briefly explain the following CPU scheduling algorithms: (i) Priority Scheduling (ii) Round Robin.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "4a",
+   "text": "Explain Demand Paging with neat diagram. List out its advantages and disadvantages.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "4b",
+   "text": "Define File. List and explain various file attributes and operations.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "5a",
+   "text": "Briefly Explain the following Disk Scheduling Techniques, with examples: (i) LOOK (ii) C-LOOK (iii) C-SCAN.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "5b",
+   "text": "Explain briefly about Network File System and its Protocols.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "6a",
+   "text": "Explain the term Authentication? Describe different user authentication techniques.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "6b",
+   "text": "What is Cryptography? Explain Symmetric Key Encryption Technique with a diagram.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "7a",
+   "text": "Define Operating System. List and explain various Services offered by it.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV",
+   "qno": "7b",
+   "text": "Draw Gantt Chart and find Average Waiting Time and Average Turnaround Time using (i) FCFS and (ii) SJF algorithms, for processes P0 (0,8), P1 (1,5), P2 (2,10), P3 (3,4) [arrival, burst].",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "1a",
+   "text": "Define process and what are the states involved in process.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "1b",
+   "text": "Compare in between Internal & External fragmentation?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "1c",
+   "text": "List the different deadlock handling methods?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "1d",
+   "text": "Define: (a) Seek Time (b) Rotational latency.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "1e",
+   "text": "Explain any two features of Linux File System.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "1f",
+   "text": "What is meant by Mutual Exclusion?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "2a",
+   "text": "Define OS and explain its structure with neat diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "2b",
+   "text": "Evaluate Round Robin, FCFS algorithms for processes P1 (8), P2 (6), P3 (1), P4 (9), P5 (3) [burst times]. Draw a Gantt chart. Calculate the average process turnaround time and the average process waiting time (Round Robin time quantum q=3).",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "3a",
+   "text": "Explain the page replacement algorithms with the help of an example: (i) FIFO (ii) LRU (iii) Optimal Page Replacement.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "3b",
+   "text": "Explain segmentation with paging with neat diagram.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "4a",
+   "text": "Define deadlock and explain necessary conditions for deadlock to occur.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "4b",
+   "text": "Discuss resource allocation graph with and without deadlock.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "5",
+   "text": "A disk drive has 200 cylinders, numbered 0 to 199. The drive is currently serving a request at cylinder 53. The queue of pending requests, in FIFO order, is 98, 183, 37, 122, 14, 124, 65, 67. What is the total distance (in cylinders) that the disk arm moves for each of: (i) FCFS (ii) SSTF (iii) SCAN (iv) LOOK (v) C-SCAN (vi) C-LOOK?",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "6a",
+   "text": "Describe process scheduling in Linux System.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "6b",
+   "text": "Explain Tertiary storage structure in Windows NT.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "7a",
+   "text": "Discuss PCB with neat diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_FEB",
+   "qno": "7b",
+   "text": "Explain semaphore and its operation in detail with example.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "1a",
+   "text": "Draw the Computer Memory Hierarchy diagram with specifications.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "1b",
+   "text": "Write the conditions for the critical section problem.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "1c",
+   "text": "Define (a) Thrashing (b) Demand Paging.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "1d",
+   "text": "Explain the working principle of the disk operations?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "1e",
+   "text": "Demonstrate an access matrix in protecting the file system and Domain Switch scenario?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "1f",
+   "text": "Explain the need for a firewall in a system.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "2a",
+   "text": "Explain the different process states with diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "2b",
+   "text": "Describe operating system structure and services?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "3a",
+   "text": "Discuss the deadlock detection methods and write an algorithm for Banker's Algorithm?",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "3b",
+   "text": "Draw the Gantt chart for processes P1, P2, P3, P4 with burst times 6, 8, 7, 3 respectively; apply a shortest job scheduling algorithm?",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "4a",
+   "text": "Describe different types of directory structure?",
+   "marks": 5,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "4b",
+   "text": "Explain the segmentation table and draw the logical view of segmentation?",
+   "marks": 7,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "5a",
+   "text": "Explain the RAID structure in secondary storage.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "5b",
+   "text": "Describe different disk attachment techniques.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "6a",
+   "text": "Discuss how cryptography empowers security and tools utility.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "6b",
+   "text": "What are the goals of protection in security?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "7a",
+   "text": "What are different types of program threats, explain in detail.",
+   "marks": 5,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_III_CSD",
+   "qno": "7b",
+   "text": "Solve the SSTF disk scheduling algorithm for a disk queue with requests for I/O to blocks on cylinders 98, 183, 37, 122, 14, 124, 65, 67; head starts at 53.",
+   "marks": 7,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "1a",
+   "text": "List the name of scheduling criteria.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "1b",
+   "text": "What is fragmentation? Distinguish between internal and external fragmentation.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "1c",
+   "text": "List out necessary condition for deadlock.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "1d",
+   "text": "Define: (i) Seek Time (ii) Rotational latency.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "1e",
+   "text": "List the features of Linux system.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "1f",
+   "text": "What is Race condition? Give an example.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "2a",
+   "text": "Discuss dining philosopher problem using semaphore.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "2b",
+   "text": "Define scheduling and explain scheduling criteria.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "3a",
+   "text": "Explain memory management, requirement and function of memory management.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "3b",
+   "text": "Explain paging with neat diagram.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "4a",
+   "text": "Write a Banker's algorithm for deadlock avoidance and explain it with an example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "4b",
+   "text": "Explain deadlock recovery method.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "5",
+   "text": "Calculate the total number of head movement. Suppose the disk request queue contains set of references for blocks 76, 124, 17, 269, 20, 29, 137: (1) FCFS (2) SSTF (3) SCAN.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "6a",
+   "text": "Discuss the memory management function in Linux system.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "6b",
+   "text": "Discuss in detail the file system in LINUX system.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL6",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "7a",
+   "text": "Explain contiguous memory allocation.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024_V_AUG",
+   "qno": "7b",
+   "text": "Define process, Explain process state model with neat diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "1a",
+   "text": "Differentiate Pre-emptive and Non-pre-emptive scheduling algorithms.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "1b",
+   "text": "What is Resource Allocation Graph? Describe its components.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "1c",
+   "text": "Define a Page Fault? What are the reasons for the Page Fault to occur?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "1d",
+   "text": "What is 'Volume Control Block'? What kind of information is stored in it?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "1e",
+   "text": "What is DOS Attack? Give one technique to avoid it?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "1f",
+   "text": "Define Logical Address Space and Physical Address Space.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "2a",
+   "text": "Define IPC? What is its importance? Explain any two IPC Mechanisms with neat diagrams.",
+   "marks": 5,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "2b",
+   "text": "Define Operating System. Explain different Computing Environments in detail.",
+   "marks": 7,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "3",
+   "text": "Draw Gantt Chart and find Average Waiting Time and Average Turnaround Time using (i) FCFS and (ii) SJF algorithm, for processes P0 (0,8), P1 (1,5), P2 (2,10), P3 (3,4) [arrival, burst].",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "4a",
+   "text": "Explain the First Fit, Best Fit and Worst Fit allocation algorithms with suitable example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "4b",
+   "text": "What is the need of Page replacement? List various page replacement algorithms.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "5a",
+   "text": "List different File Allocation Methods? Explain them in detail with the help of diagrams.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "5b",
+   "text": "Explain RAID Structure. List the different Levels in RAID. Briefly explain them.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "6a",
+   "text": "Define Access Matrix. Explain any three of its implementation Methods.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "6b",
+   "text": "Define the terms, Security and Protection. List and explain different Security Problems.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "7a",
+   "text": "Differentiate between Internal and External Fragmentation?",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV",
+   "qno": "7b",
+   "text": "What are Network Threats? Briefly describe them.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "1a",
+   "text": "List Types of System calls.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "1b",
+   "text": "Differentiate between Deadlock Avoidance and Deadlock Detection.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "1c",
+   "text": "What is meant by Address binding.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "1d",
+   "text": "What is meant by Constant Angular Velocity (CAV) based on Disk structure.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "1e",
+   "text": "List the Goals of protection.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "1f",
+   "text": "State file mounting.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "2a",
+   "text": "Discuss about Storage Structure with its hierarchy.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "2b",
+   "text": "Describe inter process communication and communication in client/server system.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "3a",
+   "text": "Calculate average waiting time based on Shortest-Job-First Scheduling.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "3b",
+   "text": "Explain about critical section problem.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "4a",
+   "text": "Explain about page fault handling mechanism based on Demand paging.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "4b",
+   "text": "Classify various file Access methods.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "5a",
+   "text": "Discuss various levels of Redundant Arrays of Independent Disks.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "5b",
+   "text": "Explain about Virtual File System.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "6a",
+   "text": "Explain Domain structure based on Domain Protection.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "6b",
+   "text": "Analyze about Stack and Buffer Overflow based on Program threats.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_III_CSD",
+   "qno": "7",
+   "text": "Illustrate FCFS and SJF algorithms for the following processes, calculate average waiting time, the order of process entry is p2, p1, p3: P1 (24), P2 (3), P3 (3) [burst times].",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "1a",
+   "text": "Define Operating System list out the function of Operating System.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "1b",
+   "text": "Explain Demand paging.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "1c",
+   "text": "What is Deadlock? List four necessary condition for deadlock situation to arise?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "1d",
+   "text": "Define: (a) Seek Time (b) Rotational latency.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "1e",
+   "text": "What is the use of kernel modules in Linux.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "1f",
+   "text": "What is a file?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "2a",
+   "text": "Write six differences between thread and process.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "2b",
+   "text": "Explain PCB with neat diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "3",
+   "text": "Evaluate page replacement algorithm: (1) FIFO (2) LRU (3) Optimal Page Replacement. Consider the page reference string 1,2,3,4,2,1,5,6,2,1,2,3,7,6,3,2,1,2,3,6. Assume Three and Four Frames.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "4a",
+   "text": "Demonstrate resource allocation graph with and without deadlock.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "4b",
+   "text": "Explain the methods for handling a Deadlock.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "5",
+   "text": "Calculate the total number of head movement with the help of below algorithm. Suppose the disk request queue contains set of references for blocks. Current head position is 50. Queue: 76, 124, 17, 269, 20, 29, 137, 50. (1) FCFS (2) SSTF (3) SCAN.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "6a",
+   "text": "Explain in detail the features of tertiary storage.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "6b",
+   "text": "Explain Stable storage implementation in Windows NT.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V",
+   "qno": "7",
+   "text": "Explain file system structure with neat diagram.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  }
+ ],
+ "topics": [
+  {
+   "topic": "CPU scheduling — numericals (Gantt chart, avg waiting / turnaround time)",
+   "unit": "Unit II",
+   "question": "Draw Gantt charts and calculate average waiting time and average turnaround time using FCFS, SJF and Round Robin (time quantum q=3) for the given processes. Model-paper data (SET-2 Q3b): P1 arrival 2 burst 8; P2 0/6; P3 2/1; P4 5/9; P5 3/3.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2024_III_CSD",
+    "P2025_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U2 Q7, Q8; SAQ U2 Q11, Q12, Q13",
+   "model_ref": "SET-2 Q3b",
+   "topic_id": "H01"
+  },
+  {
+   "topic": "CPU scheduling — criteria and comparison of algorithms",
+   "unit": "Unit II",
+   "question": "Explain CPU scheduling criteria and compare FCFS, SJF, Priority and Round Robin scheduling algorithms with examples.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2023_IV",
+    "P2024_V_AUG"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP]",
+   "imp_ref": "LAQ U2 Q6, Q7; SAQ U2 Q10, Q13",
+   "model_ref": "",
+   "topic_id": "H02"
+  },
+  {
+   "topic": "Deadlock — necessary conditions",
+   "unit": "Unit II",
+   "question": "Define deadlock and explain the necessary conditions for deadlock to occur.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2024_V_AUG",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_ref": "LAQ U2 Q14; SAQ U2 Q19",
+   "model_ref": "",
+   "topic_id": "H03"
+  },
+  {
+   "topic": "Deadlock handling — prevention, avoidance, detection, recovery",
+   "unit": "Unit II",
+   "question": "Explain the methods for handling deadlock — prevention, avoidance, detection and recovery — with examples.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL5",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2024_III_CSD",
+    "P2024_V_AUG",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_ref": "LAQ U2 Q15; SAQ U2 Q20",
+   "model_ref": "",
+   "topic_id": "H04"
+  },
+  {
+   "topic": "Resource Allocation Graph (RAG)",
+   "unit": "Unit II",
+   "question": "Explain the Resource Allocation Graph with and without deadlock, with examples.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2025_IV",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_ref": "LAQ U2 Q14",
+   "model_ref": "",
+   "topic_id": "H05"
+  },
+  {
+   "topic": "Process concept, states and state transition diagram",
+   "unit": "Unit II",
+   "question": "Define a process. Explain the process states and the process state transition diagram with a neat diagram.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2024_V_FEB",
+    "P2024_III_CSD",
+    "P2024_V_AUG"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP, Model Paper]",
+   "imp_ref": "LAQ U1 Q9, U2 Q1; SAQ U1 Q14, U2 Q2",
+   "model_ref": "SET-1 Q3a; SET-2 Q3a",
+   "topic_id": "H06"
+  },
+  {
+   "topic": "Process Control Block (PCB)",
+   "unit": "Unit II",
+   "question": "Define a process. Explain the Process Control Block (PCB) with a neat diagram.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_V_FEB",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U2 Q1; SAQ U2 Q1",
+   "model_ref": "SET-1 Q1b",
+   "topic_id": "H07"
+  },
+  {
+   "topic": "Inter-Process Communication (IPC)",
+   "unit": "Unit II",
+   "question": "What is Inter-Process Communication (IPC)? Compare shared memory and message passing models with suitable examples.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2025_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U2 Q4, Q5; SAQ U2 Q7, Q8, Q9",
+   "model_ref": "SET-1 Q3b",
+   "topic_id": "H08"
+  },
+  {
+   "topic": "Critical section problem and race conditions",
+   "unit": "Unit II",
+   "question": "Explain the critical section problem and race conditions with examples.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_III_CSD",
+    "P2024_V_AUG",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_ref": "LAQ U2 Q9; SAQ U2 Q14",
+   "model_ref": "",
+   "topic_id": "H09"
+  },
+  {
+   "topic": "Demand paging and page-fault handling",
+   "unit": "Unit III",
+   "question": "Explain demand paging in detail. Discuss page faults and page-fault handling with neat diagrams.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_III_CSD",
+    "P2025_III_CSD",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U3 Q8; SAQ U3 Q9, Q10",
+   "model_ref": "SET-1 Q1c; SET-2 Q4b",
+   "topic_id": "H10"
+  },
+  {
+   "topic": "Page replacement algorithms — FIFO, LRU, Optimal (+ numerical)",
+   "unit": "Unit III",
+   "question": "Explain page replacement algorithms — FIFO, LRU and Optimal — with examples. Apply them to a reference string and compare the number of page faults. Model-paper data (SET-1 Q4b): string 7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1, three-page frames.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2024_V_FEB",
+    "P2025_IV",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U3 Q10; SAQ U3 Q12",
+   "model_ref": "SET-1 Q4b",
+   "topic_id": "H11"
+  },
+  {
+   "topic": "Thrashing (and Belady's anomaly)",
+   "unit": "Unit III",
+   "question": "What is thrashing? Explain its causes, effects and prevention/control techniques.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2023_IV",
+    "P2024_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP, Model Paper]",
+   "imp_ref": "LAQ U3 Q12; SAQ U3 Q14",
+   "model_ref": "SET-2 Q1c",
+   "topic_id": "H12"
+  },
+  {
+   "topic": "Paging and segmentation",
+   "unit": "Unit III",
+   "question": "Explain paging and segmentation. Differentiate between paging and segmentation, and explain segmentation with paging.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2024_V_FEB",
+    "P2024_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP]",
+   "imp_ref": "LAQ U3 Q6; SAQ U3 Q8",
+   "model_ref": "",
+   "topic_id": "H13"
+  },
+  {
+   "topic": "Fragmentation and contiguous memory allocation",
+   "unit": "Unit III",
+   "question": "Differentiate between internal and external fragmentation. Explain contiguous memory allocation.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_V_FEB",
+    "P2024_V_AUG",
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_ref": "LAQ U3 Q3; SAQ U3 Q3, Q4",
+   "model_ref": "",
+   "topic_id": "H14"
+  },
+  {
+   "topic": "File concept, attributes, operations, access methods, directory structure",
+   "unit": "Unit III",
+   "question": "Explain the file concept, file attributes and operations, access methods and directory structure.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL5",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_III_CSD",
+    "P2025_III_CSD",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_ref": "LAQ U3 Q15; SAQ U3 Q18, Q19, Q20",
+   "model_ref": "",
+   "topic_id": "H15"
+  },
+  {
+   "topic": "Operating system — definition, functions, objectives, services",
+   "unit": "Unit I",
+   "question": "Define an operating system. Explain its functions, objectives, goals and services.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2024_III_CSD",
+    "P2025_IV",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U1 Q1, Q2; SAQ U1 Q1, Q2",
+   "model_ref": "SET-2 Q1a, Q2b",
+   "topic_id": "H16"
+  },
+  {
+   "topic": "Storage structure / storage hierarchy",
+   "unit": "Unit I",
+   "question": "Describe the storage structure / storage hierarchy of a computer system. Compare registers, cache memory, main memory and secondary storage.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_III_CSD",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U1 Q4; SAQ U1 Q6",
+   "model_ref": "SET-1 Q1a, Q2a",
+   "topic_id": "H17"
+  },
+  {
+   "topic": "Operating system structure (layered, monolithic, microkernel, hybrid)",
+   "unit": "Unit I",
+   "question": "Explain the structure of an operating system — layered, monolithic, microkernel, modular and hybrid — with advantages and disadvantages.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2024_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP]",
+   "imp_ref": "LAQ U1 Q5; SAQ U1 Q8, Q9, Q10",
+   "model_ref": "",
+   "topic_id": "H18"
+  },
+  {
+   "topic": "System calls",
+   "unit": "Unit I",
+   "question": "Explain system calls. List and explain types of system calls (fork, exec, stat, lseek).",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL3",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2023_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2025, IMP]",
+   "imp_ref": "LAQ U1 Q6",
+   "model_ref": "",
+   "topic_id": "H19"
+  },
+  {
+   "topic": "Preemptive vs non-preemptive; multiprogramming vs multitasking",
+   "unit": "Unit I",
+   "question": "Differentiate between preemptive and non-preemptive scheduling / multiprogramming. Explain multiprogramming and multitasking.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2025, IMP]",
+   "imp_ref": "LAQ U1 Q8; SAQ U1 Q11, Q12",
+   "model_ref": "",
+   "topic_id": "H20"
+  },
+  {
+   "topic": "Disk scheduling — algorithms and numericals (head movement)",
+   "unit": "Unit IV",
+   "question": "Explain disk scheduling algorithms (FCFS, SSTF, SCAN, LOOK, C-SCAN, C-LOOK) and calculate total head movement for a given disk queue. Typical data: head at 53, queue 98, 183, 37, 122, 14, 124, 65, 67.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_V_FEB",
+    "P2024_III_CSD",
+    "P2024_V_AUG",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_ref": "LAQ U4 Q11; SAQ U4 Q14",
+   "model_ref": "",
+   "topic_id": "H21"
+  },
+  {
+   "topic": "File system structure, implementation and File Control Block (FCB)",
+   "unit": "Unit IV",
+   "question": "Explain the file system structure and file system implementation — organisation, File Control Block (FCB) and in-memory file system structures — with diagrams.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_V_AUG",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U4 Q1, Q2; SAQ U4 Q1, Q2, Q3",
+   "model_ref": "SET-1 Q5a; SET-2 Q5b",
+   "topic_id": "H22"
+  },
+  {
+   "topic": "RAID structure and levels",
+   "unit": "Unit IV",
+   "question": "Explain RAID structure and compare RAID levels 0, 1, 5 and 6 (features and fault tolerance).",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_III_CSD",
+    "P2025_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U4 Q13; SAQ U4 Q16, Q17",
+   "model_ref": "SET-1 Q5b; SET-2 Q1d",
+   "topic_id": "H23"
+  },
+  {
+   "topic": "Disk structure, disk operations, seek time, rotational latency",
+   "unit": "Unit IV",
+   "question": "Explain the physical structure of a hard disk / disk structure, disk operations, seek time and rotational latency.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2024_III_CSD",
+    "P2024_V_FEB",
+    "P2024_V_AUG",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP]",
+   "imp_ref": "LAQ U4 Q11; SAQ U4 Q14",
+   "model_ref": "",
+   "topic_id": "H24"
+  },
+  {
+   "topic": "Tertiary storage and stable storage (Windows NT)",
+   "unit": "Unit IV",
+   "question": "Explain tertiary storage structure and stable storage implementation in Windows NT.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_V_FEB",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP]",
+   "imp_ref": "LAQ U4 Q14, Q15; SAQ U4 Q18, Q19, Q20",
+   "model_ref": "",
+   "topic_id": "H25"
+  },
+  {
+   "topic": "Goals and principles of protection",
+   "unit": "Unit V",
+   "question": "Explain the goals and principles of protection in operating systems.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_III_CSD",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q1, Q2; SAQ U5 Q1, Q2",
+   "model_ref": "SET-1 Q1e, Q6a; SET-2 Q6a",
+   "topic_id": "H26"
+  },
+  {
+   "topic": "Domain of protection / domain structure",
+   "unit": "Unit V",
+   "question": "Explain the domain of protection and domain structure, with examples.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q3; SAQ U5 Q3",
+   "model_ref": "SET-1 Q6a",
+   "topic_id": "H27"
+  },
+  {
+   "topic": "Access matrix and its implementation (ACL, capability lists)",
+   "unit": "Unit V",
+   "question": "Explain the access matrix model and its implementation — global table, access-control lists and capability lists.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_III_CSD",
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q4, Q5; SAQ U5 Q4, Q5",
+   "model_ref": "SET-1 Q6b; SET-2 Q1e",
+   "topic_id": "H28"
+  },
+  {
+   "topic": "Security vs protection",
+   "unit": "Unit V",
+   "question": "Differentiate between security and protection in operating systems.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2025, IMP]",
+   "imp_ref": "LAQ U1 Q12, U5 Q8; SAQ U1 Q17, U5 Q20",
+   "model_ref": "",
+   "topic_id": "H29"
+  },
+  {
+   "topic": "Cryptography",
+   "unit": "Unit V",
+   "question": "What is cryptography? Explain symmetric-key (and asymmetric-key) cryptography as a security tool, with a diagram.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL5",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2023_IV",
+    "P2024_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q11; SAQ U5 Q12, Q13",
+   "model_ref": "SET-2 Q7",
+   "topic_id": "H30"
+  },
+  {
+   "topic": "Firewalls",
+   "unit": "Unit V",
+   "question": "Discuss the use of firewalls in protecting systems and networks.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL5",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P2023_III_CSD",
+    "P2024_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q14; SAQ U5 Q17",
+   "model_ref": "SET-2 Q7",
+   "topic_id": "H31"
+  },
+  {
+   "topic": "Program, system and network threats",
+   "unit": "Unit V",
+   "question": "Explain program threats (Trojan horse, trap door, logic bomb, buffer overflow, virus) and system/network threats (worms, DoS, port scanning, spoofing, sniffing).",
+   "marks": null,
+   "co": "CO6",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2023_IV",
+    "P2024_III_CSD",
+    "P2025_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q9, Q10; SAQ U5 Q9, Q10, Q11",
+   "model_ref": "SET-1 Q1f, Q7; SET-2 Q7",
+   "topic_id": "H32"
+  },
+  {
+   "topic": "Linux — features, file system, memory management, scheduling, security",
+   "unit": "Unit V",
+   "question": "Explain Linux: its features, file system, memory management, process scheduling and security.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL4",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2024_V_FEB",
+    "P2024_V_AUG",
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "[2024, 2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q15; SAQ U5 Q18, Q19",
+   "model_ref": "SET-2 Q7",
+   "topic_id": "H33"
+  },
+  {
+   "topic": "Types of operating systems",
+   "unit": "Unit I",
+   "question": "Compare batch, multiprogramming, multitasking, time-sharing and real-time operating systems.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL4",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P2023_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, IMP]",
+   "imp_ref": "LAQ U1 Q13; SAQ U1 Q11, Q12",
+   "model_ref": "",
+   "topic_id": "M01"
+  },
+  {
+   "topic": "Semaphores",
+   "unit": "Unit II",
+   "question": "Explain semaphores — binary and counting — and their operations, with examples.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2024_V_FEB"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_ref": "LAQ U2 Q11; SAQ U2 Q16",
+   "model_ref": "",
+   "topic_id": "M02"
+  },
+  {
+   "topic": "Dining Philosophers problem",
+   "unit": "Unit II",
+   "question": "Discuss the dining philosophers problem using semaphores (and monitors).",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL4",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2024_V_AUG"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_ref": "LAQ U2 Q12; SAQ U2 Q17",
+   "model_ref": "",
+   "topic_id": "M03"
+  },
+  {
+   "topic": "Banker's algorithm (deadlock avoidance)",
+   "unit": "Unit II",
+   "question": "Write the Banker's algorithm for deadlock avoidance and explain it with an example.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2024_III_CSD",
+    "P2024_V_AUG"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_ref": "LAQ U2 Q15",
+   "model_ref": "",
+   "topic_id": "M04"
+  },
+  {
+   "topic": "Deadlock avoidance vs detection",
+   "unit": "Unit II",
+   "question": "Differentiate between deadlock avoidance and deadlock detection.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_ref": "LAQ U2 Q15; SAQ U2 Q20",
+   "model_ref": "",
+   "topic_id": "M05"
+  },
+  {
+   "topic": "Memory management — fundamentals",
+   "unit": "Unit III",
+   "question": "Explain memory management: its background, requirements and responsibilities.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2024_V_AUG"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP, Model Paper]",
+   "imp_ref": "LAQ U3 Q1, U1 Q10; SAQ U3 Q1",
+   "model_ref": "SET-2 Q4a",
+   "topic_id": "M06"
+  },
+  {
+   "topic": "Paging in detail",
+   "unit": "Unit III",
+   "question": "Explain paging in detail — logical address, physical address, page tables and address translation — with a neat diagram.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2024_V_AUG"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_ref": "LAQ U3 Q4, Q5; SAQ U3 Q5, Q6, Q7",
+   "model_ref": "",
+   "topic_id": "M07"
+  },
+  {
+   "topic": "Virtual memory",
+   "unit": "Unit III",
+   "question": "Explain virtual memory and how it is implemented. Discuss its advantages.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P2023_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, IMP]",
+   "imp_ref": "LAQ U3 Q7",
+   "model_ref": "",
+   "topic_id": "M08"
+  },
+  {
+   "topic": "Effective access time (numerical / formula)",
+   "unit": "Unit III",
+   "question": "Calculate effective memory access time for a given page-hit ratio (and state the formula). Example: memory access time 1 microsec, page fault service time 10 millisec, 99.99% page hit ratio.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P2023_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, IMP, Model Paper]",
+   "imp_ref": "SAQ U3 Q10",
+   "model_ref": "SET-2 Q4b",
+   "topic_id": "M09"
+  },
+  {
+   "topic": "Logical vs physical address space; address binding",
+   "unit": "Unit III",
+   "question": "Define logical and physical address space. What is address binding?",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_IV",
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_ref": "LAQ U3 Q4; SAQ U3 Q6",
+   "model_ref": "",
+   "topic_id": "M10"
+  },
+  {
+   "topic": "File allocation methods",
+   "unit": "Unit IV",
+   "question": "Compare contiguous, linked and indexed file-allocation methods with examples.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP, Model Paper]",
+   "imp_ref": "LAQ U4 Q4; SAQ U4 Q6",
+   "model_ref": "SET-2 Q5a",
+   "topic_id": "M11"
+  },
+  {
+   "topic": "Disk attachment techniques",
+   "unit": "Unit IV",
+   "question": "Explain disk attachment methods — host-attached storage, network-attached storage and storage area networks.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL4",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2024_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2024, IMP]",
+   "imp_ref": "LAQ U4 Q12; SAQ U4 Q15",
+   "model_ref": "",
+   "topic_id": "M12"
+  },
+  {
+   "topic": "Network File System (NFS)",
+   "unit": "Unit IV",
+   "question": "Explain the Network File System (NFS) — architecture, components, working and protocols.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P2023_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, IMP]",
+   "imp_ref": "LAQ U4 Q9; SAQ U4 Q12",
+   "model_ref": "",
+   "topic_id": "M13"
+  },
+  {
+   "topic": "File mounting",
+   "unit": "Unit III",
+   "question": "State what file mounting is.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_ref": "LAQ U3 Q15",
+   "model_ref": "",
+   "topic_id": "M14"
+  },
+  {
+   "topic": "User authentication",
+   "unit": "Unit V",
+   "question": "Explain user authentication methods and how authentication protects an operating system from unauthorised access.",
+   "marks": null,
+   "co": "CO6",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P2023_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2023, IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q12; SAQ U5 Q14, Q15, Q19",
+   "model_ref": "SET-2 Q1f, Q7",
+   "topic_id": "M15"
+  },
+  {
+   "topic": "Security problem in operating systems",
+   "unit": "Unit V",
+   "question": "Explain the security problem in operating systems — objectives of computer security and common security challenges.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "[2025, IMP]",
+   "imp_ref": "LAQ U5 Q8; SAQ U5 Q8",
+   "model_ref": "",
+   "topic_id": "M16"
+  },
+  {
+   "topic": "Thread vs process",
+   "unit": "Unit II",
+   "question": "Write six differences between a thread and a process.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_V"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_ref": "",
+   "model_ref": "",
+   "topic_id": "L01"
+  },
+  {
+   "topic": "First Fit, Best Fit, Worst Fit allocation",
+   "unit": "Unit III",
+   "question": "Explain the First Fit, Best Fit and Worst Fit allocation algorithms with a suitable example.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_ref": "",
+   "model_ref": "",
+   "topic_id": "L02"
+  },
+  {
+   "topic": "Virtual File System (VFS)",
+   "unit": "Unit IV",
+   "question": "Explain the Virtual File System (VFS).",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_ref": "",
+   "model_ref": "",
+   "topic_id": "L03"
+  },
+  {
+   "topic": "Maximum file size (numerical)",
+   "unit": "Unit IV",
+   "question": "What is the maximum file size supported by a file system with 16 direct blocks, one single indirect and one double indirect block? Disk block size 512 bytes, disk block number 4 bytes.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P2023_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2023]",
+   "imp_ref": "",
+   "model_ref": "",
+   "topic_id": "L04"
+  },
+  {
+   "topic": "Volume Control Block (VCB)",
+   "unit": "Unit IV",
+   "question": "What is a Volume Control Block? What kind of information is stored in it?",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_IV"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_ref": "",
+   "model_ref": "",
+   "topic_id": "L05"
+  },
+  {
+   "topic": "Constant Angular Velocity (CAV)",
+   "unit": "Unit IV",
+   "question": "What is meant by Constant Angular Velocity (CAV) based on disk structure?",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P2025_III_CSD"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "[2025]",
+   "imp_ref": "",
+   "model_ref": "",
+   "topic_id": "L06"
+  },
+  {
+   "topic": "Computer system operation — CPU, memory, I/O, interrupts, controllers",
+   "unit": "Unit I",
+   "question": "Describe the operation of a computer system. Explain the roles of the CPU, memory, I/O devices, interrupts and device controllers during system operation.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP, Model Paper]",
+   "imp_ref": "LAQ U1 Q3; SAQ U1 Q3, Q5",
+   "model_ref": "SET-2 Q2a",
+   "topic_id": "N01"
+  },
+  {
+   "topic": "Single-processor, multiprocessor and clustered systems",
+   "unit": "Unit I",
+   "question": "Compare single-processor, multiprocessor and clustered systems with suitable examples.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP, Model Paper]",
+   "imp_ref": "LAQ U1 Q7; SAQ U1 Q13",
+   "model_ref": "SET-1 Q2b",
+   "topic_id": "N02"
+  },
+  {
+   "topic": "Booting process",
+   "unit": "Unit I",
+   "question": "Explain the booting process of a computer system — BIOS/UEFI, bootstrap loader, kernel loading and system initialisation.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U1 Q14; SAQ U1 Q19",
+   "model_ref": "",
+   "topic_id": "N03"
+  },
+  {
+   "topic": "Operating system operations (dual-mode, interrupts, timers)",
+   "unit": "Unit I",
+   "question": "Explain operating system operations — dual-mode operation, interrupts, timers and system calls — with neat diagrams.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U1 Q6; SAQ U1 Q4, Q5, Q18",
+   "model_ref": "",
+   "topic_id": "N04"
+  },
+  {
+   "topic": "Evolution of operating systems",
+   "unit": "Unit I",
+   "question": "Discuss the evolution of operating systems from early computer systems to modern operating systems.",
+   "marks": null,
+   "co": "CO1",
+   "btl": "BTL5",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U1 Q15",
+   "model_ref": "",
+   "topic_id": "N05"
+  },
+  {
+   "topic": "Program vs process",
+   "unit": "Unit II",
+   "question": "Differentiate between program and process.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP, Model Paper]",
+   "imp_ref": "SAQ U2 Q3",
+   "model_ref": "SET-2 Q1b",
+   "topic_id": "N06"
+  },
+  {
+   "topic": "Swapping",
+   "unit": "Unit III",
+   "question": "Discuss swapping in detail — working, advantages, disadvantages and applications — with examples.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP, Model Paper]",
+   "imp_ref": "LAQ U3 Q2; SAQ U3 Q2",
+   "model_ref": "SET-1 Q4a",
+   "topic_id": "N07"
+  },
+  {
+   "topic": "Frame allocation, copy-on-write, memory-mapped files, kernel memory",
+   "unit": "Unit III",
+   "question": "Explain frame allocation strategies, copy-on-write, memory-mapped files and kernel memory allocation (buddy system, slab allocation).",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U3 Q9, Q11, Q13, Q14; SAQ U3 Q11, Q13, Q15, Q16, Q17",
+   "model_ref": "",
+   "topic_id": "N08"
+  },
+  {
+   "topic": "Directory implementation",
+   "unit": "Unit IV",
+   "question": "Explain directory implementation — linear list and hash table techniques — with examples.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL4",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U4 Q3; SAQ U4 Q4, Q5",
+   "model_ref": "",
+   "topic_id": "N09"
+  },
+  {
+   "topic": "Free-space management",
+   "unit": "Unit IV",
+   "question": "Explain free-space management techniques — bit vector, linked list, grouping and counting methods.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U4 Q5; SAQ U4 Q7, Q8",
+   "model_ref": "",
+   "topic_id": "N10"
+  },
+  {
+   "topic": "Mass storage, file-system efficiency, recovery, log-structured FS",
+   "unit": "Unit IV",
+   "question": "Explain the mass storage structure, factors affecting file-system efficiency and performance, file-system recovery, and log-structured file systems.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U4 Q6, Q7, Q8, Q10; SAQ U4 Q9, Q10, Q11, Q13",
+   "model_ref": "",
+   "topic_id": "N11"
+  },
+  {
+   "topic": "Access control mechanisms / models",
+   "unit": "Unit V",
+   "question": "Explain access control mechanisms in operating systems — different access control models and authorisation techniques.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q6; SAQ U5 Q6",
+   "model_ref": "SET-2 Q6b",
+   "topic_id": "N12"
+  },
+  {
+   "topic": "Revocation of access rights",
+   "unit": "Unit V",
+   "question": "Explain the revocation of access rights — immediate and delayed, selective and partial revocation.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "BTL4",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP]",
+   "imp_ref": "LAQ U5 Q7; SAQ U5 Q7",
+   "model_ref": "",
+   "topic_id": "N13"
+  },
+  {
+   "topic": "Security defences (antivirus, IDS, auditing)",
+   "unit": "Unit V",
+   "question": "Explain security defences in operating systems — antivirus software, intrusion detection systems, auditing and security updates.",
+   "marks": null,
+   "co": "CO6",
+   "btl": "BTL4",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "[IMP, Model Paper]",
+   "imp_ref": "LAQ U5 Q13; SAQ U5 Q16",
+   "model_ref": "SET-2 Q7",
+   "topic_id": "N14"
+  }
+ ],
+ "tier_counts": {
+  "HIGH": 33,
+  "MEDIUM": 16,
+  "LOW": 20
+ },
+ "new_count": 14,
+ "top5_high": [
+  {
+   "topic": "CPU scheduling — numericals (Gantt chart, avg waiting / turnaround time)",
+   "unit": "Unit II",
+   "question": "Draw Gantt charts and calculate average waiting time and average turnaround time using FCFS, SJF and Round Robin (time quantum q=3) for the given processes. Model-paper data (SET-2 Q3b): P1 arrival 2 burst 8; P2 0/6; P3 2/1; P4 5/9; P5 3/3.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL3",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+  },
+  {
+   "topic": "Demand paging and page-fault handling",
+   "unit": "Unit III",
+   "question": "Explain demand paging in detail. Discuss page faults and page-fault handling with neat diagrams.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+  },
+  {
+   "topic": "Page replacement algorithms — FIFO, LRU, Optimal (+ numerical)",
+   "unit": "Unit III",
+   "question": "Explain page replacement algorithms — FIFO, LRU and Optimal — with examples. Apply them to a reference string and compare the number of page faults. Model-paper data (SET-1 Q4b): string 7,0,1,2,0,3,0,4,2,3,0,3,2,1,2,0,1,7,0,1, three-page frames.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "BTL3",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+  },
+  {
+   "topic": "Disk scheduling — algorithms and numericals (head movement)",
+   "unit": "Unit IV",
+   "question": "Explain disk scheduling algorithms (FCFS, SSTF, SCAN, LOOK, C-SCAN, C-LOOK) and calculate total head movement for a given disk queue. Typical data: head at 53, queue 98, 183, 37, 122, 14, 124, 65, 67.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "BTL4",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  },
+  {
+   "topic": "Deadlock — necessary conditions",
+   "unit": "Unit II",
+   "question": "Define deadlock and explain the necessary conditions for deadlock to occur.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "[2023, 2024, 2025, IMP]"
+  }
+ ],
+ "imp_sources": [],
+ "notes": "Topic-level marks are not mapped per topic (topics paraphrase questions); per-question marks are in questions[]. {'papers_listed': 10, 'papers_extracted': 8, 'papers_blocked': 2, 'questions_extracted': 139}"
+}

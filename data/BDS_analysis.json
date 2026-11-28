@@ -1,0 +1,1783 @@
+{
+ "subject": "BDS",
+ "subject_full": "Basics of Data Science",
+ "exam": "Fri 11 Dec 2026, 10:00 AM-1:00 PM",
+ "method": "Grouped by topic across Lords LR21 papers (2023-2025). HIGH: 2-3 years AND in imp/model paper. MEDIUM: 1 year + in imp, or 2 years without imp. LOW: 1 year only, or imp only. NEW = never asked before but in imp (counted under LOW with is_new=true).",
+ "honest_limits": [
+  "Dec 2026 is the FIRST LR24 V-sem SEE, so no 3-year LR24 V-sem pattern exists.",
+  "This prediction uses LR21 papers where BDS sat in other semesters (IV, V).",
+  "BDS has real V-sem papers Feb 2024, Aug 2024, 2025 (CSE) — a strong base.",
+  "Pattern-based prediction, NOT a guarantee."
+ ],
+ "papers": [
+  {
+   "id": "P2023_IV_CSD",
+   "file": "2023_IV_CSD_Basics_of_Data_Science_LR21_379e0617.pdf",
+   "year": 2023,
+   "semester": null,
+   "department": "CSE (Data Science)",
+   "course_code": "U21CD401",
+   "exam": "B.E. IV-SEM SEE (Regular) Aug-2023",
+   "date": "17/08/2023",
+   "question_count": 18
+  },
+  {
+   "id": "P2024FEB_V_CSD",
+   "file": "2024_Feb2024_V_CSD_Basics_of_Data_Science_LR21_67722e88.pdf",
+   "year": 2024,
+   "semester": null,
+   "department": "CSD (Common to CSE/CSM/CSD/IT/AIML)",
+   "course_code": "U21CS506",
+   "exam": "B.E. V-SEM SEE (Regular) Feb-2024",
+   "date": "27/02/2024",
+   "question_count": 16
+  },
+  {
+   "id": "P2024AUG_V_CSE",
+   "file": "2024_Aug_2024_V_CSE_Basics_of_Data_Science_CSE_7508c4dc.pdf",
+   "year": 2024,
+   "semester": null,
+   "department": "CSE",
+   "course_code": "U21CS506",
+   "exam": "B.E. V-SEM SEE (Backlog) Aug/Sep-2024",
+   "date": "11-09-2024",
+   "question_count": 17
+  },
+  {
+   "id": "P2025_IV_CSD",
+   "file": "2025_IV_CSE_ALLIED_BASICS_OF_DATA_SCIENCE_CSE_f452d1a2.pdf",
+   "year": 2025,
+   "semester": null,
+   "department": "CSE (Data Science)",
+   "course_code": "U21CD401",
+   "exam": "B.E. IV-SEM SEE (Backlog) Jan/Feb-2025",
+   "date": "10-02-2025",
+   "question_count": 17
+  },
+  {
+   "id": "P2025_V_CSE",
+   "file": "2025_V_CSE_Basics_of_Data_Science_a0840ec9.pdf",
+   "year": 2025,
+   "semester": null,
+   "department": "CSE",
+   "course_code": "U21CS506",
+   "exam": "B.E. V-SEM SEE (Backlog) Jan/Feb-2025",
+   "date": "03-02-2025",
+   "question_count": 17
+  }
+ ],
+ "blocked": [
+  {
+   "file": "2024_Aug_2024_IV_CSD_Basics_of_Data_Science_LR21_2afbd012.pdf",
+   "reason": "Scanned image only (1 page, JPEG image, no text layer); pdftotext returns empty. Questions NOT guessed — paper excluded from counts.",
+   "exam": "B.E. IV-SEM SEE Aug-2024, CSD"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "1a",
+   "text": "What is the need of Data Science?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "1b",
+   "text": "Define Data frame with suitable example.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "1c",
+   "text": "List out the different techniques used in data mining.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "1d",
+   "text": "Define Data cleaning. Write the Data Reduction techniques.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "1e",
+   "text": "List out data types in R.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "1f",
+   "text": "Define Jaccard's Index value & Cosine similarity.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "2a",
+   "text": "Explain Structured & Unstructured data with suitable examples.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "2b",
+   "text": "Differentiate between Quantitative vs. Qualitative data by using sample data of coffee shop.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "3a",
+   "text": "What are the five essential steps required in Data Science while extracting data.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "3b",
+   "text": "Explain briefly the different flavors of data.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "4",
+   "text": "Compare the OLTP and OLAP. Write the applications of OLAP. Describe the Major issues in Data Mining.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2/BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "5a",
+   "text": "Briefly explain the Basic Statistical descriptions of Data in Data Mining.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "5b",
+   "text": "Explain Data Reduction & Data Cleaning techniques in Data preprocessing.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "6a",
+   "text": "Briefly explain R-Objects with suitable examples.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "6b",
+   "text": "How we can implement functions in R? Explain with suitable examples.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2023_IV_CSD",
+   "qno": "7",
+   "text": "How data visualizations will be implemented using scatter plot, histogram, Bar chart? Explain with an example.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "1a",
+   "text": "Define Data Preprocessing, write the applications of data science.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "1b",
+   "text": "What are the five essential steps required in data science while extracting data.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "1c",
+   "text": "List out the different techniques used in data mining.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "1d",
+   "text": "Write the applications of Data Mining.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "1e",
+   "text": "Write a short note on R objects. Write the syntax for implementation of matrix in R.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "1f",
+   "text": "Define Jaccard's Index value & Cosine similarity.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "2a",
+   "text": "What is Structured & Unstructured data, mention examples of each.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "2b",
+   "text": "How can we convert unstructured data to structured data.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "3",
+   "text": "State what is data frame and write the syntax for finding rows and columns.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "4a",
+   "text": "Define Data Mining, explain the steps in knowledge discovery from data (KDD).",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "4b",
+   "text": "What type of data can be mined, explain with an example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "5a",
+   "text": "Briefly explain the three Basic Statistical descriptions of Data in Data Mining.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "5b",
+   "text": "Explain Data Preprocessing through Data Reduction & Data Cleaning.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "6a",
+   "text": "What are the control structures of R. Explain each one of them briefly.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "6b",
+   "text": "Explain debugging in R & write the steps for implementation of debugging in R.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024FEB_V_CSD",
+   "qno": "7",
+   "text": "How data visualizations will be implemented using scatter plot, histogram & piecharts, explain with an example.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "1a",
+   "text": "Define Data Science and write three basic areas of Data Science.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "1b",
+   "text": "Write syntax for finding out first 5 rows data from data set using pandas and define series.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "1c",
+   "text": "State what a Data Frame is and write the syntax for finding rows & columns of a data set.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "1d",
+   "text": "What is Data Visualization? How data visualization is implemented?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "1e",
+   "text": "Define Jaccard's Index value & Cosine similarity.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "1f",
+   "text": "What are the different types of ETL operations?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "2",
+   "text": "Explain Spawner - recruit model. How Spawner recruit model is used to find biological health of species.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2/BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "3a",
+   "text": "What are the five essential steps required in Data Science while extracting data.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "3b",
+   "text": "Demonstrate each step with an example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "4a",
+   "text": "Write the steps required to extract data from a data set.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "4b",
+   "text": "What kind of data can be mined in Data Mining.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "5",
+   "text": "What is Data Discretization? Explain some of the important Data Discretization techniques.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "6a",
+   "text": "Write the installation steps of R Software & R Studio.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "6b",
+   "text": "How we can implement Matrix operations in R, explain with examples.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "7a",
+   "text": "Differentiate between OLAP & OLTP.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2024AUG_V_CSE",
+   "qno": "7b",
+   "text": "How Online Analytical Processing (OLAP) is implemented in Data Mining.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "1a",
+   "text": "What is data science? And Why data science?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "1b",
+   "text": "Discuss effective and ineffective visualizations.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "1c",
+   "text": "What is Data Mining?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "1d",
+   "text": "List out various types of ETL operations.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "1e",
+   "text": "List different data types in R?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "1f",
+   "text": "What is the difference between Vector and List in R?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "2",
+   "text": "Differentiate the following three basic classifications of data: (a) Structured versus unstructured data (b) Quantitative versus qualitative data (c) The four levels of data",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "3",
+   "text": "Explain the process of exploring data.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "4a",
+   "text": "Differentiate between OLTP & OLAP",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "4b",
+   "text": "What Kinds of Data Can Be Mined? Explain",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "5a",
+   "text": "Discuss the methods of data cleaning in data mining.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "5b",
+   "text": "List and Discuss data objects and attribute types.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "6",
+   "text": "Briefly explain the installation steps of R Software and R Studio.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_IV_CSD",
+   "qno": "7",
+   "text": "Briefly explain and write the data similarity coefficients of the following: (a) Euclidean (b) Jaccard's Index (c) Cosine Similarity",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "1a",
+   "text": "Define Data Science and write three basic areas of Data Science.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "1b",
+   "text": "List the interesting questions that can be asked to extract data from data set.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "1c",
+   "text": "State what is a Data Frame and write the syntax for finding rows & columns of a data set.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "1d",
+   "text": "What is Data Visualization? How data visualization is implemented?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "1e",
+   "text": "Write a short note on R objects. Write the syntax for implementation of matrix in R.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "1f",
+   "text": "What are the different types of ETL operations?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "2",
+   "text": "Explain Spawner - recruit model. How Spawner recruit model is used to find biological health of species.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2/BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "3a",
+   "text": "What is Structured & Unstructured data, mention examples of each.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "3b",
+   "text": "How can we convert unstructured data to structured data.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "4a",
+   "text": "Define data mining and explain its importance in the information age. / Define Data Mining, write its applications.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "4b",
+   "text": "What type of data can be mined, explain with an example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "5",
+   "text": "Briefly explain & write the data similarity coefficients of the following: (i) Euclidean (ii) Jaccard's Index (iii) Cosine Similarity",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "6a",
+   "text": "What are the control structures of R, Explain each one of them briefly?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "6b",
+   "text": "How are R variables and Data types are declared in R studio.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "7a",
+   "text": "Differentiate between OLAP & OLTP.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2025_V_CSE",
+   "qno": "7b",
+   "text": "Write briefly about relation & transactional database.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  }
+ ],
+ "topics": [
+  {
+   "topic": "What is Data Science — definition, need, applications, three basic areas",
+   "unit": "Unit I",
+   "question": "Define Data Science, write its three basic areas, and explain the need and applications of Data Science.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q1a",
+    "2024 Feb Q1a",
+    "2024 Aug Q1a",
+    "2025 V Q1a",
+    "2025 IV Q1a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+   "unit": "Unit I",
+   "question": "What is structured and unstructured data? Mention examples of each. How can unstructured data be converted to structured data?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q2a",
+    "2024 Feb Q2a+Q2b",
+    "2025 V Q3a+Q3b",
+    "2025 IV Q2"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Quantitative vs qualitative data",
+   "unit": "Unit I",
+   "question": "Differentiate between quantitative and qualitative data by using sample data of a coffee shop.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "2023 Q2b",
+    "2025 IV Q2"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Five essential steps in Data Science while extracting data",
+   "unit": "Unit II",
+   "question": "What are the five essential steps required in Data Science while extracting data? Demonstrate each step with an example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL1",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "2023 Q3a",
+    "2024 Feb Q1b",
+    "2024 Aug Q3a+Q3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Data frame — definition, syntax for rows/columns, first 5 rows (pandas)",
+   "unit": "Unit II",
+   "question": "State what is a data frame and write the syntax for finding rows and columns of a data set. Write the syntax for finding the first 5 rows of a data set using pandas.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q1b",
+    "2024 Feb Q3",
+    "2024 Aug Q1b+Q1c",
+    "2025 V Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Data visualization — what it is and how it is implemented (scatter plot, histogram, bar chart, pie chart)",
+   "unit": "Unit II",
+   "question": "What is data visualization? How is data visualization implemented? How are data visualizations implemented using scatter plot, histogram and bar chart? Explain with an example.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q7",
+    "2024 Feb Q7",
+    "2024 Aug Q1d",
+    "2025 V Q1d"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Techniques used in data mining (list)",
+   "unit": "Unit III",
+   "question": "List out the different techniques used in data mining.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "2023 Q1c",
+    "2024 Feb Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Data mining — definition, KDD steps, applications, importance in the Information Age",
+   "unit": "Unit III",
+   "question": "Define Data Mining, explain the steps in Knowledge Discovery from Data (KDD), and write its applications and importance in the Information Age.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Feb Q4a",
+    "2025 V Q4a",
+    "2025 IV Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Kinds of data that can be mined",
+   "unit": "Unit III",
+   "question": "What kind of data can be mined in Data Mining? Explain with an example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Feb Q4b",
+    "2024 Aug Q4b",
+    "2025 V Q4b",
+    "2025 IV Q4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "OLTP vs OLAP",
+   "unit": "Unit III",
+   "question": "Compare / differentiate between OLTP and OLAP. Write the applications of OLAP.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q4",
+    "2024 Aug Q7a",
+    "2025 V Q7a",
+    "2025 IV Q4a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Similarity coefficients — Euclidean distance, Jaccard's Index, Cosine Similarity",
+   "unit": "Unit IV",
+   "question": "Explain Euclidean distance, Jaccard's Index and Cosine Similarity. State when each measure is suitable. (Short form: Define Jaccard's Index value and Cosine similarity.)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q1f",
+    "2024 Feb Q1f",
+    "2024 Aug Q1e",
+    "2025 V Q5",
+    "2025 IV Q7"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Basic statistical descriptions of data",
+   "unit": "Unit IV",
+   "question": "Briefly explain the basic statistical descriptions of data in Data Mining.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "2023 Q5a",
+    "2024 Feb Q5a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Data cleaning and data reduction (data preprocessing)",
+   "unit": "Unit IV",
+   "question": "Explain Data Reduction and Data Cleaning techniques in Data Preprocessing.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q1d+Q5b",
+    "2024 Feb Q5b",
+    "2025 IV Q5a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "ETL operations (types)",
+   "unit": "Unit IV",
+   "question": "What are the different types of ETL operations? List out various types of ETL operations.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Aug Q1f",
+    "2025 V Q1f",
+    "2025 IV Q1d"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Data types in R",
+   "unit": "Unit V",
+   "question": "List out data types in R. / List different data types in R.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "years": [
+    2023,
+    2025
+   ],
+   "papers": [
+    "2023 Q1e",
+    "2025 IV Q1e",
+    "2025 V Q6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "R objects",
+   "unit": "Unit V",
+   "question": "Briefly explain R objects with suitable examples. (Short form: Write a short note on R objects.)",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "2023 Q6a",
+    "2024 Feb Q1e",
+    "2025 V Q1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Control structures in R",
+   "unit": "Unit V",
+   "question": "What are the control structures of R? Explain each one of them briefly.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Feb Q6a",
+    "2025 V Q6a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Matrix in R — syntax and operations",
+   "unit": "Unit V",
+   "question": "Write the syntax for implementation of matrix in R. How can we implement matrix operations in R? Explain with examples.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Feb Q1e",
+    "2024 Aug Q6b",
+    "2025 V Q1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Installation of R Software and R Studio",
+   "unit": "Unit V",
+   "question": "Write / briefly explain the installation steps of R Software and R Studio.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Aug Q6a",
+    "2025 IV Q6"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Four levels of data",
+   "unit": "Unit I",
+   "question": "Explain the four levels of data and illustrate each level with an appropriate example. (Asked with structured/unstructured and quantitative/qualitative data in one 12-mark question.)",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 IV Q2"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+  },
+  {
+   "topic": "Flavors of data",
+   "unit": "Unit I",
+   "question": "Explain briefly the different flavors of data.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "2023 Q3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2023, IMP, Model Paper"
+  },
+  {
+   "topic": "Process of exploring data",
+   "unit": "Unit II",
+   "question": "Explain the process of exploring data.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL4",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 IV Q3"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+   "unit": "Unit II",
+   "question": "Discuss effective and ineffective visualizations. Explain how graphs, statistics and verbal communication contribute to communicating data insights.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 IV Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper, Related: 2024"
+  },
+  {
+   "topic": "Spawner-recruit model (biological health of species)",
+   "unit": "Unit II",
+   "question": "Explain Spawner-recruit model. How is the Spawner-recruit model used to find the biological health of species?",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "2024 Aug Q2",
+    "2025 V Q2"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, 2025 (NOT in IMP / Model Paper; Dataset 2 in IMP MP5 Q5)"
+  },
+  {
+   "topic": "Data objects and attribute types",
+   "unit": "Unit IV",
+   "question": "List and discuss data objects and attribute types. Discuss nominal, binary, ordinal and numeric attributes with examples.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 IV Q5b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Data discretization techniques",
+   "unit": "Unit IV",
+   "question": "What is Data Discretization? Explain some of the important data discretization techniques.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "2024 Aug Q5"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Data transformation strategies and the ETL process",
+   "unit": "Unit IV",
+   "question": "What is data transformation? Explain the strategies of data transformation. Describe the ETL (Extract, Transform, Load) process and its role in data preprocessing, with a suitable example.",
+   "marks": 7,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "Related: 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Functions in R",
+   "unit": "Unit V",
+   "question": "How can we implement functions in R? Explain with suitable examples.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "2023 Q6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2023, IMP, Model Paper"
+  },
+  {
+   "topic": "Debugging and simulation in R",
+   "unit": "Unit V",
+   "question": "Explain debugging in R and write the steps for implementation of debugging in R. What is meant by debugging and simulation in R?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "2024 Feb Q6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Vector vs List in R",
+   "unit": "Unit V",
+   "question": "What is the difference between Vector and List in R?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 IV Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "R variables and data types declaration in R Studio",
+   "unit": "Unit V",
+   "question": "How are R variables and data types declared in R Studio?",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 V Q6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Interesting questions to extract data from a data set",
+   "unit": "Unit II",
+   "question": "List the interesting questions that can be asked to extract data from a data set.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL4",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "2025 V Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025 only"
+  },
+  {
+   "topic": "Major issues in Data Mining",
+   "unit": "Unit III",
+   "question": "Describe the major issues in Data Mining.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "2023 Q4"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2023 only"
+  },
+  {
+   "topic": "Basic statistical measures / central tendency of a data set",
+   "unit": "Unit IV",
+   "question": "Mention any two basic statistical measures used to describe data. How do you measure the central tendency of a data set?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "2023 (MP1 Q12 partly)"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2023, Related: 2025, IMP (partly)"
+  },
+  {
+   "topic": "Data Science Venn Diagram + terminology",
+   "unit": "Unit I",
+   "question": "Define Data Science and discuss its terminology and applications. Explain how the Data Science Venn Diagram represents the field. (Short form: What are the main components of the Data Science Venn Diagram?)",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2/3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper, Related: 2024"
+  },
+  {
+   "topic": "Titanic dataset as a case study",
+   "unit": "Unit II",
+   "question": "Discuss the Titanic dataset as a case study. Explain how data exploration can help identify patterns and communicate findings.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper, Related: 2024"
+  },
+  {
+   "topic": "Verbal communication in Data Science",
+   "unit": "Unit II",
+   "question": "What is verbal communication in Data Science? Why does effective communication matter in Data Science?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper, Related: 2024"
+  },
+  {
+   "topic": "Five-step evolution of a data science project (Dataset 1 — Yelp, Dataset 2)",
+   "unit": "Unit II",
+   "question": "Describe the five-step evolution of a data science project and explain how datasets are explored. Use Dataset 1 and Dataset 2 as examples where appropriate.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2/3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper, Related: 2024, 2025"
+  },
+  {
+   "topic": "Data warehouse — architecture and characteristics",
+   "unit": "Unit III",
+   "question": "Describe the architecture and characteristics of a data warehouse. (Related long form: Draw and explain the three-tier architecture of a data warehouse in detail.)",
+   "marks": 7,
+   "co": "CO3",
+   "btl": "BTL2/3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper, Related: 2024, 2025"
+  },
+  {
+   "topic": "Database vs data warehouse",
+   "unit": "Unit III",
+   "question": "Differentiate a database from a data warehouse.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "Transactional data and transaction database",
+   "unit": "Unit III",
+   "question": "What is transactional data? Give one example. Explain transactional data and its role in data mining. Discuss the structure of a transaction database with an example.",
+   "marks": 7,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "Graph databases",
+   "unit": "Unit III",
+   "question": "Explain graph databases, their nodes, edges, and properties, and discuss how they represent relationships in data mining.",
+   "marks": 7,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "Data mining and the evolution of Information Technology / the Information Age",
+   "unit": "Unit III",
+   "question": "Explain the relationship between data mining and the evolution of Information Technology. What is meant by the Information Age?",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "R program — vector, list, data frame, operators, loop, debugging",
+   "unit": "Unit V",
+   "question": "Write an R program that creates a vector, a list and a data frame, performs arithmetic and logical operations, and uses a loop or conditional statement. Explain how you would debug the program. (Short form: Write R statements to create a vector and a data frame.)",
+   "marks": 6,
+   "co": "CO6",
+   "btl": "BTL2/3",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper, Related: 2024, 2025"
+  }
+ ],
+ "tier_counts": {
+  "HIGH": 19,
+  "MEDIUM": 12,
+  "LOW": 13
+ },
+ "new_count": 10,
+ "top5_high": [
+  {
+   "topic": "What is Data Science — definition, need, applications, three basic areas",
+   "unit": "Unit I",
+   "question": "Define Data Science, write its three basic areas, and explain the need and applications of Data Science.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+   "unit": "Unit I",
+   "question": "What is structured and unstructured data? Mention examples of each. How can unstructured data be converted to structured data?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Data frame — definition, syntax for rows/columns, first 5 rows (pandas)",
+   "unit": "Unit II",
+   "question": "State what is a data frame and write the syntax for finding rows and columns of a data set. Write the syntax for finding the first 5 rows of a data set using pandas.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "OLTP vs OLAP",
+   "unit": "Unit III",
+   "question": "Compare / differentiate between OLTP and OLAP. Write the applications of OLAP.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Similarity coefficients — Euclidean distance, Jaccard's Index, Cosine Similarity",
+   "unit": "Unit IV",
+   "question": "Explain Euclidean distance, Jaccard's Index and Cosine Similarity. State when each measure is suitable. (Short form: Define Jaccard's Index value and Cosine similarity.)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  }
+ ],
+ "imp_sources": [
+  "imp76: Legezt_Strategy_BDS_Model_Papers_With_Answers.pdf — 76 questions (41 short 2M + 35 long 7M) across 5 model papers",
+  "priority36: Legezt_Strategy_BDS_Model_Paper_Priority_With_Answers.pdf — 36 official model-paper questions starred",
+  "model_docx: BDS_SEE_Model_Question_Paper_CO6_0_f60r.docx — official model paper SET-1 + SET-2 (18 questions each)"
+ ],
+ "notes": "December 2026 is the FIRST LR24 V-semester SEE, so no 3-year LR24 V-semester pattern exists. This prediction uses LR21 papers, where Basics of Data Science sat in other semesters (IV and V). BDS has real V-semester papers for Feb 2024, Aug 2024 and 2025 (CSE) — a strong base. This is a pattern-based prediction, not a guarantee. | Question-count note: questions[] holds 78 entries, but the true sub-question count is 85 — a few entries combine multi-part sub-questions (e.g. 2023 Q4); per-paper question_count fields hold the true counts.",
+ "related_papers_supporting_only": [
+  {
+   "id": "R_FoDS_2024FEB",
+   "subject": "Foundation of Data Science",
+   "year": 2024,
+   "exam": "V-SEM SEE (Regular) Feb-2024, CSM & AIML",
+   "date": "27/02/2024"
+  },
+  {
+   "id": "R_FoDS_2024AUG",
+   "subject": "Foundation of Data Science",
+   "year": 2024,
+   "exam": "V-SEM SEE (Backlog) Aug/Sep-2024, CSM & AIML",
+   "date": "11-09-2024"
+  },
+  {
+   "id": "R_FoDS_2025",
+   "subject": "Foundation of Data Science",
+   "year": 2025,
+   "exam": "V-SEM SEE (Main & Backlog) Jan/Feb-2025, CSM & AIML",
+   "date": "03-02-2025"
+  },
+  {
+   "id": "R_CoDS_2024AUG",
+   "subject": "Computation of Data Science (Honors)",
+   "year": 2024,
+   "exam": "V-SEM SEE (Backlog) Honors Aug/Sep-2024, CSD",
+   "date": "09-09-2024"
+  }
+ ]
+}

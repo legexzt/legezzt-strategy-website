@@ -1,0 +1,1649 @@
+{
+ "subject": "CN",
+ "subject_full": "Computer Networks",
+ "exam": "Tue 15 Dec 2026, 10:00 AM-1:00 PM",
+ "method": "Grouped by topic across Lords LR21 papers (2023-2025). HIGH: 2-3 years AND in imp/model paper. MEDIUM: 1 year + in imp, or 2 years without imp. LOW: 1 year only, or imp only.",
+ "honest_limits": [
+  "Dec 2026 is the FIRST LR24 V-sem SEE, so no 3-year LR24 V-sem pattern exists.",
+  "CN has the THINNEST base of all five subjects: ONLY 2 proper papers, both VI-sem (Aug 2024, Feb 2025), plus 2 related Data Communication & Networks papers used as supporting evidence only.",
+  "No 2023 CN paper exists in the set. Treat this prediction with the most caution.",
+  "Pattern-based prediction, NOT a guarantee."
+ ],
+ "papers": [
+  {
+   "id": "CN_2024",
+   "file": "2024_Aug._2024_VI_CSD_Computer_Networks_LR21_5572f493.pdf",
+   "subject": "Computer Networks",
+   "code": "U21IT602",
+   "year": 2024,
+   "exam": "B.E VI-SEM END EXAMINATION (MAIN)",
+   "date": "28-08-2024",
+   "dept": "CSE, IT, CSM & AIML",
+   "marks": 60,
+   "kind": "CN proper",
+   "question_count": 18
+  },
+  {
+   "id": "CN_2025",
+   "file": "2025_FEB_2025_VI_Computer_Networks_0bb1554c.pdf",
+   "subject": "Computer Networks",
+   "code": "U21IT602",
+   "year": 2025,
+   "exam": "B.E VI-SEM END EXAMINATION (BACKLOG) LR21",
+   "date": "10-02-2025",
+   "dept": "CSE, IT, CSM & AIML",
+   "marks": 60,
+   "kind": "CN proper",
+   "question_count": 18
+  },
+  {
+   "id": "DCN_2024",
+   "file": "related_dcn/2024_Aug._2024_VI_ECE_Data_Communication_and_Networks_LR21_6bc73113.pdf",
+   "subject": "Data Communication and Networks",
+   "code": "U21CS608",
+   "year": 2024,
+   "exam": "B.E VI-SEM END EXAMINATION (MAIN)",
+   "date": "31-08-2024",
+   "dept": "ECE",
+   "marks": 60,
+   "kind": "RELATED DCN - supporting only",
+   "question_count": 18
+  },
+  {
+   "id": "DCN_2025",
+   "file": "related_dcn/2025_FEB_2025_VI_DATA_COMMUNICATION_AND_NETWORKS_0e72ec80.pdf",
+   "subject": "Data Communication and Networks",
+   "code": "U21CS608",
+   "year": 2025,
+   "exam": "B.E VI-SEM END EXAMINATION (BACKLOG) LR21",
+   "date": "12-02-2025",
+   "dept": "ECE",
+   "marks": 60,
+   "kind": "RELATED DCN - supporting only",
+   "question_count": 15
+  }
+ ],
+ "blocked": [],
+ "questions": [
+  {
+   "paper": "CN_2024",
+   "qno": "1a",
+   "text": "For n devices in a network, what is the number of cable links required for a mesh, ring, bus, and star topology?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "1b",
+   "text": "What kind of arithmetic is used to add data items in checksum calculation? What kind of error is undetectable by the checksum?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "1c",
+   "text": "Distinguish between a Bridge and Router.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "1d",
+   "text": "List the transport layer services.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "1e",
+   "text": "Write the importance of POP3 protocol.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "1f",
+   "text": "Describe bit stuffing with a neat example.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "2a",
+   "text": "Illustrate with a neat diagram TCP/IP reference model.",
+   "marks": 7,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "2b",
+   "text": "Differentiate guided and unguided transmission media.",
+   "marks": 5,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "3a",
+   "text": "Explain Go-Back-N algorithm with a neat diagram.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "3b",
+   "text": "Describe how random access is achieved using CSMA technique.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "4a",
+   "text": "Draw a subnet graph and develop the routing table using the distance vector routing algorithm. State the drawbacks of distance vector algorithm.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "4b",
+   "text": "Discuss about Border Gateway Routing protocol (BGP).",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "5a",
+   "text": "List out the various advanced socket system calls and write their syntax.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "5b",
+   "text": "Illustrate connection-less concurrent server process with help of flow chart and write syntax for system calls.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "6a",
+   "text": "Discuss about Peer-to-Peer networks. Differentiate between POP3 and IMAP.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "6b",
+   "text": "Compare and contrast HTTP with FTP.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "7a",
+   "text": "State the advantages of IPv6 over IPv4 protocol.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2024",
+   "qno": "7b",
+   "text": "Describe the TCP sliding window algorithm for flow control.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "1a",
+   "text": "Mention the advantages of a multipoint connection over a point-to-point connection.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "1b",
+   "text": "Distinguish between forward error correction versus error correction by retransmission.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "1c",
+   "text": "What is a mask in IPv4 addressing? What is a default mask in IPv4 addressing?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "1d",
+   "text": "List out the elements of Transport layer.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "1e",
+   "text": "Justify how DNS and IP address are related.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "1f",
+   "text": "Give two example computer applications for which connection-oriented service is appropriate.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "2a",
+   "text": "What are two reasons for using layered protocols? What are the possible advantages and disadvantages of using layered protocols?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "2b",
+   "text": "Examine OSI architecture in details with a neat diagram.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "3a",
+   "text": "How long does a station S have to wait in the worst case before it can start transmitting its frame over a LAN that uses the Stop-and-Wait protocol?",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "3b",
+   "text": "Draw IEEE 802.3 frame format and explain.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "4a",
+   "text": "Describe Distance Vector Routing algorithm with an example.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "4b",
+   "text": "Draw the structures of IPv4 header format and explain.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "5a",
+   "text": "Explain the User Datagram Protocol (UDP) used in the transport layer with an example.",
+   "marks": 5,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "5b",
+   "text": "Compare the TCP header and the UDP header. List the fields in the TCP header that are missing from UDP header. Give the reason for their absence.",
+   "marks": 7,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "6a",
+   "text": "Describe the addressing system used by Simple Mail Transfer Protocol (SMTP).",
+   "marks": 5,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "6b",
+   "text": "Illustrate WWW architecture.",
+   "marks": 7,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "7a",
+   "text": "G=1001 and suppose that D has the value 101110000. Use CRC and compute remainder.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "CN_2025",
+   "qno": "7b",
+   "text": "Describe CSMA/CD technique.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "1a",
+   "text": "What are the applications of computer networks?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "1b",
+   "text": "Explain the working of Sliding Window Protocol.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "1c",
+   "text": "Define types of errors.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "1d",
+   "text": "What is UDP? Give the applications of UDP.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "1e",
+   "text": "Write short notes on Digital Signatures.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "1f",
+   "text": "State the functions of CSMA.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "2a",
+   "text": "Explain the functionality of physical layer.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "2b",
+   "text": "Discuss the ISO-OSI and TCP/IP architecture.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "3a",
+   "text": "Explain Go-Back-N ARQ protocol with an example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "3b",
+   "text": "Discuss the Pure Aloha and Slotted Aloha CSMA protocols.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "4a",
+   "text": "Compare the IPv4 and IPv6 protocols in detail.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "4b",
+   "text": "Discuss in detail about shortest path routing algorithm.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "5a",
+   "text": "State the services offered by TCP to application layer.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "5b",
+   "text": "What is Quality of Service? Explain different techniques for achieving good Quality of Service.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "6a",
+   "text": "Give the structure of DNS resource record.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "6b",
+   "text": "Explain about RSA algorithm.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "7a",
+   "text": "Explain leaky bucket algorithm and how it differs from token bucket.",
+   "marks": 8,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2024",
+   "qno": "7b",
+   "text": "Discuss about the parameters used to measure QoS in network layer.",
+   "marks": 4,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "1a",
+   "text": "State the goals of networks.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "1b",
+   "text": "List the services / functions of data link layer.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "1c",
+   "text": "What are the advantages of IPv6 over IPv4?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "1d",
+   "text": "Explain about congestion window.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "1e",
+   "text": "Discuss RSA public key encryption algorithm.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": "Unit 5"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "1f",
+   "text": "What is tunneling?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "2",
+   "text": "Explain in detail about 7 layers of ISO-OSI reference model in detail.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": "Unit 1"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "3",
+   "text": "Briefly explain about the various Error detection and Error correction techniques.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL3",
+   "unit": "Unit 2"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "4a",
+   "text": "Discuss the differences between connection oriented and connectionless services.",
+   "marks": 4,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "4b",
+   "text": "Explain shortest path routing algorithm with a suitable example for calculating the route. Also give its merits and demerits.",
+   "marks": 8,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "5a",
+   "text": "Give the details of a congestion control algorithm in TCP and explain its working. What is a threshold in the algorithm?",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "5b",
+   "text": "Draw and discuss about the header format of TCP segment.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "6",
+   "text": "Write short notes on leaky bucket and token bucket algorithm.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": "Unit 4"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "7a",
+   "text": "Compare IPv4 and IPv6 in detail.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": "Unit 3"
+  },
+  {
+   "paper": "DCN_2025",
+   "qno": "7b",
+   "text": "Explain about the different transmission media.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL3",
+   "unit": "Unit 1"
+  }
+ ],
+ "topics": [
+  {
+   "topic": "TCP/IP reference model",
+   "unit": "Unit 1",
+   "question": "Illustrate the TCP/IP reference model with a neat diagram. What are the functions of each layer?",
+   "marks": 7,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q2a"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q2b"
+   ],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "OSI reference model",
+   "unit": "Unit 1",
+   "question": "Examine the OSI architecture in detail with a neat diagram. What are the functions of each layer?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q2b"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q2b",
+    "DCN_2025 Q2"
+   ],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Related DCN 2024, 2025, Model Paper"
+  },
+  {
+   "topic": "Layered protocols — why use them",
+   "unit": "Unit 1",
+   "question": "What are the reasons for using layered protocols? What are the possible advantages and disadvantages of using layered protocols?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q2a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Model Paper"
+  },
+  {
+   "topic": "Transmission media — guided vs unguided",
+   "unit": "Unit 1",
+   "question": "Differentiate guided and unguided transmission media.",
+   "marks": 5,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q2b"
+   ],
+   "supporting_papers": [
+    "DCN_2025 Q7b"
+   ],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024, Related DCN 2025"
+  },
+  {
+   "topic": "Topologies — cable links for n devices",
+   "unit": "Unit 1",
+   "question": "For n devices in a network, what is the number of cable links required for a mesh, ring, bus, and star topology?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q1a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "Multipoint vs point-to-point connection",
+   "unit": "Unit 1",
+   "question": "Mention the advantages of a multipoint connection over a point-to-point connection.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q1a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025"
+  },
+  {
+   "topic": "CSMA / CSMA-CD",
+   "unit": "Unit 2",
+   "question": "Describe how random access is achieved using the CSMA technique. Describe the CSMA/CD technique.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "CN_2024 Q3b",
+    "CN_2025 Q7b"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q1f",
+    "DCN_2024 Q3b"
+   ],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "CRC — numerical",
+   "unit": "Unit 2",
+   "question": "Use CRC and compute the remainder for a given data word and generator polynomial (practice with different data / generator values).",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q7a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Model Paper"
+  },
+  {
+   "topic": "Go-Back-N ARQ",
+   "unit": "Unit 2",
+   "question": "Explain the Go-Back-N algorithm / ARQ protocol with a neat diagram and an example.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q3a"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q3a"
+   ],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024, Related DCN 2024"
+  },
+  {
+   "topic": "Checksum",
+   "unit": "Unit 2",
+   "question": "What kind of arithmetic is used to add data items in checksum calculation? What kind of error is undetectable by the checksum?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "Bit stuffing",
+   "unit": "Unit 2",
+   "question": "Describe bit stuffing with a neat example.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "Error correction — FEC vs retransmission",
+   "unit": "Unit 2",
+   "question": "Distinguish between forward error correction versus error correction by retransmission.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q1b"
+   ],
+   "supporting_papers": [
+    "DCN_2025 Q3"
+   ],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025, Related DCN 2025"
+  },
+  {
+   "topic": "Stop-and-Wait protocol",
+   "unit": "Unit 2",
+   "question": "How long does a station have to wait in the worst case before it can start transmitting its frame over a LAN that uses the Stop-and-Wait protocol?",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q3a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025"
+  },
+  {
+   "topic": "IEEE 802.3 frame format",
+   "unit": "Unit 2",
+   "question": "Draw the IEEE 802.3 frame format and explain.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q3b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025"
+  },
+  {
+   "topic": "ALOHA — Pure and Slotted (NEW)",
+   "unit": "Unit 2",
+   "question": "Discuss Pure ALOHA and Slotted ALOHA. Compare them.",
+   "marks": null,
+   "co": "CO2",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [
+    "DCN_2024 Q3b"
+   ],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "Distance Vector Routing",
+   "unit": "Unit 3",
+   "question": "Describe the Distance Vector Routing algorithm with an example. Draw a subnet graph, develop the routing table, and state the drawbacks of the algorithm.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "CN_2024 Q4a",
+    "CN_2025 Q4a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP"
+  },
+  {
+   "topic": "IPv4 header format",
+   "unit": "Unit 3",
+   "question": "Draw the structure of the IPv4 header format and explain. Explain the fragmentation fields.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Model Paper"
+  },
+  {
+   "topic": "IPv4 addressing and mask",
+   "unit": "Unit 3",
+   "question": "What is a mask in IPv4 addressing? What is a default mask in IPv4 addressing?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Model Paper"
+  },
+  {
+   "topic": "IPv6 vs IPv4",
+   "unit": "Unit 3",
+   "question": "State the advantages of IPv6 over IPv4. Compare IPv4 and IPv6 in detail.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q7a"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q4a",
+    "DCN_2025 Q1c",
+    "DCN_2025 Q7a"
+   ],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024, Related DCN 2024, 2025"
+  },
+  {
+   "topic": "Border Gateway Protocol (BGP)",
+   "unit": "Unit 3",
+   "question": "Discuss the Border Gateway Protocol (BGP).",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "Bridge vs Router",
+   "unit": "Unit 3",
+   "question": "Distinguish between a Bridge and a Router.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "Connection-oriented vs connectionless service",
+   "unit": "Unit 3",
+   "question": "Give two example computer applications for which connection-oriented service is appropriate. Distinguish connection-oriented and connectionless services.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q1f"
+   ],
+   "supporting_papers": [
+    "DCN_2025 Q4a"
+   ],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025, Related DCN 2025"
+  },
+  {
+   "topic": "ARP / RARP / BOOTP / DHCP (NEW)",
+   "unit": "Unit 3",
+   "question": "Compare ARP, RARP, BOOTP, and DHCP with suitable examples. A host with IP 192.168.1.10 wants to send a packet to 192.168.1.20 but does not know its MAC — write the steps of the ARP request and reply exchange. What is DHCP?",
+   "marks": null,
+   "co": "CO3",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "ICMP — purpose, error and query messages (NEW)",
+   "unit": "Unit 3",
+   "question": "Explain the purpose of ICMP in computer networks. Analyse ICMP error reporting and query messages. Analyse the functions of ICMP and IGMP protocols.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "Forwarding vs Routing (NEW)",
+   "unit": "Unit 3",
+   "question": "Explain the conceptual difference between Forwarding and Routing. Describe how a router uses a routing table to make forwarding decisions.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP"
+  },
+  {
+   "topic": "Routing — process and definition (NEW)",
+   "unit": "Unit 3",
+   "question": "Explain in brief the process of routing in computer networks. Define routing.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "Tunnelling (NEW)",
+   "unit": "Unit 3",
+   "question": "What is tunnelling? Explain tunnelling and internetworking.",
+   "marks": null,
+   "co": "CO3",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [
+    "DCN_2025 Q1f"
+   ],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "Related DCN 2025, Model Paper"
+  },
+  {
+   "topic": "Transport layer services / elements",
+   "unit": "Unit 4",
+   "question": "List the transport layer services. List out the elements of the Transport layer.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "CN_2024 Q1d",
+    "CN_2025 Q1d"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q5a"
+   ],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "Socket system calls and socket programming",
+   "unit": "Unit 4",
+   "question": "List out the various advanced socket system calls and write their syntax. Explain socket programming with the client-server model. (In the LR24 question bank this topic sits in Unit V.)",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q5a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Connection-less concurrent server",
+   "unit": "Unit 4",
+   "question": "Illustrate the connection-less concurrent server process with the help of a flow chart and write the syntax for the system calls.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL4",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q5b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, Model Paper"
+  },
+  {
+   "topic": "UDP and TCP vs UDP (headers)",
+   "unit": "Unit 4",
+   "question": "Explain the User Datagram Protocol (UDP) used in the transport layer with an example. Compare the TCP header and the UDP header — list the fields in the TCP header that are missing from the UDP header and give the reason for their absence. Compare TCP and UDP with respect to reliability and applications.",
+   "marks": 5,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q5a",
+    "CN_2025 Q5b"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q1d"
+   ],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Related DCN 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "TCP sliding window — flow control",
+   "unit": "Unit 4",
+   "question": "Describe the TCP sliding window algorithm for flow control.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q7b"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q1b"
+   ],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024, Related DCN 2024"
+  },
+  {
+   "topic": "Process-to-process delivery and TCP features (NEW)",
+   "unit": "Unit 4",
+   "question": "Explain process-to-process delivery and the features of TCP.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "QoS — parameters and improvement techniques (NEW)",
+   "unit": "Unit 4",
+   "question": "Define QoS. Discuss QoS parameters and the techniques used to improve QoS.",
+   "marks": null,
+   "co": "CO4",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [
+    "DCN_2024 Q5b",
+    "DCN_2024 Q7b"
+   ],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "Related DCN 2024, IMP"
+  },
+  {
+   "topic": "Congestion control in TCP (NEW)",
+   "unit": "Unit 4",
+   "question": "Discuss congestion control techniques used in TCP. What is the TCP congestion window? Explain a congestion control algorithm in TCP and its working — what is a threshold in the algorithm?",
+   "marks": null,
+   "co": "CO4",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [
+    "DCN_2025 Q5a",
+    "DCN_2025 Q1d"
+   ],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "Related DCN 2025, IMP"
+  },
+  {
+   "topic": "DNS and IP address",
+   "unit": "Unit 5",
+   "question": "Justify how DNS and IP address are related.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q1e"
+   ],
+   "supporting_papers": [
+    "DCN_2024 Q6a"
+   ],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, Related DCN 2024, IMP"
+  },
+  {
+   "topic": "SMTP addressing",
+   "unit": "Unit 5",
+   "question": "Describe the addressing system used by Simple Mail Transfer Protocol (SMTP).",
+   "marks": 5,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q6a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "POP3 — importance",
+   "unit": "Unit 5",
+   "question": "Write the importance of the POP3 protocol.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "Peer-to-Peer networks; POP3 vs IMAP",
+   "unit": "Unit 5",
+   "question": "Discuss Peer-to-Peer networks. Differentiate between POP3 and IMAP.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q6a"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "HTTP vs FTP",
+   "unit": "Unit 5",
+   "question": "Compare and contrast HTTP with FTP.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL4",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "CN_2024 Q6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2024"
+  },
+  {
+   "topic": "WWW architecture",
+   "unit": "Unit 5",
+   "question": "Illustrate WWW architecture.",
+   "marks": 7,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "CN_2025 Q6b"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2025"
+  },
+  {
+   "topic": "Email system — architecture and working (NEW)",
+   "unit": "Unit 5",
+   "question": "Analyse the Email system architecture and working.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "DNS — working and resolution (NEW)",
+   "unit": "Unit 5",
+   "question": "Discuss the working of DNS. Demonstrate how DNS resolution is done — iterative and recursive resolution using sockets. Compare iterative vs recursive resolution, root server, authoritative server; analyse DNS caching and its issues.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP"
+  },
+  {
+   "topic": "Socket shorts — port, bind, setsockopt, sockaddr (NEW)",
+   "unit": "Unit 5",
+   "question": "What is a port number? What is the purpose of the socket() system call? Explain the bind() system call with its syntax. Show how setsockopt() is used to reuse an address. Differentiate between sockaddr and sockaddr_in structures.",
+   "marks": null,
+   "co": "CO5",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  },
+  {
+   "topic": "Data traffic (NEW)",
+   "unit": "Unit 4",
+   "question": "What is data traffic?",
+   "marks": null,
+   "co": "CO4",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "IMP, Model Paper"
+  }
+ ],
+ "tier_counts": {
+  "HIGH": 3,
+  "MEDIUM": 11,
+  "LOW": 31
+ },
+ "top5_high": [
+  {
+   "topic": "CSMA / CSMA-CD",
+   "unit": "Unit 2",
+   "question": "Describe how random access is achieved using the CSMA technique. Describe the CSMA/CD technique.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "Distance Vector Routing",
+   "unit": "Unit 3",
+   "question": "Describe the Distance Vector Routing algorithm with an example. Draw a subnet graph, develop the routing table, and state the drawbacks of the algorithm.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "tier": "HIGH",
+   "evidence": "2024, 2025, IMP"
+  },
+  {
+   "topic": "Transport layer services / elements",
+   "unit": "Unit 4",
+   "question": "List the transport layer services. List out the elements of the Transport layer.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "tier": "HIGH",
+   "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "TCP/IP reference model",
+   "unit": "Unit 1",
+   "question": "Illustrate the TCP/IP reference model with a neat diagram. What are the functions of each layer?",
+   "marks": 7,
+   "co": "CO1",
+   "btl": "BTL2",
+   "tier": "MEDIUM",
+   "evidence": "2024, Related DCN 2024, Model Paper"
+  },
+  {
+   "topic": "OSI reference model",
+   "unit": "Unit 1",
+   "question": "Examine the OSI architecture in detail with a neat diagram. What are the functions of each layer?",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "tier": "MEDIUM",
+   "evidence": "2025, Related DCN 2024, 2025, Model Paper"
+  }
+ ],
+ "imp_sources": [
+  "Computer_Networks_Answers_Units_III_IV_V.pdf (30 QB Qs, Units III-V)",
+  "CIE-II V CN Question Bank Nov 2026 (CIE-2 CN QB)",
+  "SEE_OS_CN_Model_Papers_Prep.md (CN part, official model papers)"
+ ],
+ "notes": "All 4 PDFs had a text layer; every question extracted verbatim from pdftotext output. No 2023 CN paper exists in the set. DCN papers are a RELATED subject, supporting evidence only.",
+ "new_count": 13
+}

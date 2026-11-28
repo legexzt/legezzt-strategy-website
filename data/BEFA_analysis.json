@@ -1,0 +1,1785 @@
+{
+ "subject": "BEFA",
+ "subject_full": "Business Economics and Financial Analysis",
+ "exam": "Tue 1 Dec 2026, 10:00 AM-1:00 PM",
+ "method": "Grouped by topic across 6 Lords LR21 BEFA papers (2023-2025). HIGH: 2-3 years AND in imp/model paper. MEDIUM: 1 year + in imp, or 2 years without imp. LOW: 1 year only, or imp only.",
+ "honest_limits": [
+  "Dec 2026 is the FIRST LR24 V-sem SEE, so no 3-year LR24 V-sem pattern exists.",
+  "This prediction uses LR21 papers where BEFA sat in other semesters (IV, V, VI).",
+  "BEFA has real V-sem papers Feb 2024, Aug 2024, 2025 — the strongest base of the five subjects.",
+  "Pattern-based prediction, NOT a guarantee."
+ ],
+ "papers": [
+  {
+   "id": "P1",
+   "year": 2023,
+   "exam": "B.E IV-SEM SEE (Regular) - Aug 2023",
+   "date": "09/08/2023",
+   "sem": "IV",
+   "dept": "Mechanical Engineering",
+   "course_code": "U21MB401",
+   "max_marks": 60,
+   "file": "2023_IV_Mech_Business_Economics_and_Financial_Analysis_LR21_a6b00fca.pdf",
+   "question_count": 12
+  },
+  {
+   "id": "P2",
+   "year": 2024,
+   "exam": "B.E VI-SEM SEE (Regular) - Aug/Sep 2024",
+   "date": "20-08-2024",
+   "sem": "VI",
+   "dept": "Common to EEE, CSE & CSD",
+   "course_code": "U21MB601",
+   "max_marks": 60,
+   "file": "2024_Aug._2024_VI_CSE_Business_Economics_and_Finacial_Analysis_LR21_311204a1.pdf",
+   "question_count": 17
+  },
+  {
+   "id": "P3",
+   "year": 2024,
+   "exam": "B.E V-SEM SEE (Backlog) - Aug/Sep 2024",
+   "date": "03-09-2024",
+   "sem": "V",
+   "dept": "Common to ECE, IT, CSM & AIML",
+   "course_code": "U21MB501",
+   "max_marks": 60,
+   "file": "2024_Aug_2024_V_BEFA_eceitcsmaiml_113a31ba.pdf",
+   "question_count": 12
+  },
+  {
+   "id": "P4",
+   "year": 2024,
+   "exam": "B.E V-SEM SEE (Regular) - Feb 2024",
+   "date": "20/02/2024",
+   "sem": "V",
+   "dept": "Common to ECE, IT, CSM & AIML",
+   "course_code": "U21MB501",
+   "max_marks": 60,
+   "file": "2024_Feb2024_V_Business_Economics_and_Financial_Analysis_LR21_4c5c956f.pdf",
+   "question_count": 12
+  },
+  {
+   "id": "P5",
+   "year": 2025,
+   "exam": "B.E VI-SEM SEE (Backlog) - Jan/Feb 2025",
+   "date": "04-02-2025",
+   "sem": "VI",
+   "dept": "Common to EEE, CSE & CSD",
+   "course_code": "U21MB601",
+   "max_marks": 60,
+   "file": "2025_FEB_2025_VI_Business_Economics_and_Financial_Analysis_1ddef2b7.pdf",
+   "question_count": 18
+  },
+  {
+   "id": "P6",
+   "year": 2025,
+   "exam": "B.E V-SEM SEE (Main & Backlog) - Jan/Feb 2025",
+   "date": "28-01-2025",
+   "sem": "V",
+   "dept": "Common to ECE, IT, CSM & AIML",
+   "course_code": "U21MB501",
+   "max_marks": 60,
+   "file": "2025_V_ECE_Business_Economics_and_Financial_Analysis_11b9e503.pdf",
+   "question_count": 12
+  }
+ ],
+ "blocked": [
+  {
+   "file": "2024_Aug_2024_IV_Mech_Business_Economics_and_Financial_Analysis_LR21_7349e4b9.pdf",
+   "reason": "Image-only PDF (scanned, no text layer: 1 page, 1240x1753 grey JPEG + CCITT stencil). Questions NOT extracted, NOT guessed.",
+   "year": 2024,
+   "exam": "B.E IV-SEM SEE - Aug 2024, Mechanical Engineering"
+  }
+ ],
+ "questions": [
+  {
+   "paper": "P1",
+   "qno": "1a",
+   "text": "What is Business Cycle?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1b",
+   "text": "What is the Law of Supply?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1c",
+   "text": "Define Break Even Point.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1d",
+   "text": "What is Ledger Account?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1e",
+   "text": "What are the Liquidity Ratios?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "1f",
+   "text": "What do you understand by Final Accounts?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "2",
+   "text": "Define Business Structure. Explain different types of Business Entities.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "3",
+   "text": "Define Demand. Explain the various types of Elasticities of Demand.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "4",
+   "text": "Define Production Function. Discuss different types of Production Functions.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "5",
+   "text": "Explain in detail the Accounting Concepts and Conventions.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "6",
+   "text": "What is Financial Analysis? Discuss the different types of Ratios.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P1",
+   "qno": "7",
+   "text": "From the Trial Balance of ABC Ltd., prepare the Trading and Profit and Loss Account for the year ended 31st March 2023. (Numerical)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1a",
+   "text": "Define Inflation.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1b",
+   "text": "What are the determinants of Supply?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1c",
+   "text": "Summarize the factors influencing Production.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1d",
+   "text": "Illustrate briefly the concepts of Accounting.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1e",
+   "text": "Classify Accounting Ratios based on their Purpose.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "1f",
+   "text": "Illustrate the various sources of Capital for a Business Entity.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "2a",
+   "text": "Distinguish the various types of Business Entities.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "2b",
+   "text": "Examine the features and Phases of Business cycle.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "3a",
+   "text": "Examine the factors which affect the demand for a product.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "3b",
+   "text": "Compare the various methods of Demand Forecasting.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "4a",
+   "text": "Explain the various types of Competition with examples.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "4b",
+   "text": "Explain the concept of Break Even Analysis with suitable illustrations.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "5",
+   "text": "Journalize the following transactions. (Numerical - January transactions)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "6a",
+   "text": "Explain the utility of Liquidity Ratios in Financial Analysis.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "6b",
+   "text": "Explain how Profitability Ratios are used in Financial Analysis.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "7a",
+   "text": "Outline the Steps in the Accounting Cycle.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P2",
+   "qno": "7b",
+   "text": "Explain the elements of Financial Statements with suitable illustration.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1a",
+   "text": "What is Business Economics?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1b",
+   "text": "Define Law of Supply.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1c",
+   "text": "What are the types of Markets?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1d",
+   "text": "Define Financial Accounting.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1e",
+   "text": "How the Cash Flow Analysis is important?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "1f",
+   "text": "What do you understand by Ledger Accounts?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "2",
+   "text": "Define Business Structure. Explain the different types of Business Entities.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "3",
+   "text": "Define Demand Forecasting. Explain the various methods of Demand Forecasting.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "4",
+   "text": "What are the Factors of Production? Discuss different types of Factors of Production.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "5",
+   "text": "Explain in detail the Accounting Concept and Convention.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "6",
+   "text": "What is Financial Analysis? Discuss the different tools of Financial Analysis.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL5",
+   "unit": null
+  },
+  {
+   "paper": "P3",
+   "qno": "7",
+   "text": "Journalize the following transactions. (Numerical - January transactions)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1a",
+   "text": "What is the Business Firm?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1b",
+   "text": "Define Demand.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1c",
+   "text": "What are the Factors of Production?",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1d",
+   "text": "Define Accounting.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1e",
+   "text": "How is Profitability Ratios important?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "1f",
+   "text": "What do you understand by Trail Balance?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "2",
+   "text": "Define Business Economics, Discuss nature and scope of Business Economics.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "3",
+   "text": "Define Law of Demand. Explain the various types of Elasticity of Demand.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "4",
+   "text": "Define Production Function. Discuss different types of Production Function.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "5",
+   "text": "Define Accounting. Explain in detail the Principle of Double Entry System of Accounting.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "6",
+   "text": "What is Ratio Analysis? Discuss the importance of Ratio Analysis.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P4",
+   "qno": "7",
+   "text": "From the Trial Balance of Apex Ltd., prepare the Trading and Profit and Loss Account for the year ended 31st March 2023. (Numerical)",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1a",
+   "text": "Define Micro and Macro Economics.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1b",
+   "text": "Classify Elasticity of demand.",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1c",
+   "text": "Illustrate the various types of Pricing.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1d",
+   "text": "What are the Accounting Conventions?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1e",
+   "text": "Explain the Concept of Ratio Analysis.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "1f",
+   "text": "Classify the Sources of Capital for a Company.",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "2a",
+   "text": "Analyze the Micro and Macro Variables in Economics.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL4",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "2b",
+   "text": "List the types of Inflation with suitable examples.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "3a",
+   "text": "Explain the Law of Demand with examples.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "3b",
+   "text": "Explain the characteristics of a good demand forecasting technique.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "4a",
+   "text": "Examine in detail the various factors affecting production.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "4b",
+   "text": "Categorize the various types of Competition with examples.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "5a",
+   "text": "Explain Double Entry system of Accounting.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "5b",
+   "text": "Discuss the various concepts and conventions of Accounts.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "6a",
+   "text": "Explain the utility of Liquidity Ratios in Financial Analysis.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "6b",
+   "text": "Explain how Profitability Ratios are used in Financial Analysis.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "7a",
+   "text": "Explain the concept of Inflation and its effect on the economy.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P5",
+   "qno": "7b",
+   "text": "Discuss the various types of Costs used in production analysis.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1a",
+   "text": "What are the different types of Business Entities?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1b",
+   "text": "What is Law of Demand?",
+   "marks": 2,
+   "co": "CO2",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1c",
+   "text": "Define Factors of Production.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1d",
+   "text": "Describe Perfect Competition.",
+   "marks": 2,
+   "co": "CO3",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1e",
+   "text": "What do you understand by Balance Sheet?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "1f",
+   "text": "What are the Profitability Ratios?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "2",
+   "text": "Define Economics. What are the different types of Economics? Explain in detail.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "3",
+   "text": "Define Demand Forecasting. Explain the various methods of Demand Forecasting.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "4",
+   "text": "Define Market. Discuss different types of Markets.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "5",
+   "text": "Define Accounting. Explain in detail the Principle of Double Entry System of Accounting.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL1",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "6",
+   "text": "What is Ratio Analysis? Discuss the various types of Ratio Analysis in detail.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL2",
+   "unit": null
+  },
+  {
+   "paper": "P6",
+   "qno": "7",
+   "text": "Write the Journal Entries in the books of XYZ as on April 2023. (Numerical)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL3",
+   "unit": null
+  }
+ ],
+ "topics": [
+  {
+   "topic": "Business Entities / Business Structure - types",
+   "unit": "Unit I",
+   "question": "Define Business Structure. Explain the different types of Business Entities.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1-Q2",
+    "P2-Q2a",
+    "P3-Q2",
+    "P6-Q1a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Business Cycle - meaning, features and phases",
+   "unit": "Unit I",
+   "question": "What is a business cycle? Discuss the features and phases of the business cycle.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q1a",
+    "P2-Q2b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Inflation - meaning, types, effect on the economy",
+   "unit": "Unit I",
+   "question": "Explain the concept of Inflation and its effect on the economy.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q1a",
+    "P5-Q2b",
+    "P5-Q7a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Sources of Capital / Finance for a business entity",
+   "unit": "Unit I",
+   "question": "What are the different sources of capital for a company (business entity)? Explain the internal and external sources of finance in detail.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q1f",
+    "P5-Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Business Economics - nature and scope",
+   "unit": "Unit I",
+   "question": "Define Business Economics. Discuss the nature and scope of Business Economics.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P3-Q1a",
+    "P4-Q2"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Economics - definition and types (Micro / Macro)",
+   "unit": "Unit I",
+   "question": "Define Economics. What are the different types of Economics? Explain in detail.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P5-Q1a",
+    "P5-Q2a",
+    "P6-Q2"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Business Firm - what is a business firm",
+   "unit": "Unit I",
+   "question": "What is the Business Firm?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "BTL1",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P4-Q1a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "National Income",
+   "unit": "Unit I",
+   "question": "What is National Income?",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+   "topic": "Sole Trading Business and Partnership Deed",
+   "unit": "Unit I",
+   "question": "Explain about Sole Trading business. (Also: Define Partnership Deed.)",
+   "marks": 2,
+   "co": "CO1",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+   "topic": "Elasticity of Demand - types",
+   "unit": "Unit II",
+   "question": "Define Law of Demand. Explain the various types of Elasticity of Demand.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1-Q3",
+    "P4-Q3",
+    "P5-Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Demand - definition and factors affecting demand",
+   "unit": "Unit II",
+   "question": "Define Demand. Explain the factors which affect the demand for a product.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q3",
+    "P2-Q3a",
+    "P4-Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Law of Demand",
+   "unit": "Unit II",
+   "question": "Explain the Law of Demand with examples.",
+   "marks": 6,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P4-Q3",
+    "P5-Q3a",
+    "P6-Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Demand Forecasting - methods and good technique",
+   "unit": "Unit II",
+   "question": "Define Demand Forecasting. Explain the various methods of Demand Forecasting.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q3b",
+    "P3-Q3",
+    "P5-Q3b",
+    "P6-Q3"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Law of Supply and determinants of Supply",
+   "unit": "Unit II",
+   "question": "Explain in detail the Law of Supply. What are the determinants of Supply?",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q1b",
+    "P2-Q1b",
+    "P3-Q1b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Production Function - definition and types",
+   "unit": "Unit III",
+   "question": "Define Production Function. Discuss different types of Production Functions.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q4",
+    "P4-Q4"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Factors of Production - types and factors affecting production",
+   "unit": "Unit III",
+   "question": "What are the Factors of Production? Discuss different types of Factors of Production.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL5",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q1c",
+    "P3-Q4",
+    "P4-Q1c",
+    "P5-Q4a",
+    "P6-Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Break Even Point / Break Even Analysis",
+   "unit": "Unit III",
+   "question": "Explain the concept of Break Even Analysis with suitable illustrations.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL5",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q1c",
+    "P2-Q4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Markets - types of markets / market structure",
+   "unit": "Unit III",
+   "question": "Define Market. Discuss different types of Markets.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P3-Q1c",
+    "P6-Q4"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Competition - types of competition",
+   "unit": "Unit III",
+   "question": "Explain the various types of Competition with examples.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL5",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q4a",
+    "P5-Q4b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Pricing - types and methods of pricing",
+   "unit": "Unit III",
+   "question": "Explain the various methods of Pricing with appropriate examples.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL2",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P5-Q1c"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Costs in production analysis - types of costs",
+   "unit": "Unit III",
+   "question": "Discuss the various types of Costs used in production analysis.",
+   "marks": 6,
+   "co": "CO3",
+   "btl": "BTL3",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P5-Q7b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Perfect Competition - meaning and features",
+   "unit": "Unit III",
+   "question": "What is Perfect Competition? Explain the features of Perfect Competition.",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "BTL1",
+   "years": [
+    2025
+   ],
+   "papers": [
+    "P6-Q1d"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Returns to Scale, Iso-Quants, Cobb-Douglas, Opportunity Cost",
+   "unit": "Unit III",
+   "question": "Explain the concept of Returns to Scale. (Also: Iso-Quants, Cobb-Douglas production function, Opportunity Cost.)",
+   "marks": 12,
+   "co": "CO3",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+   "topic": "Accounting Concepts and Conventions",
+   "unit": "Unit IV",
+   "question": "Explain in detail the Accounting Concepts and Conventions.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1-Q5",
+    "P3-Q5",
+    "P5-Q1d",
+    "P5-Q5b"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Double Entry System of Accounting",
+   "unit": "Unit IV",
+   "question": "Define Accounting. Explain in detail the Principle of Double Entry System of Accounting.",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P4-Q5",
+    "P5-Q5a",
+    "P6-Q5"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Journal Entries (numerical)",
+   "unit": "Unit IV",
+   "question": "Journalise the following transactions. (Numerical problem - practise the full transactions from the question bank.)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL3",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q5",
+    "P3-Q7",
+    "P6-Q7"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Ledger Accounts",
+   "unit": "Unit IV",
+   "question": "What do you understand by Ledger Accounts?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q1d",
+    "P3-Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+   "unit": "Unit IV",
+   "question": "From the Trial Balance, prepare the Trading and Profit and Loss Account for the year ended 31st March. (Numerical problem - practise the full Trial Balance from the question bank.)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "BTL4",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q7",
+    "P4-Q7"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Financial Statements - elements / Balance Sheet",
+   "unit": "Unit IV",
+   "question": "Explain the elements of Financial Statements with suitable illustration. (Also: What do you understand by Balance Sheet?)",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL5",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q7b",
+    "P6-Q1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Trial Balance - meaning",
+   "unit": "Unit IV",
+   "question": "What do you understand by Trial Balance?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL1",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P4-Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Accounting Cycle - steps",
+   "unit": "Unit IV",
+   "question": "Outline the Steps in the Accounting Cycle.",
+   "marks": 6,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2-Q7a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Financial Accounting - definition",
+   "unit": "Unit IV",
+   "question": "Define Financial Accounting.",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P3-Q1d"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Final Accounts - meaning",
+   "unit": "Unit IV",
+   "question": "What do you understand by Final Accounts?",
+   "marks": 2,
+   "co": "CO4",
+   "btl": "BTL2",
+   "years": [
+    2023
+   ],
+   "papers": [
+    "P1-Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": false,
+   "in_model_paper": false,
+   "tier": "LOW",
+   "is_new": false,
+   "evidence": "2023"
+  },
+  {
+   "topic": "Classification of Accounts / Rules of Debit and Credit",
+   "unit": "Unit IV",
+   "question": "What is Accounting? Explain the classification of accounts with examples. (Also: Rules of Debit and Credit.)",
+   "marks": 12,
+   "co": "CO4",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+   "topic": "Liquidity Ratios - utility and objectives",
+   "unit": "Unit V",
+   "question": "Explain the utility of Liquidity Ratios in Financial Analysis.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2023,
+    2024,
+    2025
+   ],
+   "papers": [
+    "P1-Q1e",
+    "P2-Q6a",
+    "P5-Q6a"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Profitability Ratios - use and importance",
+   "unit": "Unit V",
+   "question": "Explain how Profitability Ratios are used in Financial Analysis.",
+   "marks": 6,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P2-Q6b",
+    "P4-Q1e",
+    "P5-Q6b",
+    "P6-Q1f"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Ratio Analysis - concept, importance and types",
+   "unit": "Unit V",
+   "question": "What is Ratio Analysis? Discuss the importance of Ratio Analysis.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL2",
+   "years": [
+    2024,
+    2025
+   ],
+   "papers": [
+    "P4-Q6",
+    "P5-Q1e",
+    "P6-Q6"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Financial Analysis - meaning and tools",
+   "unit": "Unit V",
+   "question": "What is Financial Analysis? Discuss the different tools of Financial Analysis.",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "BTL5",
+   "years": [
+    2023,
+    2024
+   ],
+   "papers": [
+    "P1-Q6",
+    "P3-Q6"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "HIGH",
+   "is_new": false,
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Accounting Ratios - classification by purpose",
+   "unit": "Unit V",
+   "question": "Classify Accounting Ratios based on their Purpose.",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL4",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P2-Q1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Cash Flow Analysis - importance",
+   "unit": "Unit V",
+   "question": "How is Cash Flow Analysis important?",
+   "marks": 2,
+   "co": "CO5",
+   "btl": "BTL5",
+   "years": [
+    2024
+   ],
+   "papers": [
+    "P3-Q1e"
+   ],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "MEDIUM",
+   "is_new": false,
+   "evidence": "2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Solvency Ratios and Turnover Ratios",
+   "unit": "Unit V",
+   "question": "Explain in detail the different Solvency Ratios. (Also: Turnover Ratios with formulas, Debt-Equity Ratio.)",
+   "marks": 12,
+   "co": "CO5",
+   "btl": "—",
+   "years": [],
+   "papers": [],
+   "supporting_papers": [],
+   "in_imp": true,
+   "in_model_paper": true,
+   "tier": "LOW",
+   "is_new": true,
+   "evidence": "NEW - never asked, IMP, Model Paper"
+  }
+ ],
+ "tier_counts": {
+  "HIGH": 24,
+  "MEDIUM": 11,
+  "LOW": 6
+ },
+ "top5_high": [
+  {
+   "topic": "Business Entities / Business Structure - types",
+   "unit": "Unit I",
+   "question": "Define Business Structure. Explain the different types of Business Entities.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Business Cycle - meaning, features and phases",
+   "unit": "Unit I",
+   "question": "What is a business cycle? Discuss the features and phases of the business cycle.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL4",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+   "topic": "Inflation - meaning, types, effect on the economy",
+   "unit": "Unit I",
+   "question": "Explain the concept of Inflation and its effect on the economy.",
+   "marks": 6,
+   "co": "CO1",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Sources of Capital / Finance for a business entity",
+   "unit": "Unit I",
+   "question": "What are the different sources of capital for a company (business entity)? Explain the internal and external sources of finance in detail.",
+   "marks": 12,
+   "co": "CO1",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+   "topic": "Elasticity of Demand - types",
+   "unit": "Unit II",
+   "question": "Define Law of Demand. Explain the various types of Elasticity of Demand.",
+   "marks": 12,
+   "co": "CO2",
+   "btl": "BTL2",
+   "tier": "HIGH",
+   "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  }
+ ],
+ "imp_sources": [
+  "BEFA_Question_Bank_2026.docx (154 Qs)",
+  "CIE-2 BEFA Question Bank Nov 2026 (30 Qs)",
+  "Legezt Strategy BEFA Model Papers 1-7 (138 Qs)",
+  "Zeeshan merged list (95 Qs)"
+ ],
+ "notes": "All questions transcribed verbatim from pdftotext -layout output. No Osmania/JNTUH papers used. Lords LR21 only.",
+ "new_count": 5
+}
