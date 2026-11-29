@@ -414,6 +414,144 @@ export const SubjectDiagramSvg: React.FC<Props> = ({ diagramId }) => {
         </svg>
       );
 
+    // ================= OS DIAGRAMS =================
+    case 'os-process-states':
+      return (
+        <svg viewBox="0 0 640 235" className="diagram-svg" role="img" aria-label="5-State Process Transition Diagram">
+          <rect x="0" y="0" width="640" height="235" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="28" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">FIVE-STATE PROCESS TRANSITION DIAGRAM</text>
+          {[
+            { x: 26, y: 74, w: 86, t: 'NEW', c: '#7dd3fc' },
+            { x: 152, y: 74, w: 98, t: 'READY', c: '#00f59b' },
+            { x: 300, y: 74, w: 106, t: 'RUNNING', c: '#ffb84d' },
+            { x: 462, y: 74, w: 138, t: 'TERMINATED', c: '#ff5c7c' },
+          ].map((s, i) => (
+            <g key={s.t}>
+              <rect x={s.x} y={s.y} width={s.w} height="44" rx="10" fill="rgba(255,255,255,0.05)" stroke={s.c} strokeWidth="2" />
+              <text x={s.x + s.w / 2} y={s.y + 26} fill={s.c} fontSize="11.5" fontWeight="800" textAnchor="middle">{s.t}</text>
+              {i < 3 && <line x1={s.x + s.w + 2} y1="96" x2={s.x + s.w + 38} y2="96" stroke="#dce3ea" strokeWidth="2" />}
+            </g>
+          ))}
+          <rect x="220" y="160" width="150" height="44" rx="10" fill="rgba(255,184,77,0.12)" stroke="#ffb84d" strokeWidth="2" />
+          <text x="295" y="186" fill="#ffb84d" fontSize="11.5" fontWeight="800" textAnchor="middle">WAITING (I/O Block)</text>
+          <path d="M 330 119 L 330 158" stroke="#ffb84d" strokeWidth="2" />
+          <path d="M 245 158 L 210 119" stroke="#00f59b" strokeWidth="2" />
+          <path d="M 340 74 Q 275 40 212 74" fill="none" stroke="#7dd3fc" strokeWidth="1.8" strokeDasharray="4 3" />
+          <text x="275" y="48" fill="#7dd3fc" fontSize="9.5" textAnchor="middle">Preemption / Quantum Expired</text>
+          <text x="372" y="142" fill="#ffb84d" fontSize="9.5">I/O Wait</text>
+          <text x="166" y="142" fill="#00f59b" fontSize="9.5">I/O Done</text>
+        </svg>
+      );
+
+    case 'os-gantt-scheduling':
+      return (
+        <svg viewBox="0 0 640 205" className="diagram-svg" role="img" aria-label="CPU Scheduling Sample Gantt Chart">
+          <rect x="0" y="0" width="640" height="205" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="30" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">SAMPLE ROUND ROBIN (q = 3) GANTT CHART TEMPLATE</text>
+          {[
+            { x: 40, w: 120, l: 'P2 (0–3)', t0: '0' },
+            { x: 160, w: 100, l: 'P1 (3–6)', t0: '3' },
+            { x: 260, w: 60, l: 'P3 (6–7)', t0: '6' },
+            { x: 320, w: 100, l: 'P2 (7–10)', t0: '7' },
+            { x: 420, w: 90, l: 'P5 (10–13)', t0: '10' },
+            { x: 510, w: 90, l: 'P4 / Rest', t0: '13' },
+          ].map((b, i) => (
+            <g key={b.l}>
+              <rect x={b.x} y="64" width={b.w} height="52" fill={i % 2 === 0 ? 'rgba(0,245,155,0.14)' : 'rgba(255,184,77,0.14)'} stroke="#00f59b" strokeWidth="1.6" />
+              <text x={b.x + b.w / 2} y="94" fill="#f3f6fa" fontSize="11.5" fontWeight="700" textAnchor="middle">{b.l}</text>
+              <text x={b.x} y="135" fill="#9aa6b4" fontSize="10.5" fontWeight="700" textAnchor="middle">{b.t0}</text>
+            </g>
+          ))}
+          <text x="600" y="135" fill="#9aa6b4" fontSize="10.5" fontWeight="700" textAnchor="middle">CT</text>
+          <text x="320" y="172" fill="#dce3ea" fontSize="10.5" textAnchor="middle">Record final Completion Time (rightmost edge of process Pᵢ), then TAT = CT − AT and WT = TAT − BT.</text>
+        </svg>
+      );
+
+    case 'os-bankers-deadlock':
+      return (
+        <svg viewBox="0 0 640 225" className="diagram-svg" role="img" aria-label="Resource Allocation Graph Deadlock Cycle">
+          <rect x="0" y="0" width="640" height="225" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="28" fill="#ffb84d" fontSize="12.5" fontWeight="800" textAnchor="middle">RESOURCE ALLOCATION GRAPH (CYCLE → DEADLOCK)</text>
+          <circle cx="195" cy="112" r="24" fill="rgba(0,245,155,0.14)" stroke="#00f59b" strokeWidth="2.2" />
+          <text x="195" y="116" fill="#f3f6fa" fontSize="13" fontWeight="800" textAnchor="middle">P1</text>
+
+          <circle cx="445" cy="112" r="24" fill="rgba(0,245,155,0.14)" stroke="#00f59b" strokeWidth="2.2" />
+          <text x="445" y="116" fill="#f3f6fa" fontSize="13" fontWeight="800" textAnchor="middle">P2</text>
+
+          <rect x="295" y="42" width="50" height="38" rx="6" fill="rgba(255,184,77,0.14)" stroke="#ffb84d" strokeWidth="2" />
+          <text x="320" y="65" fill="#ffb84d" fontSize="12" fontWeight="800" textAnchor="middle">R1</text>
+
+          <rect x="295" y="144" width="50" height="38" rx="6" fill="rgba(255,184,77,0.14)" stroke="#ffb84d" strokeWidth="2" />
+          <text x="320" y="167" fill="#ffb84d" fontSize="12" fontWeight="800" textAnchor="middle">R2</text>
+
+          <line x1="295" y1="68" x2="216" y2="98" stroke="#00f59b" strokeWidth="2.2" />
+          <text x="236" y="72" fill="#00f59b" fontSize="9.8">Held by P1</text>
+
+          <line x1="216" y1="126" x2="295" y2="158" stroke="#ff5c7c" strokeWidth="2.2" />
+          <text x="236" y="156" fill="#ff5c7c" fontSize="9.8">Req R2</text>
+
+          <line x1="345" y1="158" x2="424" y2="126" stroke="#00f59b" strokeWidth="2.2" />
+          <text x="398" y="156" fill="#00f59b" fontSize="9.8">Held by P2</text>
+
+          <line x1="424" y1="98" x2="345" y2="68" stroke="#ff5c7c" strokeWidth="2.2" />
+          <text x="398" y="72" fill="#ff5c7c" fontSize="9.8">Req R1</text>
+
+          <text x="320" y="206" fill="#9aa6b4" fontSize="10" textAnchor="middle">Single-instance cycle guarantees Deadlock · Banker checks Need ≤ Work before granting to break cycle.</text>
+        </svg>
+      );
+
+    case 'os-demand-paging':
+      return (
+        <svg viewBox="0 0 640 215" className="diagram-svg" role="img" aria-label="Demand Paging Page Fault Handling Steps">
+          <rect x="0" y="0" width="640" height="215" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="30" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">PAGE-FAULT HANDLING STEPS IN DEMAND PAGING</text>
+          {[
+            { x: 18, t: '1. Page Table', s: 'Invalid (i) Trap', c: '#ff5c7c' },
+            { x: 142, t: '2. OS Check', s: 'Legal vs Abort', c: '#ffb84d' },
+            { x: 266, t: '3. Free Frame', s: 'Get RAM frame', c: '#7dd3fc' },
+            { x: 390, t: '4. Disk Read', s: 'Swap page in', c: '#ffb84d' },
+            { x: 514, t: '5. Restart', s: 'Valid (v) + Retry', c: '#00f59b' },
+          ].map((b, i) => (
+            <g key={b.t}>
+              <rect x={b.x} y="64" width="108" height="84" rx="10" fill="rgba(255,255,255,0.04)" stroke={b.c} />
+              <text x={b.x + 54} y="96" fill={b.c} fontSize="11" fontWeight="800" textAnchor="middle">{b.t}</text>
+              <text x={b.x + 54} y="118" fill="#dce3ea" fontSize="9.8" textAnchor="middle">{b.s}</text>
+              {i < 4 && <line x1={b.x + 110} y1="106" x2={b.x + 122} y2="106" stroke="#00f59b" strokeWidth="2" />}
+            </g>
+          ))}
+          <text x="320" y="182" fill="#9aa6b4" fontSize="10.2" textAnchor="middle">Zero-page load until referenced (Lazy Swapper) · High fault rate causes Thrashing.</text>
+        </svg>
+      );
+
+    case 'os-disk-head':
+      return (
+        <svg viewBox="0 0 640 215" className="diagram-svg" role="img" aria-label="Disk Scheduling Head Sweep SCAN vs FCFS">
+          <rect x="0" y="0" width="640" height="215" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="28" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">DISK SCHEDULING HEAD TRACK (SCAN / ELEVATOR EXAMPLE)</text>
+          <line x1="60" y1="62" x2="580" y2="62" stroke="#7d8999" strokeWidth="2" />
+          {[
+            { x: 60, l: '0' },
+            { x: 145, l: '37' },
+            { x: 198, l: '53' },
+            { x: 240, l: '67' },
+            { x: 350, l: '98' },
+            { x: 430, l: '124' },
+            { x: 525, l: '183' },
+            { x: 580, l: '199' },
+          ].map((t) => (
+            <g key={t.l}>
+              <line x1={t.x} y1="56" x2={t.x} y2="68" stroke="#dce3ea" strokeWidth="1.5" />
+              <text x={t.x} y="48" fill="#dce3ea" fontSize="10" textAnchor="middle">{t.l}</text>
+            </g>
+          ))}
+          <polyline points="198,74 145,104 60,132 240,152 350,166 430,178 525,190" fill="none" stroke="#00f59b" strokeWidth="2.6" />
+          <circle cx="198" cy="74" r="4.5" fill="#ffb84d" />
+          <circle cx="60" cy="132" r="4.5" fill="#ff5c7c" />
+          <circle cx="525" cy="190" r="4.5" fill="#00f59b" />
+          <text x="320" y="138" fill="#9aa6b4" fontSize="10" textAnchor="middle">Head sweeps down to 0, then reverses monotonically upward (eliminates starvation).</text>
+        </svg>
+      );
+
     default:
       return <BefaDiagramSvg diagramId={diagramId} />;
   }

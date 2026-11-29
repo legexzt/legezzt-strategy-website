@@ -253,6 +253,42 @@ const EXTRA_TRICKS: Record<string, MemoryTrickEntry> = {
       'Slow Start mein cwnd har RTT pe Double hota hai (`1→2→4→8`) ssthresh tak. Phir linear (+1). 3 Dup ACK aaye toh aadha (`ssthresh/2`), Timeout hua toh seedha `cwnd = 1`!',
     keywordHook: ['Slow Start (×2)', 'AIMD Linear', 'Fast Recovery (3 Dup ACK)'],
   },
+  // OS Hinglish + English Memory Tricks
+  'Deadlock — necessary conditions': {
+    hasStandardTrick: true,
+    hookTitle: 'M-H-N-C (Mutual, Hold&Wait, No-Preempt, Circular)',
+    trickText:
+      '4 shartein ek saath milne par hi Deadlock hota hai: Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait. Ek bhi tod do (jaise global lock ordering) toh Deadlock impossible!',
+    keywordHook: ['Mutual Exclusion', 'Hold & Wait', 'No Preemption', 'Circular Wait'],
+  },
+  "Banker's algorithm (deadlock avoidance)": {
+    hasStandardTrick: true,
+    hookTitle: 'Need = Max − Alloc | Check Safe Sequence First',
+    trickText:
+      'Step 1: Har row ka `Need = Max − Allocation` nikalo. Step 2: Work (=Available) se check karo kis process ka `Need ≤ Work` hai; usko finish maan kar uska Allocation Work mein jodte jaao!',
+    keywordHook: ['Need = Max − Alloc', 'Need ≤ Work', 'Work += Alloc'],
+  },
+  'CPU scheduling — numericals (Gantt chart, avg waiting / turnaround time)': {
+    hasStandardTrick: true,
+    hookTitle: 'CT − AT = TAT | TAT − BT = WT (CAT-TAB)',
+    trickText:
+      'Gantt chart mein right-most finish time = CT. Phir `TAT = CT − AT` aur `WT = TAT − BT`. Round Robin mein naye arrived process PEHLE ready queue mein aate hain!',
+    keywordHook: ['TAT = CT − AT', 'WT = TAT − BT', 'SJF Min Avg WT'],
+  },
+  'Page replacement algorithms — FIFO, LRU, Optimal (+ numerical)': {
+    hasStandardTrick: true,
+    hookTitle: 'FIFO = Aage Se | Optimal = Future Dekh | LRU = Past Dekh',
+    trickText:
+      'FIFO sabse purana frame hatata hai (Belady Anomaly risk!). Optimal future string dekh kar door wale ko hatata hai. LRU piche dekh kar sabse zyada time se unused ko hatata hai!',
+    keywordHook: ['FIFO (Belady Risk)', 'Optimal (Future)', 'LRU (Past Stack)'],
+  },
+  'Disk scheduling — algorithms and numericals (head movement)': {
+    hasStandardTrick: true,
+    hookTitle: 'SCAN = Deewar Chhoo Ke Mudna | LOOK = Last Request Se Mudna',
+    trickText:
+      'SSTF sabse paas wala track leta hai. SCAN aakhiri cylinder (0 ya 199) touch karke wapas ghoomta hai; LOOK sirf aakhiri request tak jaata hai. C-SCAN/C-LOOK return pass pe serve nahi karta!',
+    keywordHook: ['Σ |track_next − prev|', 'SCAN Hits End 0/199', 'C-SCAN One-Way Sweep'],
+  },
 };
 
 export const CN_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
@@ -308,6 +344,59 @@ export const CN_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
   },
 ];
 
+export const OS_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
+  {
+    unit: 'Unit I',
+    examFocus: 'OS Objectives/Services + System Calls (5 types, Mode Switch) + Storage Hierarchy + OS Structures.',
+    keywords: ['Dual Mode (0/1)', 'System Calls', 'Microkernel vs Monolithic', 'Storage Pyramid', 'Hard vs Soft RTOS'],
+    keynotes: [
+      'Trap switches User Mode (1) → Kernel Mode (0) cleanly during privileged syscalls.',
+      'Storage hierarchy climbs speed up: Tape/HDD → SSD → RAM → L1/L2 Cache → Registers.',
+      'Microkernel keeps minimal IPC/VM in kernel for high reliability; Monolithic prioritizes raw speed.',
+    ],
+  },
+  {
+    unit: 'Unit II',
+    examFocus: 'Highest-weight OS numerical unit: FCFS/SJF/RR Gantt Charts, Banker’s Algorithm, Deadlock & Semaphores.',
+    keywords: ['TAT = CT − AT', 'WT = TAT − BT', 'Need = Max − Alloc', '4 Coffman Conditions', 'wait()/signal()', '5-State PCB'],
+    keynotes: [
+      'Preemptive SRTF/SJF minimizes average waiting time; Round Robin guarantees responsive interactivity.',
+      '4 Deadlock conditions: Mutual Exclusion, Hold & Wait, No Preemption, Circular Wait.',
+      'Banker grants request ONLY if Safety Algorithm finds a complete Safe Sequence.',
+    ],
+  },
+  {
+    unit: 'Unit III',
+    examFocus: 'Demand Paging (5-step Page Fault), FIFO/LRU/Optimal page replacement, Thrashing & Paging vs Segmentation.',
+    keywords: ['Valid-Invalid Bit', 'Demand EAT', 'FIFO vs LRU vs OPT', "Belady's Anomaly", 'Working Set Thrashing', 'First/Best/Worst Fit'],
+    keynotes: [
+      'FIFO suffers Belady’s Anomaly; LRU and Optimal are stack algorithms immune to extra-frame regression.',
+      'Demand Paging restarts the exact faulting instruction after swapping the missing page into RAM.',
+      'Paging prevents external fragmentation; Segmentation aligns protection cleanly to logical modules.',
+    ],
+  },
+  {
+    unit: 'Unit IV',
+    examFocus: 'Disk Scheduling (FCFS, SSTF, SCAN, C-SCAN, LOOK), File Allocation (Contiguous/Linked/Indexed) & RAID 0–6.',
+    keywords: ['SSTF / SCAN / C-SCAN', 'Seek + Rotational Latency', 'Contiguous vs Linked vs Indexed', 'FCB / Inode', 'RAID 0/1/5/6/10'],
+    keynotes: [
+      'Indexed allocation (multi-level inodes) eliminates external fragmentation and supports fast direct seek.',
+      'RAID 5 distributes parity stripes across ≥3 disks so it tolerates any 1 drive failure.',
+      'Inodes (FCB) hold size, permissions & block pointers; filenames live inside Directory entries.',
+    ],
+  },
+  {
+    unit: 'Unit V',
+    examFocus: 'Protection Domain & Access Matrix (ACL vs Capability Lists), Cryptography, Firewalls, Threats & Linux Kernel.',
+    keywords: ['Least Privilege', 'Access Matrix', 'ACL vs Capability', 'Security vs Protection', 'Symmetric vs Asymmetric', 'Linux CFS & ext4'],
+    keynotes: [
+      'ACL slices Access Matrix by Object columns; Capability Lists slice by Domain rows.',
+      'Protection governs internal OS permissions; Security defends against external malicious threats & crypto attacks.',
+      'Linux pairs CFS Red-Black tree scheduler + Buddy/Slab memory + VFS/ext4 + SELinux security.',
+    ],
+  },
+];
+
 export function getUnitStudyStripForSubject(subject: SubjectCode): UnitDashboardStripData[] {
   switch (subject) {
     case 'BEFA':
@@ -319,7 +408,7 @@ export function getUnitStudyStripForSubject(subject: SubjectCode): UnitDashboard
     case 'CN':
       return CN_UNIT_STUDY_STRIP;
     case 'OS':
-      return [];
+      return OS_UNIT_STUDY_STRIP;
   }
 }
 

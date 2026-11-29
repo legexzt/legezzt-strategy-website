@@ -5,9 +5,11 @@ import osJson from '@data/OS_analysis.json';
 import aiRawBank from './aiFullBankData.json';
 import bdsRawBank from './bdsFullBankData.json';
 import cnRawBank from './cnFullBankData.json';
+import osRawBank from './osFullBankData.json';
 import { AI_ANSWERS } from './answers/aiAnswers';
 import { resolveBdsAnswer } from './answers/bdsAnswers';
 import { resolveCnAnswer } from './answers/cnAnswers';
+import { resolveOsAnswer } from './answers/osAnswers';
 import { resolveBefaFullAnswer } from './befaExtraAnswers';
 import { allBefaFullQuestions } from './befaFullBank';
 import { befaPapers, befaRawQuestions } from './befaData';
@@ -194,6 +196,14 @@ const cnUnified = buildUnifiedBank(
   cnJson.papers as unknown as Array<{ id: string; year: number; exam: string; date?: string | null; semester?: string | null }>
 );
 
+const osUnified = buildUnifiedBank(
+  'OS',
+  osRawBank as RawSubjectMergedRow[],
+  (osJson.papers as Array<{ id: string; year: number; exam: string; date?: string | null; semester?: string | null; status?: string }>).filter(
+    (p) => !p.status || p.status === 'extracted'
+  )
+);
+
 /**
  * Exhaustive subject-isolated question bank getter.
  * NEVER falls back to another subject's questions.
@@ -209,7 +219,7 @@ export function getQuestionsForSubject(subject: SubjectCode): UnifiedQuestionIte
     case 'CN':
       return cnUnified;
     case 'OS':
-      return [];
+      return osUnified;
   }
 }
 
@@ -324,15 +334,6 @@ export function resolveUnifiedAnswer(item: UnifiedQuestionItem): AnswerSpec {
     }
 
     case 'OS':
-      return {
-        summary: `Operating Systems (${item.unit}, ${item.marks} Marks) — ${item.question}. Full curated answers are being added in the OS update.`,
-        sections: [
-          {
-            heading: '1. Core Concept',
-            paragraph: `Operating Systems answer placeholder for ${item.topicName}.`,
-          },
-        ],
-        examTip: `Focus on clean Gantt charts, state diagrams, or kernel mechanisms (${item.co}, ${item.btl}).`,
-      };
+      return resolveOsAnswer(item.question, item.matchedTopic, item.unit, item.marks);
   }
 }

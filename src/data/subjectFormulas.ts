@@ -201,8 +201,72 @@ export const CN_DIAGRAMS: DiagramAsset[] = [
   },
 ];
 
+export const OS_FORMULAS: FormulaAsset[] = [
+  {
+    id: 'os-cpu-metrics',
+    unit: 'Unit II',
+    title: 'CPU Scheduling — Turnaround & Waiting Time',
+    plainNote: 'TAT = Completion Time − Arrival Time; WT = TAT − Burst Time',
+    src: '/formulas/os-cpu-metrics.svg',
+  },
+  {
+    id: 'os-bankers-need',
+    unit: 'Unit II',
+    title: "Banker's Algorithm — Need Matrix & Safety Check",
+    plainNote: 'Need[i][j] = Max[i][j] − Allocation[i][j]; Safe if Finish[i] = true for all i',
+    src: '/formulas/os-bankers-need.svg',
+  },
+  {
+    id: 'os-eat-paging',
+    unit: 'Unit III',
+    title: 'Effective Access Time (Demand Paging & TLB)',
+    plainNote: 'EAT = (1 − p)·ma + p·(page_fault_service_time); TLB = α(tlb+ma) + (1−α)(tlb+2ma)',
+    src: '/formulas/os-eat-paging.svg',
+  },
+  {
+    id: 'os-disk-seek',
+    unit: 'Unit IV',
+    title: 'Disk Total Head Movement & Access Latency',
+    plainNote: 'Total Head Movement = Σ|track_next − track_prev|; Access = Seek + Rotational + Transfer',
+    src: '/formulas/os-disk-seek.svg',
+  },
+];
+
+export const OS_DIAGRAMS: DiagramAsset[] = [
+  {
+    id: 'os-process-states',
+    unit: 'Unit II',
+    title: '5-State Process Lifecycle Diagram',
+    caption: 'New → Ready ↔ Running → Waiting (I/O) → Ready → Terminated.',
+  },
+  {
+    id: 'os-gantt-scheduling',
+    unit: 'Unit II',
+    title: 'CPU Scheduling Gantt Chart & Queue Dispatching',
+    caption: 'Visualizes time-slice/burst execution order for FCFS, SJF, and Round Robin.',
+  },
+  {
+    id: 'os-bankers-deadlock',
+    unit: 'Unit II',
+    title: 'Resource Allocation Graph & Deadlock Cycle',
+    caption: 'P1 holds R1 and waits for R2 while P2 holds R2 and waits for R1 (Cycle → Deadlock).',
+  },
+  {
+    id: 'os-demand-paging',
+    unit: 'Unit III',
+    title: 'Demand Paging Hardware Page-Fault Handling Steps',
+    caption: 'Page table invalid trap → locate page on backing store → load free frame → restart instruction.',
+  },
+  {
+    id: 'os-disk-head',
+    unit: 'Unit IV',
+    title: 'Disk Scheduling Head Movement Track (SCAN vs SSTF)',
+    caption: 'Illustrates sweeping cylinder head motion reducing seek oscillation.',
+  },
+];
+
 export const ALL_FORMULAS_MAP = new Map<string, FormulaAsset>(
-  [...BEFA_FORMULAS, ...AI_FORMULAS, ...BDS_FORMULAS, ...CN_FORMULAS].map((f) => [f.id, f])
+  [...BEFA_FORMULAS, ...AI_FORMULAS, ...BDS_FORMULAS, ...CN_FORMULAS, ...OS_FORMULAS].map((f) => [f.id, f])
 );
 
 export function getFormulasForSubject(subject: SubjectCode): FormulaAsset[] {
@@ -216,7 +280,7 @@ export function getFormulasForSubject(subject: SubjectCode): FormulaAsset[] {
     case 'CN':
       return CN_FORMULAS;
     case 'OS':
-      return [];
+      return OS_FORMULAS;
   }
 }
 
@@ -231,6 +295,6 @@ export function getDiagramsForSubject(subject: SubjectCode): DiagramAsset[] {
     case 'CN':
       return CN_DIAGRAMS;
     case 'OS':
-      return [];
+      return OS_DIAGRAMS;
   }
 }
