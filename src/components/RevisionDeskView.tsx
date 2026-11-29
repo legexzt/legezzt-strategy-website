@@ -81,7 +81,7 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
           {subjectCode} Revision Desk
         </h1>
         <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.92rem' }}>
-          Keywords, Key Notes, {subjectFormulas.length} SVG Formulas and {subjectDiagrams.length} Exam Diagrams — tap any card to open the full Reference Card viewer.
+          Keywords, Key Notes, {subjectFormulas.length} Handwritten Formulas and {subjectDiagrams.length} Exam Diagrams — tap any card to open the full Reference Card viewer.
         </p>
       </div>
 
@@ -97,8 +97,8 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
         {[
           { id: 'keywords' as RevisionTab, label: 'Keywords', sub: `${unitStrip.length} Unit Decks`, icon: <BookOpen size={17} /> },
           { id: 'keynotes' as RevisionTab, label: 'Key Notes', sub: `${unitStrip.length} Unit Briefs`, icon: <FileText size={17} /> },
-          { id: 'formulas' as RevisionTab, label: 'Formulas', sub: `${subjectFormulas.length} SVG Images`, icon: <Sigma size={17} /> },
-          { id: 'diagrams' as RevisionTab, label: 'Diagrams', sub: `${subjectDiagrams.length} Charts`, icon: <GitBranch size={17} /> },
+          { id: 'formulas' as RevisionTab, label: 'Formulas', sub: `${subjectFormulas.length} Handwritten Notes`, icon: <Sigma size={17} /> },
+          { id: 'diagrams' as RevisionTab, label: 'Diagrams', sub: `${subjectDiagrams.length} Sketch Cards`, icon: <GitBranch size={17} /> },
         ].map((tab) => {
           const active = activeTab === tab.id;
           return (
@@ -194,7 +194,14 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
               <img
                 src={currentCard.formulaSrc}
                 alt={currentCard.title}
-                style={{ width: '100%', maxHeight: 240, objectFit: 'contain', borderRadius: 10, background: '#0c0f15' }}
+                style={{
+                  width: '100%',
+                  maxHeight: 340,
+                  objectFit: 'contain',
+                  borderRadius: 10,
+                  border: '1px solid rgba(26,30,27,0.14)',
+                  background: '#f9f5eb',
+                }}
               />
             )}
 

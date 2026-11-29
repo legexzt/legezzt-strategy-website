@@ -318,7 +318,7 @@ export const ExamAnswerView: React.FC<Props> = ({
                 </div>
               )}
 
-              {/* Image-based Formula SVGs (NEVER raw text formulas) */}
+              {/* Handwritten Notebook Formula Images (no HTML/neon rendering) */}
               {sec.formulaIds && sec.formulaIds.length > 0 && (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10, margin: '12px 0' }}>
                   {sec.formulaIds.map((fid) => {
@@ -331,8 +331,9 @@ export const ExamAnswerView: React.FC<Props> = ({
                           margin: 0,
                           borderRadius: 12,
                           overflow: 'hidden',
-                          border: '1px solid rgba(26,30,27,0.18)',
-                          background: '#0d1015',
+                          border: '1px solid rgba(26,30,27,0.16)',
+                          background: '#f9f5eb',
+                          boxShadow: '0 4px 14px rgba(0,0,0,0.08)',
                         }}
                       >
                         <img

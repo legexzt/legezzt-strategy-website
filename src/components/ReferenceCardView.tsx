@@ -116,7 +116,7 @@ export const ReferenceCardView: React.FC<Props> = ({
             borderRadius: 12,
             border: '1px solid rgba(26, 30, 27, 0.16)',
             padding: 12,
-            background: card.formulaSrc || card.diagramId ? '#0b0e14' : '#ffffff',
+            background: card.formulaSrc || card.diagramId ? '#f9f5eb' : '#ffffff',
             marginBottom: 20,
           }}
         >
