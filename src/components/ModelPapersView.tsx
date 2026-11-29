@@ -1,19 +1,21 @@
 import React, { useMemo, useState } from 'react';
 import {
-  allBefaQuestions,
   befaMeta,
   befaPapers,
   befaRawQuestions,
   getTopicIdForCitation,
 } from '../data/befaData';
-import type { BefaQuestionItem } from '../types/befa';
+import {
+  allBefaFullQuestions,
+  type BefaFullQuestionItem,
+} from '../data/befaFullBank';
 import type { MlStudentState } from '../types/app';
 import { LaurelZCrest } from './MarksCrest';
 import { RepeatHistoryDrawer } from './RepeatHistoryDrawer';
 
 interface Props {
   mlState: MlStudentState;
-  onViewAnswer: (item: BefaQuestionItem) => void;
+  onViewAnswer: (item: BefaFullQuestionItem) => void;
 }
 
 export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
@@ -31,13 +33,13 @@ export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
     [selectedPaperId]
   );
 
-  const resolveLinkedQuestion = (citation: string, marks: number): BefaQuestionItem | null => {
+  const resolveLinkedQuestion = (citation: string, marks: number): BefaFullQuestionItem | null => {
     const topicId = getTopicIdForCitation(citation);
     if (!topicId) return null;
     const preferredKind = marks === 2 ? 'SAQ' : 'LAQ';
     return (
-      allBefaQuestions.find((q) => q.topicId === topicId && q.kind === preferredKind) ??
-      allBefaQuestions.find((q) => q.topicId === topicId) ??
+      allBefaFullQuestions.find((q) => q.topicId === topicId && q.kind === preferredKind) ??
+      allBefaFullQuestions.find((q) => q.topicId === topicId) ??
       null
     );
   };

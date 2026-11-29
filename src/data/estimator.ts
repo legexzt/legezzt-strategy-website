@@ -198,3 +198,43 @@ export function computeBefaEstimator(selectedTopicIds: Set<string>): EstimatorSu
     paperResults,
   };
 }
+
+export interface UnitRankProjection {
+  unit: UnitName;
+  unitTopicsCount: number;
+  highTopicsCount: number;
+  unitStandaloneMarks: number;
+  unitStandaloneRank: RankLetter;
+  unitWithCoreHighMarks: number;
+  unitWithCoreHighRank: RankLetter;
+  avgUnitPaperContribution: number;
+  note: string;
+}
+
+/**
+ * Computes honest mark + Rank (S..E) projection when a student opens a specific Unit,
+ * derived strictly from BEFA_analysis.json backtesting across all 6 LR21 papers.
+ */
+export function computeBefaUnitProjection(unit: UnitName): UnitRankProjection {
+  const unitTopics = befaTopics.filter((t) => t.unit === unit);
+  const unitIds = new Set(unitTopics.map((t) => t.topicId));
+  const unitSummary = computeBefaEstimator(unitIds);
+
+  const highPlusUnitIds = new Set(unitIds);
+  for (const t of befaTopics) {
+    if (t.tier === 'HIGH') highPlusUnitIds.add(t.topicId);
+  }
+  const combinedSummary = computeBefaEstimator(highPlusUnitIds);
+
+  return {
+    unit,
+    unitTopicsCount: unitTopics.length,
+    highTopicsCount: unitTopics.filter((t) => t.tier === 'HIGH').length,
+    unitStandaloneMarks: unitSummary.confirmedMarks,
+    unitStandaloneRank: unitSummary.rank,
+    unitWithCoreHighMarks: combinedSummary.confirmedMarks,
+    unitWithCoreHighRank: combinedSummary.rank,
+    avgUnitPaperContribution: unitSummary.avgBacktest,
+    note: `Studying ${unit} alone covers ~${unitSummary.avgBacktest}/60 avg across LR21 papers (${unitSummary.confirmedMarks}/60 conservative → Rank ${unitSummary.rank}). Pairing ${unit} with all HIGH anchors across Units I–V projects ${combinedSummary.confirmedMarks}/60 → Rank ${combinedSummary.rank}.`,
+  };
+}

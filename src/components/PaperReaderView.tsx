@@ -3,59 +3,129 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  ChevronDown,
+  ChevronUp,
+  ExternalLink,
   Smartphone,
   ZoomIn,
   ZoomOut,
 } from 'lucide-react';
-import { befaPapers, befaRawQuestions } from '../data/befaData';
+import * as pdfjsLib from 'pdfjs-dist';
+import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+import {
+  PROOF_PDF_CATALOG,
+  getProofPdfById,
+  type ProofPageMatch,
+} from '../data/proofCatalog';
+
+pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
 interface Props {
   paperId: string;
   onBack: () => void;
 }
 
+const PdfPageCanvas: React.FC<{
+  pdfDoc: pdfjsLib.PDFDocumentProxy | null;
+  pageNumber: number;
+  zoomPct: number;
+  maxWidth: number;
+}> = ({ pdfDoc, pageNumber, zoomPct, maxWidth }) => {
+  const canvasRef = useRef<HTMLCanvasElement | null>(null);
+  const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
+
+  useEffect(() => {
+    let cancelled = false;
+    let renderTask: pdfjsLib.RenderTask | null = null;
+
+    async function render() {
+      if (!pdfDoc || pageNumber < 1 || pageNumber > pdfDoc.numPages) return;
+      setStatus('loading');
+      try {
+        const page = await pdfDoc.getPage(pageNumber);
+        if (cancelled) return;
+        const canvas = canvasRef.current;
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        const baseVp = page.getViewport({ scale: 1 });
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const targetCssWidth = Math.max(240, maxWidth) * (zoomPct / 100);
+        const cssScale = targetCssWidth / baseVp.width;
+        const vp = page.getViewport({ scale: cssScale * dpr });
+
+        canvas.width = Math.floor(vp.width);
+        canvas.height = Math.floor(vp.height);
+        canvas.style.width = `${Math.floor(vp.width / dpr)}px`;
+        canvas.style.height = `${Math.floor(vp.height / dpr)}px`;
+
+        renderTask = page.render({ canvasContext: ctx, viewport: vp, canvas });
+        await renderTask.promise;
+        if (!cancelled) setStatus('ready');
+      } catch {
+        if (!cancelled) setStatus('error');
+      }
+    }
+
+    render();
+    return () => {
+      cancelled = true;
+      try {
+        renderTask?.cancel();
+      } catch {
+        // ignore cancel error
+      }
+    };
+  }, [pdfDoc, pageNumber, zoomPct, maxWidth]);
+
+  if (!pdfDoc || pageNumber > pdfDoc.numPages) {
+    return (
+      <div style={{ padding: 28, opacity: 0.45, fontStyle: 'italic', fontFamily: 'var(--font-serif)', color: '#1b1e1b' }}>
+        End of document.
+      </div>
+    );
+  }
+
+  return (
+    <div style={{ position: 'relative', display: 'flex', justifyContent: 'center', padding: 10 }}>
+      {status === 'loading' && (
+        <div style={{ position: 'absolute', top: 18, fontSize: '0.78rem', fontFamily: 'var(--font-mono)', color: '#555' }}>
+          Rendering page {pageNumber}...
+        </div>
+      )}
+      <canvas
+        ref={canvasRef}
+        style={{
+          maxWidth: zoomPct <= 100 ? '100%' : 'none',
+          height: 'auto',
+          display: 'block',
+          background: '#fff',
+          boxShadow: '0 4px 14px rgba(0,0,0,0.16)',
+          borderRadius: 4,
+        }}
+      />
+    </div>
+  );
+};
+
 export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
-  const paper = useMemo(
-    () => befaPapers.find((p) => p.id === paperId) ?? befaPapers[0],
+  const docMeta = useMemo(
+    () => getProofPdfById(paperId) ?? PROOF_PDF_CATALOG[0],
     [paperId]
   );
-  const questions = useMemo(
-    () => befaRawQuestions.filter((q) => q.paper === paper.id),
-    [paper.id]
-  );
 
-  // Split verbatim questions cleanly into Part A (SAQs) and Part B (LAQs) pages
-  const pages = useMemo(() => {
-    const partA = questions.filter((q) => q.marks === 2);
-    const partB = questions.filter((q) => q.marks > 2);
-    const midB = Math.ceil(partB.length / 2);
-    const list = [
-      {
-        title: `${paper.id} · Part A — Short Answers (6 × 2 = 12 Marks)`,
-        items: partA,
-      },
-      {
-        title: `${paper.id} · Part B — Long Essays (Page 1)`,
-        items: partB.slice(0, midB),
-      },
-    ];
-    if (partB.slice(midB).length > 0) {
-      list.push({
-        title: `${paper.id} · Part B — Long Essays (Page 2)`,
-        items: partB.slice(midB),
-      });
-    }
-    return list;
-  }, [paper.id, questions]);
-
+  const [pdfProxy, setPdfProxy] = useState<pdfjsLib.PDFDocumentProxy | null>(null);
+  const [loadError, setLoadError] = useState<string | null>(null);
+  const [numPages, setNumPages] = useState<number>(docMeta.pageCount);
+  const [pageIdx, setPageIdx] = useState<number>(1);
   const [viewMode, setViewMode] = useState<'spread' | 'single'>(() =>
     typeof window !== 'undefined' && window.innerWidth < 768 ? 'single' : 'spread'
   );
-  const [pageIdx, setPageIdx] = useState(0);
-  const [zoomPct, setZoomPct] = useState(100);
+  const [zoomPct, setZoomPct] = useState<number>(100);
   const [turning, setTurning] = useState(false);
+  const [showSquareDetails, setShowSquareDetails] = useState(false);
 
-  // Pan state when zoomed in
   const [pan, setPan] = useState({ x: 0, y: 0 });
   const dragRef = useRef<{ active: boolean; sx: number; sy: number; ox: number; oy: number }>({
     active: false,
@@ -66,11 +136,34 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
   });
   const swipeStartXRef = useRef<number | null>(null);
 
-  const step = viewMode === 'spread' ? 2 : 1;
-  const maxPageIdx = Math.max(0, pages.length - 1);
+  useEffect(() => {
+    let cancelled = false;
+    setPdfProxy(null);
+    setLoadError(null);
+    setPageIdx(1);
+    setPan({ x: 0, y: 0 });
 
-  const turnTo = (next: number) => {
-    const clamped = Math.max(0, Math.min(maxPageIdx, next));
+    const task = pdfjsLib.getDocument({ url: docMeta.pdfUrl });
+    task.promise
+      .then((loaded) => {
+        if (cancelled) return;
+        setPdfProxy(loaded);
+        setNumPages(loaded.numPages);
+      })
+      .catch(() => {
+        if (!cancelled) setLoadError('Could not render PDF inline. Use Open PDF link above.');
+      });
+
+    return () => {
+      cancelled = true;
+      task.destroy().catch(() => {});
+    };
+  }, [docMeta.pdfUrl]);
+
+  const step = viewMode === 'spread' && numPages > 1 ? 2 : 1;
+
+  const turnTo = (nextPage: number) => {
+    const clamped = Math.max(1, Math.min(numPages, nextPage));
     if (clamped === pageIdx) return;
     setTurning(true);
     window.setTimeout(() => {
@@ -88,57 +181,59 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
     return () => window.removeEventListener('keydown', onKey);
   });
 
+  const visiblePageNums = useMemo(() => {
+    if (viewMode === 'spread' && pageIdx + 1 <= numPages) {
+      return [pageIdx, pageIdx + 1];
+    }
+    return [pageIdx];
+  }, [viewMode, pageIdx, numPages]);
+
+  const pagePredictionSummary = useMemo(() => {
+    const allMatches: ProofPageMatch[] = [];
+    for (const p of visiblePageNums) {
+      const m = docMeta.pages[String(p)];
+      if (m?.matches) {
+        for (const item of m.matches) {
+          if (!allMatches.some((x) => x.topic === item.topic)) {
+            allMatches.push(item);
+          }
+        }
+      }
+    }
+    allMatches.sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1));
+    const top = allMatches[0] ?? null;
+    if (!top) {
+      const fallback = docMeta.pages[String(pageIdx)];
+      return {
+        pct: fallback?.topPct ?? null,
+        verdict: fallback?.topVerdict ?? 'no repeat data',
+        tier: fallback?.topTier ?? 'NONE',
+        matches: allMatches,
+      };
+    }
+    return {
+      pct: top.pct,
+      verdict: top.verdict,
+      tier: top.tier,
+      matches: allMatches,
+    };
+  }, [docMeta.pages, pageIdx, visiblePageNums]);
+
+  const boxAccent =
+    pagePredictionSummary.tier === 'HIGH'
+      ? '#00e08b'
+      : pagePredictionSummary.tier === 'MEDIUM'
+        ? '#ffb84d'
+        : '#9aa6b4';
+
   const resetZoom = () => {
     setZoomPct(100);
     setPan({ x: 0, y: 0 });
   };
 
-  const renderPageContent = (pageIndex: number) => {
-    const pg = pages[pageIndex];
-    if (!pg) {
-      return (
-        <div style={{ padding: 28, opacity: 0.45, fontStyle: 'italic', fontFamily: 'var(--font-serif)' }}>
-          End of {paper.id} transcript.
-        </div>
-      );
-    }
-    return (
-      <div style={{ padding: '24px 24px 36px' }}>
-        <div style={{ textAlign: 'center', borderBottom: '1px solid rgba(27,30,27,0.2)', paddingBottom: 10, marginBottom: 14 }}>
-          <div style={{ fontFamily: 'var(--font-serif)', fontSize: '1.15rem', fontWeight: 600 }}>
-            {paper.exam}
-          </div>
-          <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', opacity: 0.72, marginTop: 3 }}>
-            {pg.title} · {paper.course_code} · {paper.date}
-          </div>
-        </div>
-
-        <ol style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 11, fontSize: '0.9rem', lineHeight: 1.5 }}>
-          {pg.items.map((q) => (
-            <li key={`${q.paper}-${q.qno}`} value={undefined}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10 }}>
-                <span>
-                  <strong style={{ fontFamily: 'var(--font-mono)', marginRight: 6 }}>{q.qno}.</strong>
-                  {q.text}
-                </span>
-                <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.78rem', flexShrink: 0, opacity: 0.8 }}>
-                  [{q.marks}]
-                </span>
-              </div>
-            </li>
-          ))}
-        </ol>
-
-        <div style={{ position: 'absolute', bottom: 12, left: 24, fontFamily: 'var(--font-mono)', fontSize: '0.72rem', opacity: 0.65 }}>
-          Page {pageIndex + 1} of {pages.length}
-        </div>
-      </div>
-    );
-  };
-
   return (
     <section aria-labelledby="paper-reader-heading">
-      {/* Header Controls (matches Desktop/Mobile p16) */}
+      {/* Header Controls */}
       <div
         style={{
           display: 'flex',
@@ -149,7 +244,7 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
           marginBottom: 14,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
           <button type="button" className="folio-btn-secondary" onClick={onBack}>
             <ArrowLeft size={16} />
             <span>Proof Library</span>
@@ -157,13 +252,24 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
           <h1
             id="paper-reader-heading"
             className="serif-heading"
-            style={{ fontSize: '1.35rem', margin: 0 }}
+            style={{ fontSize: 'clamp(1.15rem, 2.2vw, 1.45rem)', margin: 0 }}
           >
-            BEFA Original Paper · {paper.id} ({paper.year})
+            {docMeta.title}
           </h1>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+          <a
+            href={docMeta.pdfUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="folio-btn-secondary"
+            style={{ padding: '7px 11px', fontSize: '0.8rem', textDecoration: 'none' }}
+          >
+            <ExternalLink size={14} />
+            <span>Open PDF</span>
+          </a>
+
           <button
             type="button"
             onClick={() => setViewMode('spread')}
@@ -227,72 +333,173 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
         </div>
       </div>
 
-      {/* Pan/Swipe Viewport */}
-      <div
-        style={{ overflow: 'hidden', borderRadius: 12, touchAction: zoomPct > 100 ? 'none' : 'pan-y' }}
-        onPointerDown={(e) => {
-          if (zoomPct <= 100) return;
-          dragRef.current = {
-            active: true,
-            sx: e.clientX,
-            sy: e.clientY,
-            ox: pan.x,
-            oy: pan.y,
-          };
-        }}
-        onPointerMove={(e) => {
-          if (!dragRef.current.active || zoomPct <= 100) return;
-          setPan({
-            x: dragRef.current.ox + (e.clientX - dragRef.current.sx),
-            y: dragRef.current.oy + (e.clientY - dragRef.current.sy),
-          });
-        }}
-        onPointerUp={() => {
-          dragRef.current.active = false;
-        }}
-        onTouchStart={(e) => {
-          if (zoomPct > 100) return;
-          swipeStartXRef.current = e.touches[0]?.clientX ?? null;
-        }}
-        onTouchEnd={(e) => {
-          if (zoomPct > 100 || swipeStartXRef.current === null) return;
-          const endX = e.changedTouches[0]?.clientX ?? swipeStartXRef.current;
-          const dx = endX - swipeStartXRef.current;
-          if (dx < -48) turnTo(pageIdx + step);
-          if (dx > 48) turnTo(pageIdx - step);
-          swipeStartXRef.current = null;
-        }}
-      >
+      {/* PDF Stage + Top SQUARE Prediction-% Box (§2) */}
+      <div style={{ position: 'relative' }}>
         <div
-          className={viewMode === 'spread' ? 'proof-book-spread' : 'proof-book-single'}
           style={{
-            transform: `translate3d(${pan.x}px, ${pan.y}px, 0) scale(${zoomPct / 100})`,
-            transformOrigin: 'center top',
-            transition: dragRef.current.active ? 'none' : 'transform 160ms ease',
+            display: 'flex',
+            justifyContent: 'flex-end',
+            marginBottom: 10,
           }}
         >
-          {viewMode === 'spread' ? (
-            <>
-              <div style={{ position: 'relative', borderRight: '1px solid rgba(27,30,27,0.12)' }}>
-                {renderPageContent(pageIdx)}
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'flex-start',
+              gap: 12,
+              flexWrap: 'wrap',
+              justifyContent: 'flex-end',
+            }}
+          >
+            {showSquareDetails && pagePredictionSummary.matches.length > 0 && (
+              <div
+                className="folio-card"
+                style={{
+                  padding: '10px 12px',
+                  maxWidth: 360,
+                  fontSize: '0.78rem',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: 6,
+                }}
+              >
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--app-ink-muted)' }}>
+                  PAGE {visiblePageNums.join('–')} TOPIC RADAR
+                </div>
+                {pagePredictionSummary.matches.map((m) => (
+                  <div key={m.topic} style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
+                    <span style={{ color: 'var(--app-ink)' }}>{m.topic}</span>
+                    <strong style={{ fontFamily: 'var(--font-mono)', flexShrink: 0, color: m.tier === 'HIGH' ? 'var(--badge-high-ink)' : 'var(--badge-med-ink)' }}>
+                      {m.pct !== null ? `${m.pct}%` : 'no data'}
+                    </strong>
+                  </div>
+                ))}
               </div>
-              <div style={{ position: 'relative' }}>
-                {renderPageContent(pageIdx + 1)}
-              </div>
-            </>
-          ) : (
-            <div style={{ position: 'relative' }}>{renderPageContent(pageIdx)}</div>
-          )}
+            )}
 
-          {/* Corner-only Page Curl Trigger (Visual Brief §6) */}
-          {pageIdx + step <= maxPageIdx && (
             <button
               type="button"
-              aria-label="Turn next page from corner"
-              className={`proof-curl-corner ${turning ? 'is-turning' : ''}`}
-              onClick={() => turnTo(pageIdx + step)}
-            />
-          )}
+              onClick={() => setShowSquareDetails((v) => !v)}
+              aria-label="Toggle page prediction breakdown"
+              style={{
+                width: 126,
+                minHeight: 126,
+                padding: 10,
+                borderRadius: 12,
+                border: `2px solid ${boxAccent}`,
+                background: 'rgba(13, 16, 14, 0.94)',
+                color: '#f3eee3',
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                justifyContent: 'center',
+                textAlign: 'center',
+                gap: 4,
+                boxShadow: '0 10px 26px rgba(0,0,0,0.42)',
+                flexShrink: 0,
+              }}
+            >
+              <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.62rem', opacity: 0.72, letterSpacing: '0.06em' }}>
+                PAGE {visiblePageNums.join('+')} RADAR
+              </span>
+              <span
+                style={{
+                  fontFamily: 'var(--font-serif)',
+                  fontSize: pagePredictionSummary.pct !== null ? '1.85rem' : '0.95rem',
+                  fontWeight: 600,
+                  lineHeight: 1.05,
+                  color: boxAccent,
+                }}
+              >
+                {pagePredictionSummary.pct !== null ? `${pagePredictionSummary.pct}%` : 'No repeat data'}
+              </span>
+              <span style={{ fontSize: '0.7rem', lineHeight: 1.2, color: '#e5dfd3' }}>
+                {pagePredictionSummary.verdict}
+              </span>
+              {pagePredictionSummary.matches.length > 0 && (
+                <span style={{ fontSize: '0.64rem', opacity: 0.75, display: 'inline-flex', alignItems: 'center', gap: 2 }}>
+                  {pagePredictionSummary.matches.length} matched {showSquareDetails ? <ChevronUp size={11} /> : <ChevronDown size={11} />}
+                </span>
+              )}
+            </button>
+          </div>
+        </div>
+
+        {/* Pan/Swipe PDF Canvas Frame */}
+        <div
+          style={{ overflow: 'auto', borderRadius: 12, touchAction: zoomPct > 100 ? 'none' : 'pan-y' }}
+          onPointerDown={(e) => {
+            if (zoomPct <= 100) return;
+            dragRef.current = {
+              active: true,
+              sx: e.clientX,
+              sy: e.clientY,
+              ox: pan.x,
+              oy: pan.y,
+            };
+          }}
+          onPointerMove={(e) => {
+            if (!dragRef.current.active || zoomPct <= 100) return;
+            setPan({
+              x: dragRef.current.ox + (e.clientX - dragRef.current.sx),
+              y: dragRef.current.oy + (e.clientY - dragRef.current.sy),
+            });
+          }}
+          onPointerUp={() => {
+            dragRef.current.active = false;
+          }}
+          onTouchStart={(e) => {
+            if (zoomPct > 100) return;
+            swipeStartXRef.current = e.touches[0]?.clientX ?? null;
+          }}
+          onTouchEnd={(e) => {
+            if (zoomPct > 100 || swipeStartXRef.current === null) return;
+            const endX = e.changedTouches[0]?.clientX ?? swipeStartXRef.current;
+            const dx = endX - swipeStartXRef.current;
+            if (dx < -48) turnTo(pageIdx + step);
+            if (dx > 48) turnTo(pageIdx - step);
+            swipeStartXRef.current = null;
+          }}
+        >
+          <div
+            className={viewMode === 'spread' ? 'proof-book-spread' : 'proof-book-single'}
+            style={{
+              transform: `translate3d(${pan.x}px, ${pan.y}px, 0)`,
+              transition: dragRef.current.active ? 'none' : 'transform 160ms ease',
+            }}
+          >
+            {loadError ? (
+              <div style={{ padding: 28, gridColumn: '1 / -1', textAlign: 'center', color: '#1b1e1b' }}>
+                <p>{loadError}</p>
+                <a href={docMeta.pdfUrl} target="_blank" rel="noopener noreferrer" className="folio-btn-primary">
+                  Open Original PDF
+                </a>
+              </div>
+            ) : viewMode === 'spread' ? (
+              <>
+                <div style={{ position: 'relative', borderRight: '1px solid rgba(27,30,27,0.14)', overflow: 'auto' }}>
+                  <PdfPageCanvas pdfDoc={pdfProxy} pageNumber={pageIdx} zoomPct={zoomPct} maxWidth={440} />
+                </div>
+                <div style={{ position: 'relative', overflow: 'auto' }}>
+                  <PdfPageCanvas pdfDoc={pdfProxy} pageNumber={pageIdx + 1} zoomPct={zoomPct} maxWidth={440} />
+                </div>
+              </>
+            ) : (
+              <div style={{ position: 'relative', overflow: 'auto' }}>
+                <PdfPageCanvas pdfDoc={pdfProxy} pageNumber={pageIdx} zoomPct={zoomPct} maxWidth={340} />
+              </div>
+            )}
+
+            {/* Corner-only Page Curl Trigger */}
+            {pageIdx + step <= numPages && (
+              <button
+                type="button"
+                aria-label="Turn next page from corner"
+                className={`proof-curl-corner ${turning ? 'is-turning' : ''}`}
+                onClick={() => turnTo(pageIdx + step)}
+              />
+            )}
+          </div>
         </div>
       </div>
 
@@ -309,7 +516,7 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
         <button
           type="button"
           className="folio-btn-secondary"
-          disabled={pageIdx === 0}
+          disabled={pageIdx <= 1}
           onClick={() => turnTo(pageIdx - step)}
         >
           <ArrowLeft size={15} />
@@ -317,13 +524,13 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
         </button>
 
         <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.82rem', color: 'var(--app-ink-secondary)' }}>
-          Page {pageIdx + 1} of {pages.length}
+          Page {pageIdx} of {numPages}
         </span>
 
         <button
           type="button"
           className="folio-btn-primary"
-          disabled={pageIdx + step > maxPageIdx && pageIdx >= maxPageIdx}
+          disabled={pageIdx + step > numPages && pageIdx >= numPages}
           onClick={() => turnTo(pageIdx + step)}
         >
           <span>Next</span>

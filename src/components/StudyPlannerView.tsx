@@ -1,12 +1,14 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowRight, Check, Clock, Play } from 'lucide-react';
-import { allBefaQuestions } from '../data/befaData';
-import type { BefaQuestionItem } from '../types/befa';
+import {
+  allBefaFullQuestions,
+  type BefaFullQuestionItem,
+} from '../data/befaFullBank';
 import type { MlStudentState } from '../types/app';
 
 interface Props {
   mlState: MlStudentState;
-  onStartQuestion: (item: BefaQuestionItem) => void;
+  onStartQuestion: (item: BefaFullQuestionItem) => void;
 }
 
 type BudgetMinutes = 30 | 60 | 120;
@@ -17,14 +19,14 @@ export const StudyPlannerView: React.FC<Props> = ({ mlState, onStartQuestion }) 
   // Transparent pace estimates per Visual Brief §9 (1 LAQ ≈ 30–35m, 1 SAQ ≈ 10–15m)
   const sessionQueue = useMemo(() => {
     const revisedSet = new Set(mlState.revisedTopicIds);
-    const ranked = [...allBefaQuestions].sort((a, b) => {
+    const ranked = [...allBefaFullQuestions].sort((a, b) => {
       const aRev = revisedSet.has(a.topicId) ? 1 : 0;
       const bRev = revisedSet.has(b.topicId) ? 1 : 0;
       if (aRev !== bRev) return aRev - bRev;
-      return b.predictionPct - a.predictionPct;
+      return (b.predictionPct ?? -1) - (a.predictionPct ?? -1);
     });
 
-    const items: Array<{ item: BefaQuestionItem; estMinutes: number }> = [];
+    const items: Array<{ item: BefaFullQuestionItem; estMinutes: number }> = [];
     let used = 0;
     const seenTopics = new Set<string>();
 

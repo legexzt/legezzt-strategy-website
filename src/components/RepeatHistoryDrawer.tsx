@@ -1,13 +1,13 @@
 import React from 'react';
 import { ArrowRight, CheckCircle2, Flame } from 'lucide-react';
+import type { BefaFullQuestionItem } from '../data/befaFullBank';
 import { buildTopicAnalysis } from '../data/mlEngine';
-import type { BefaQuestionItem } from '../types/befa';
 import type { MlStudentState } from '../types/app';
 
 interface Props {
-  item: BefaQuestionItem;
+  item: BefaFullQuestionItem;
   mlState: MlStudentState;
-  onViewAnswer: (item: BefaQuestionItem) => void;
+  onViewAnswer: (item: BefaFullQuestionItem) => void;
 }
 
 export const RepeatHistoryDrawer: React.FC<Props> = ({
@@ -15,7 +15,10 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
   mlState,
   onViewAnswer,
 }) => {
-  const analysis = buildTopicAnalysis(item, mlState);
+  const analysis = buildTopicAnalysis(
+    { ...item, predictionPct: item.predictionPct ?? 0 },
+    mlState
+  );
   const maxBar = Math.max(2, ...item.yearBreakdown.map((y) => y.totalCount));
 
   return (
@@ -32,7 +35,6 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
             alignItems: 'center',
           }}
         >
-          {/* Rising Year-by-Year Repeat Chart (2023 / 2024 / 2025, Main vs Backlog) */}
           <div
             style={{
               padding: '12px 14px',
@@ -49,6 +51,8 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
                 marginBottom: 10,
                 fontSize: '0.76rem',
                 fontFamily: 'var(--font-mono)',
+                gap: 6,
+                flexWrap: 'wrap',
               }}
             >
               <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700 }}>
@@ -59,12 +63,12 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
                 style={{
                   padding: '2px 8px',
                   borderRadius: 999,
-                  background: 'var(--badge-high-bg)',
-                  color: 'var(--badge-high-ink)',
+                  background: item.predictionPct !== null ? 'var(--badge-high-bg)' : 'var(--badge-low-bg)',
+                  color: item.predictionPct !== null ? 'var(--badge-high-ink)' : 'var(--badge-low-ink)',
                   fontWeight: 700,
                 }}
               >
-                {item.predictionPct}% RADAR
+                {item.predictionPct !== null ? `${item.predictionPct}% RADAR` : 'NO REPEAT DATA'}
               </span>
             </div>
 
@@ -119,21 +123,19 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
             <div style={{ marginTop: 8, fontSize: '0.72rem', color: 'var(--app-ink-muted)' }}>
               {item.citations.length > 0
                 ? `Citations: ${item.citations.join(', ')}`
-                : 'Source: Question Banks & Model Papers (New/Bank Topic)'}
+                : `Sources: ${item.sources.join(', ')} (no 2023–2025 LR21 repeat)`}
             </div>
           </div>
 
-          {/* Why It Matters + Green View Answer CTA */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <div style={{ fontSize: '0.82rem', color: 'var(--app-ink-secondary)', lineHeight: 1.45 }}>
-              <strong style={{ color: 'var(--app-ink)' }}>Pattern note:</strong> {analysis.repeatPattern}
+              <strong style={{ color: 'var(--app-ink)' }}>Pattern note:</strong>{' '}
+              {item.hasRepeatEvidence ? analysis.repeatPattern : item.verdictLabel}
             </div>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
               <span style={{ fontSize: '0.75rem', color: 'var(--app-ink-muted)', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                 <CheckCircle2 size={13} />
-                {item.inImp ? 'In Question Bank' : ''}
-                {item.inImp && item.inModelPaper ? ' · ' : ''}
-                {item.inModelPaper ? 'In Model Papers 1–7' : ''}
+                {item.sources.join(' · ')}
               </span>
 
               <button

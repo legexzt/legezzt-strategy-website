@@ -1,5 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { allBefaQuestions } from './data/befaData';
+import {
+  allBefaFullQuestions,
+  type BefaFullQuestionItem,
+} from './data/befaFullBank';
 import {
   DEFAULT_OWNER_CONFIG,
   appendMlEvent,
@@ -15,7 +18,7 @@ import {
   updatePreferredModes,
   updateTargetGrade,
 } from './data/mlEngine';
-import type { BefaQuestionItem, QuestionKind, RankLetter, UnitName } from './types/befa';
+import type { QuestionKind, RankLetter, UnitName } from './types/befa';
 import type {
   AnswerDifficulty,
   AnswerLength,
@@ -60,13 +63,13 @@ export const App: React.FC = () => {
   const [selectedUnit, setSelectedUnit] = useState<UnitName>(mlState.lastActiveUnit || 'Unit II');
   const [selectedKind, setSelectedKind] = useState<QuestionKind>('LAQ');
   const [activeQuestionId, setActiveQuestionId] = useState<string | null>(null);
-  const [answerItem, setAnswerItem] = useState<BefaQuestionItem | null>(null);
+  const [answerItem, setAnswerItem] = useState<BefaFullQuestionItem | null>(null);
   const [returnScreen, setReturnScreen] = useState<ScreenId>('question-bank');
   const [savedScrollY, setSavedScrollY] = useState<number>(0);
 
   const [refCards, setRefCards] = useState<ReferenceCardPayload[]>([]);
   const [refIndex, setRefIndex] = useState<number>(0);
-  const [proofPaperId, setProofPaperId] = useState<string>('P1');
+  const [proofPaperId, setProofPaperId] = useState<string>('befa-mp-1');
 
   // Apply active theme + reduced motion attributes to <html> for seamless CSS tokens
   useEffect(() => {
@@ -122,7 +125,7 @@ export const App: React.FC = () => {
     window.scrollTo(0, 0);
   };
 
-  const handleInspectQuestion = (item: BefaQuestionItem) => {
+  const handleInspectQuestion = (item: BefaFullQuestionItem) => {
     setActiveQuestionId(item.id);
     setMlState((prev) => {
       const nextCount = (prev.topicOpenCounts[item.topicId] ?? 0) + 1;
@@ -140,7 +143,7 @@ export const App: React.FC = () => {
     });
   };
 
-  const handleViewAnswer = (item: BefaQuestionItem, origin: ScreenId) => {
+  const handleViewAnswer = (item: BefaFullQuestionItem, origin: ScreenId) => {
     setSavedScrollY(window.scrollY);
     setReturnScreen(origin);
     setAnswerItem(item);
@@ -314,7 +317,7 @@ export const App: React.FC = () => {
 
         {screen === 'answer' && (
           <ExamAnswerView
-            item={answerItem ?? allBefaQuestions[0]}
+            item={answerItem ?? allBefaFullQuestions[0]}
             mlState={mlState}
             ownerConfig={activeOwnerConfig}
             onBack={handleBackFromAnswer}

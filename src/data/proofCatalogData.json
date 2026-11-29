@@ -1,0 +1,4386 @@
+[
+  {
+    "id": "befa-mp-1",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 1",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (86 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_1.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 83,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Factors of Production - types and factors affecting production",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 83,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Financial Analysis - meaning and tools",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Cycle - meaning, features and phases",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Production Function - definition and types",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 78,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Profitability Ratios - use and importance",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Financial Statements - elements / Balance Sheet",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Trial Balance - meaning",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "befa-mp-2",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 2",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (92 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_2.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Business Entities / Business Structure - types",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Elasticity of Demand - types",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Inflation - meaning, types, effect on the economy",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Supply and determinants of Supply",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Financial Statements - elements / Balance Sheet",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Firm - what is a business firm",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Solvency Ratios and Turnover Ratios",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "NEW - never asked, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "befa-mp-3",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 3",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (92 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_3.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Elasticity of Demand - types",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Supply and determinants of Supply",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand - definition and factors affecting demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Double Entry System of Accounting",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Financial Analysis - meaning and tools",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Liquidity Ratios - utility and objectives",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Journal Entries (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Firm - what is a business firm",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Trial Balance - meaning",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "befa-mp-4",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 4",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (92 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_4.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Accounting Concepts and Conventions",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Elasticity of Demand - types",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Inflation - meaning, types, effect on the economy",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand - definition and factors affecting demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Liquidity Ratios - utility and objectives",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Journal Entries (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Firm - what is a business firm",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "befa-mp-5",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 5",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (86 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_5.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Business Entities / Business Structure - types",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Accounting Concepts and Conventions",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Elasticity of Demand - types",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Factors of Production - types and factors affecting production",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 83,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Profitability Ratios - use and importance",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 78,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Profitability Ratios - use and importance",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Firm - what is a business firm",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Accounting Ratios - classification by purpose",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "befa-mp-6",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 6",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (86 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_6.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Business Entities / Business Structure - types",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Factors of Production - types and factors affecting production",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 83,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Inflation - meaning, types, effect on the economy",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Supply and determinants of Supply",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Law of Demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 78,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Profitability Ratios - use and importance",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Journal Entries (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Financial Analysis - meaning and tools",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Firm - what is a business firm",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "befa-mp-7",
+    "subject": "BEFA",
+    "title": "BEFA Model Paper 7",
+    "subtitle": "Legezt Strategy \u00b7 B.E. V Sem CSE (78 Marks)",
+    "pdfUrl": "/proof/Legezt_Strategy_BEFA_Model_Paper_7.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Accounting Concepts and Conventions",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Elasticity of Demand - types",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand Forecasting - methods and good technique",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Inflation - meaning, types, effect on the economy",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Demand - definition and factors affecting demand",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Double Entry System of Accounting",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Liquidity Ratios - utility and objectives",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Journal Entries (numerical)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Ratio Analysis - concept, importance and types",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Business Firm - what is a business firm",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Cash Flow Analysis - importance",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bds-see-official",
+    "subject": "BDS",
+    "title": "BDS Official SEE Model Papers (SET-1 & SET-2)",
+    "subtitle": "Lords LR24 \u00b7 U24CS503 \u00b7 60 Marks",
+    "pdfUrl": "/proof/BDS_SEE_Model_Paper.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Similarity coefficients \u2014 Euclidean distance, Jaccard's Index, Cosine Similarity",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "R objects",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data cleaning and data reduction (data preprocessing)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Kinds of data that can be mined",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "ETL operations (types)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Similarity coefficients \u2014 Euclidean distance, Jaccard's Index, Cosine Similarity",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "OLTP vs OLAP",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data cleaning and data reduction (data preprocessing)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "R objects",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Kinds of data that can be mined",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "bds-mp-answers",
+    "subject": "BDS",
+    "title": "BDS Model Papers 1\u20135 With Answers",
+    "subtitle": "Legezt Strategy Complete Book (71 Pages)",
+    "pdfUrl": "/proof/Legezt_Strategy_BDS_Model_Papers_With_Answers.pdf",
+    "kind": "answer-book",
+    "pageCount": 71,
+    "pages": {
+      "1": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Spawner-recruit model (biological health of species)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 48,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, 2025 (NOT in IMP / Model Paper; Dataset 2 in IMP MP5 Q5)"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          }
+        ]
+      },
+      "3": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data visualization \u2014 what it is and how it is implemented (scatter plot, histogram, bar chart, pie chart)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "R objects",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "4": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data Science Venn Diagram + terminology",
+            "unit": "Unit I",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "5": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Process of exploring data",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "6": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "7": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data objects and attribute types",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "8": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Process of exploring data",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "9": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Process of exploring data",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Vector vs List in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "10": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data warehouse \u2014 architecture and characteristics",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "11": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          },
+          {
+            "topic": "Data warehouse \u2014 architecture and characteristics",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Data transformation strategies and the ETL process",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "Related: 2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "12": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "13": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Similarity coefficients \u2014 Euclidean distance, Jaccard's Index, Cosine Similarity",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "14": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Functions in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2023, IMP, Model Paper"
+          }
+        ]
+      },
+      "15": {
+        "topPct": null,
+        "topVerdict": "no repeat data",
+        "topTier": "LOW",
+        "matches": [
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "16": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Vector vs List in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "17": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Data Science Venn Diagram + terminology",
+            "unit": "Unit I",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "18": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Matrix in R \u2014 syntax and operations",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Vector vs List in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "R program \u2014 vector, list, data frame, operators, loop, debugging",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "19": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Data objects and attribute types",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data Science Venn Diagram + terminology",
+            "unit": "Unit I",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "20": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "21": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "22": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "23": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Transactional data and transaction database",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "24": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          }
+        ]
+      },
+      "25": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "OLTP vs OLAP",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "R program \u2014 vector, list, data frame, operators, loop, debugging",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Transactional data and transaction database",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "26": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "OLTP vs OLAP",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "27": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Similarity coefficients \u2014 Euclidean distance, Jaccard's Index, Cosine Similarity",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "28": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Similarity coefficients \u2014 Euclidean distance, Jaccard's Index, Cosine Similarity",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Vector vs List in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "29": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "30": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "31": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Flavors of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2023, IMP, Model Paper"
+          }
+        ]
+      },
+      "32": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Functions in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2023, IMP, Model Paper"
+          },
+          {
+            "topic": "Process of exploring data",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "R program \u2014 vector, list, data frame, operators, loop, debugging",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "33": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "34": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Structured vs unstructured data (+ converting unstructured to structured)",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "35": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "36": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Five essential steps in Data Science while extracting data",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Five-step evolution of a data science project (Dataset 1 \u2014 Yelp, Dataset 2)",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "37": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Five essential steps in Data Science while extracting data",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "38": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "OLTP vs OLAP",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Major issues in Data Mining",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": false,
+            "pct": 27,
+            "verdict": "random \u2014 yaad kar liye to aa sakta hai",
+            "evidence": "2023 only"
+          }
+        ]
+      },
+      "39": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Kinds of data that can be mined",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Transactional data and transaction database",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "40": {
+        "topPct": 68,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Transactional data and transaction database",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "41": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data cleaning and data reduction (data preprocessing)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          }
+        ]
+      },
+      "42": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "43": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Functions in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2023, IMP, Model Paper"
+          }
+        ]
+      },
+      "44": {
+        "topPct": null,
+        "topVerdict": "Answer / explanation page",
+        "topTier": "NONE",
+        "matches": []
+      },
+      "45": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "46": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Five essential steps in Data Science while extracting data",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "47": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "48": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data objects and attribute types",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "49": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "50": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          },
+          {
+            "topic": "Verbal communication in Data Science",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "51": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          },
+          {
+            "topic": "Graph databases",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "52": {
+        "topPct": 78,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Kinds of data that can be mined",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data mining \u2014 definition, KDD steps, applications, importance in the Information Age",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "R program \u2014 vector, list, data frame, operators, loop, debugging",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Data mining and the evolution of Information Technology / the Information Age",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "53": {
+        "topPct": null,
+        "topVerdict": "no repeat data",
+        "topTier": "LOW",
+        "matches": [
+          {
+            "topic": "Graph databases",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "54": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data transformation strategies and the ETL process",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "Related: 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "55": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data transformation strategies and the ETL process",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "Related: 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          },
+          {
+            "topic": "Data warehouse \u2014 architecture and characteristics",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "56": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Five essential steps in Data Science while extracting data",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "57": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Similarity coefficients \u2014 Euclidean distance, Jaccard's Index, Cosine Similarity",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Five essential steps in Data Science while extracting data",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          }
+        ]
+      },
+      "58": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "59": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data cleaning and data reduction (data preprocessing)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Debugging and simulation in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data discretization techniques",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data transformation strategies and the ETL process",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "Related: 2024, 2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "60": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "What is Data Science \u2014 definition, need, applications, three basic areas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Quantitative vs qualitative data",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "61": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Four levels of data",
+            "unit": "Unit I",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024, 2025"
+          },
+          {
+            "topic": "R program \u2014 vector, list, data frame, operators, loop, debugging",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "62": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data visualization \u2014 what it is and how it is implemented (scatter plot, histogram, bar chart, pie chart)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          },
+          {
+            "topic": "Vector vs List in R",
+            "unit": "Unit V",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Process of exploring data",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Five-step evolution of a data science project (Dataset 1 \u2014 Yelp, Dataset 2)",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "63": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Control structures in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Process of exploring data",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          },
+          {
+            "topic": "Titanic dataset as a case study",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024"
+          },
+          {
+            "topic": "Five-step evolution of a data science project (Dataset 1 \u2014 Yelp, Dataset 2)",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper, Related: 2024, 2025"
+          }
+        ]
+      },
+      "64": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Effective and ineffective visualizations (incl. graphs, statistics, verbal communication)",
+            "unit": "Unit II",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper, Related: 2024"
+          }
+        ]
+      },
+      "65": {
+        "topPct": 78,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Kinds of data that can be mined",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "66": {
+        "topPct": 78,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Kinds of data that can be mined",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Techniques used in data mining (list)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Transactional data and transaction database",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "67": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data objects and attribute types",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          }
+        ]
+      },
+      "68": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data objects and attribute types",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Basic statistical measures / central tendency of a data set",
+            "unit": "Unit IV",
+            "tier": "LOW",
+            "isNew": false,
+            "pct": 37,
+            "verdict": "random \u2014 yaad kar liye to aa sakta hai",
+            "evidence": "2023, Related: 2025, IMP (partly)"
+          }
+        ]
+      },
+      "69": {
+        "topPct": 73,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data discretization techniques",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Data transformation strategies and the ETL process",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "Related: 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          },
+          {
+            "topic": "Transactional data and transaction database",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "70": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data cleaning and data reduction (data preprocessing)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data transformation strategies and the ETL process",
+            "unit": "Unit IV",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "Related: 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Database vs data warehouse",
+            "unit": "Unit III",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "71": {
+        "topPct": 92,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Data frame \u2014 definition, syntax for rows/columns, first 5 rows (pandas)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2024, 2025, IMP, Model Paper"
+          },
+          {
+            "topic": "Data types in R",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2023, 2025, IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cn-see-official",
+    "subject": "CN",
+    "title": "CN Official SEE Model Papers (SET-1 & SET-2)",
+    "subtitle": "Lords LR24 \u00b7 U24CS501 \u00b7 60 Marks",
+    "pdfUrl": "/proof/CN_SEE_Model_Paper.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 58,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Transport layer services / elements",
+            "unit": "Unit 4",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 58,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+          },
+          {
+            "topic": "UDP and TCP vs UDP (headers)",
+            "unit": "Unit 4",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 52,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, Related DCN 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Socket system calls and socket programming",
+            "unit": "Unit 4",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "OSI reference model",
+            "unit": "Unit 1",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 37,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, Related DCN 2024, 2025, Model Paper"
+          },
+          {
+            "topic": "CRC \u2014 numerical",
+            "unit": "Unit 2",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 37,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, Model Paper"
+          },
+          {
+            "topic": "ICMP \u2014 purpose, error and query messages (NEW)",
+            "unit": "Unit 3",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 58,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Transport layer services / elements",
+            "unit": "Unit 4",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 58,
+            "verdict": "ye aa sakta hai",
+            "evidence": "2024, 2025, Related DCN 2024, Model Paper"
+          },
+          {
+            "topic": "UDP and TCP vs UDP (headers)",
+            "unit": "Unit 4",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 52,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, Related DCN 2024, IMP, Model Paper"
+          },
+          {
+            "topic": "Socket system calls and socket programming",
+            "unit": "Unit 4",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 47,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2024, IMP, Model Paper"
+          },
+          {
+            "topic": "IPv4 header format",
+            "unit": "Unit 3",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 37,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "2025, Model Paper"
+          },
+          {
+            "topic": "WWW architecture",
+            "unit": "Unit 5",
+            "tier": "LOW",
+            "isNew": false,
+            "pct": 27,
+            "verdict": "random \u2014 yaad kar liye to aa sakta hai",
+            "evidence": "2025"
+          },
+          {
+            "topic": "ICMP \u2014 purpose, error and query messages (NEW)",
+            "unit": "Unit 3",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "IMP, Model Paper"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ai-cie1-qb",
+    "subject": "AI",
+    "title": "AI CIE-1 Question Bank (Units I\u2013III)",
+    "subtitle": "Lords LR24 \u00b7 U24CD501 (Note: No official LR24 SEE model paper exists for AI)",
+    "pdfUrl": "/proof/AI_CIE1_Question_Bank.pdf",
+    "kind": "question-bank",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Define Artificial Intelligence \u2014 goals, applications, subareas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Intelligent Agents \u2014 types, structure, architecture, PEAS, environments",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Alpha-Beta Pruning \u2014 explain with an example / game tree",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Propositional Logic vs Predicate Logic \u2014 operators, truth table, drawback of propositional logic",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP]"
+          },
+          {
+            "topic": "Bayesian Network / Bayes' Theorem \u2014 belief network, inference, solve a problem",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP]"
+          },
+          {
+            "topic": "Knowledge-based agent / architecture of Knowledge-Based Systems",
+            "unit": "Unit III",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 37,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "[2024, IMP]"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 82,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "First-Order Logic / Predicate Logic \u2014 convert sentences to FOL, quantifiers",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 82,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Heuristic Search \u2014 heuristic function, strategies, 8-puzzle example",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 63,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP]"
+          },
+          {
+            "topic": "Hill Climbing algorithm \u2014 explain with example, limitations / drawbacks",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 58,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP]"
+          },
+          {
+            "topic": "Knowledge-based agent / architecture of Knowledge-Based Systems",
+            "unit": "Unit III",
+            "tier": "MEDIUM",
+            "isNew": false,
+            "pct": 37,
+            "verdict": "aa sakta hai (medium)",
+            "evidence": "[2024, IMP]"
+          },
+          {
+            "topic": "Advantages and disadvantages of AI",
+            "unit": "Unit I",
+            "tier": "LOW",
+            "isNew": false,
+            "pct": 27,
+            "verdict": "random \u2014 yaad kar liye to aa sakta hai",
+            "evidence": "[2025]"
+          },
+          {
+            "topic": "Uniform Cost Search; Iterative Deepening Search; Beam Search; Greedy Best-First Search",
+            "unit": "Unit II",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "[IMP]"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ai-combined-qb",
+    "subject": "AI",
+    "title": "AI Combined SAQ & LAQ Bank (Units I\u2013V)",
+    "subtitle": "63 Reconciled Questions \u00b7 Units I\u2013V",
+    "pdfUrl": "/proof/AI_SAQ_LAQ_Questions_Units_I_V_Combined_v2.pdf",
+    "kind": "question-bank",
+    "pageCount": 3,
+    "pages": {
+      "1": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Define Artificial Intelligence \u2014 goals, applications, subareas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Intelligent Agents \u2014 types, structure, architecture, PEAS, environments",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "A* Search algorithm \u2014 explain with an example / apply to a graph problem",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Knowledge Representation \u2014 techniques and issues",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 77,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Expert Systems \u2014 architecture, phases of building, applications, characteristics",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP]"
+          },
+          {
+            "topic": "Hill Climbing algorithm \u2014 explain with example, limitations / drawbacks",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 58,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP]"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Define Artificial Intelligence \u2014 goals, applications, subareas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Intelligent Agents \u2014 types, structure, architecture, PEAS, environments",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "A* Search algorithm \u2014 explain with an example / apply to a graph problem",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "BFS vs DFS \u2014 compare / differentiate; Uninformed vs Informed Search",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Alpha-Beta Pruning \u2014 explain with an example / game tree",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "First-Order Logic / Predicate Logic \u2014 convert sentences to FOL, quantifiers",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 82,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          }
+        ]
+      },
+      "3": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "Define Artificial Intelligence \u2014 goals, applications, subareas",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Natural Language Processing \u2014 language models, text classification, information extraction, speech recognition",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "STRIPS and PDDL planning languages; Forward and Backward State Space Planning",
+            "unit": "Unit IV",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "[IMP]"
+          },
+          {
+            "topic": "Chatbots \u2014 rule-based vs AI-based; applications; architecture of a Conversational Agent",
+            "unit": "Unit IV",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "[IMP]"
+          },
+          {
+            "topic": "Generative AI \u2014 characteristics and applications in different fields",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "[IMP]"
+          },
+          {
+            "topic": "Large Language Models \u2014 what are they, explain working with a diagram",
+            "unit": "Unit V",
+            "tier": "LOW",
+            "isNew": true,
+            "pct": null,
+            "verdict": "no repeat data",
+            "evidence": "[IMP]"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "os-see-set1",
+    "subject": "OS",
+    "title": "OS Official SEE Model Paper SET-1",
+    "subtitle": "Lords LR24 \u00b7 U24CD504 \u00b7 60 Marks",
+    "pdfUrl": "/proof/OS_SEE_Model_Paper_1.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "CPU scheduling \u2014 numericals (Gantt chart, avg waiting / turnaround time)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Operating system \u2014 definition, functions, objectives, services",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Demand paging and page-fault handling",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Program, system and network threats",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Page replacement algorithms \u2014 FIFO, LRU, Optimal (+ numerical)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 92,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "File system structure, implementation and File Control Block (FCB)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          }
+        ]
+      },
+      "2": {
+        "topPct": null,
+        "topVerdict": "no repeat data",
+        "topTier": "NONE",
+        "matches": []
+      }
+    }
+  },
+  {
+    "id": "os-see-set2",
+    "subject": "OS",
+    "title": "OS Official SEE Model Paper SET-2",
+    "subtitle": "Lords LR24 \u00b7 U24CD504 \u00b7 60 Marks",
+    "pdfUrl": "/proof/OS_SEE_Model_Paper_2.pdf",
+    "kind": "model-paper",
+    "pageCount": 2,
+    "pages": {
+      "1": {
+        "topPct": 95,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "CPU scheduling \u2014 numericals (Gantt chart, avg waiting / turnaround time)",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Operating system \u2014 definition, functions, objectives, services",
+            "unit": "Unit I",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 95,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "File concept, attributes, operations, access methods, directory structure",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 82,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Process concept, states and state transition diagram",
+            "unit": "Unit II",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 78,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, IMP, Model Paper]"
+          },
+          {
+            "topic": "Thrashing (and Belady's anomaly)",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, IMP, Model Paper]"
+          },
+          {
+            "topic": "Access matrix and its implementation (ACL, capability lists)",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP, Model Paper]"
+          }
+        ]
+      },
+      "2": {
+        "topPct": 87,
+        "topVerdict": "ye aa sakta hai",
+        "topTier": "HIGH",
+        "matches": [
+          {
+            "topic": "File system structure, implementation and File Control Block (FCB)",
+            "unit": "Unit IV",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 87,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "File concept, attributes, operations, access methods, directory structure",
+            "unit": "Unit III",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 82,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, 2025, IMP]"
+          },
+          {
+            "topic": "Cryptography",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, IMP, Model Paper]"
+          },
+          {
+            "topic": "Linux \u2014 features, file system, memory management, scheduling, security",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 73,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Goals and principles of protection",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2024, 2025, IMP, Model Paper]"
+          },
+          {
+            "topic": "Firewalls",
+            "unit": "Unit V",
+            "tier": "HIGH",
+            "isNew": false,
+            "pct": 68,
+            "verdict": "ye aa sakta hai",
+            "evidence": "[2023, 2024, IMP, Model Paper]"
+          }
+        ]
+      }
+    }
+  }
+]

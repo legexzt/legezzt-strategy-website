@@ -400,7 +400,7 @@ export const SettingsView: React.FC<Props> = ({
               type="password"
               value={ownerPasscode}
               onChange={(e) => setOwnerPasscode(e.target.value)}
-              placeholder="Owner passphrase (LEGEXZT)"
+              placeholder="Enter owner passphrase"
               aria-label="Owner passphrase"
               style={{
                 padding: '8px 12px',

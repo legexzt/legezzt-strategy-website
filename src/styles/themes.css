@@ -379,10 +379,21 @@
 }
 
 /* Sliding Dark Matte Sleeve on Desktop */
-.entrance-sleeve {
+.entrance-sleeve-wrap {
   position: absolute;
   inset: 0;
   z-index: 3;
+  transition:
+    transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+    filter 450ms ease;
+  will-change: transform;
+  filter: drop-shadow(0 0 0 rgba(0, 0, 0, 0));
+}
+
+.entrance-sleeve {
+  position: relative;
+  width: 100%;
+  height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -399,35 +410,17 @@
       transparent 4px
     ),
     linear-gradient(155deg, #1b1d1b 0%, #121412 58%, #0d0f0d 100%);
-  transition:
-    transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
-    clip-path 450ms cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 450ms ease;
-  will-change: transform;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  transition: clip-path 450ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-/* Diagonal architectural seam & soft shadow widening when sleeve opens on desktop */
-.entrance-sleeve-shadow {
-  position: absolute;
-  top: -10%;
-  bottom: -10%;
-  right: -28px;
-  width: 34px;
-  pointer-events: none;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.68) 0%, rgba(0, 0, 0, 0.25) 55%, transparent 100%);
-  opacity: 0;
-  transition: opacity 450ms ease, width 450ms ease;
+.entrance-frame.is-open .entrance-sleeve-wrap {
+  transform: translateX(-44%);
+  filter: drop-shadow(18px 0 28px rgba(0, 0, 0, 0.62));
 }
 
 .entrance-frame.is-open .entrance-sleeve {
-  transform: translateX(-44%);
   clip-path: polygon(0 0, 100% 0, 84% 100%, 0 100%);
-  box-shadow: 16px 0 38px rgba(0, 0, 0, 0.72);
-}
-
-.entrance-frame.is-open .entrance-sleeve-shadow {
-  opacity: 1;
-  width: 48px;
 }
 
 .entrance-sleeve-content {
@@ -641,10 +634,13 @@
     opacity: 1;
   }
 
-  .entrance-frame.is-open .entrance-sleeve {
+  .entrance-frame.is-open .entrance-sleeve-wrap {
     transform: translateY(-64%);
-    clip-path: none;
-    box-shadow: 0 18px 34px rgba(0, 0, 0, 0.65);
+    filter: drop-shadow(0 18px 26px rgba(0, 0, 0, 0.65));
+  }
+
+  .entrance-frame.is-open .entrance-sleeve {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
   }
 
   .entrance-frame.is-open .entrance-sleeve-content {

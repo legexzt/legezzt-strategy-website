@@ -9,11 +9,11 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { renderAnswerForModes } from '../data/answerModes';
-import { getBefaAnswer } from '../data/answers';
+import { resolveBefaFullAnswer } from '../data/befaExtraAnswers';
+import type { BefaFullQuestionItem } from '../data/befaFullBank';
 import { FORMULA_BY_ID } from '../data/formulas';
 import { getMemoryTrick } from '../data/memoryTricks';
 import { buildTopicAnalysis } from '../data/mlEngine';
-import type { BefaQuestionItem } from '../types/befa';
 import type {
   AnswerDifficulty,
   AnswerLength,
@@ -23,7 +23,7 @@ import type {
 import { BefaDiagramSvg } from './BefaDiagramSvg';
 
 interface Props {
-  item: BefaQuestionItem;
+  item: BefaFullQuestionItem;
   mlState: MlStudentState;
   ownerConfig: OwnerConfig;
   onBack: () => void;
@@ -43,15 +43,18 @@ export const ExamAnswerView: React.FC<Props> = ({
 }) => {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const spec = getBefaAnswer(item.topicName, item.kind);
+  const spec = resolveBefaFullAnswer(item);
   const rendered = renderAnswerForModes(
     spec,
-    item,
+    { ...item, predictionPct: item.predictionPct ?? 0 },
     mlState.preferredDifficulty,
     mlState.preferredLength
   );
   const trick = getMemoryTrick(item.topicName);
-  const analysis = buildTopicAnalysis(item, mlState);
+  const analysis = buildTopicAnalysis(
+    { ...item, predictionPct: item.predictionPct ?? 0 },
+    mlState
+  );
 
   const isRevised = mlState.revisedTopicIds.includes(item.topicId);
   const isBookmarked = mlState.bookmarkedTopicIds.includes(item.topicId);
@@ -198,7 +201,8 @@ export const ExamAnswerView: React.FC<Props> = ({
             {item.unit} · {item.marks} Marks ({item.kind})
           </span>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: '#464f48' }}>
-            {item.co} · {item.btl} · {item.repeatCount} repeat(s) · {item.predictionPct}% radar
+            {item.co} · {item.btl} · {item.repeatCount} repeat(s) ·{' '}
+            {item.predictionPct !== null ? `${item.predictionPct}% radar` : 'no repeat data'}
           </span>
           {spec.verifiedLabel && (
             <span

@@ -259,9 +259,9 @@ export const EntranceView: React.FC<Props> = ({
               </div>
 
               {/* Sliding Matte Sleeve with Folded Gunmetal Z */}
-              <div className="entrance-sleeve">
-                <div className="entrance-sleeve-shadow" aria-hidden="true" />
-                <div className="entrance-sleeve-content">
+              <div className="entrance-sleeve-wrap">
+                <div className="entrance-sleeve">
+                  <div className="entrance-sleeve-content">
                   <div
                     className="hero-z-stage"
                     style={
@@ -315,6 +315,7 @@ export const EntranceView: React.FC<Props> = ({
                       <span className="cue-mobile">Tap to enter</span>
                     </p>
                   )}
+                </div>
                 </div>
               </div>
             </div>

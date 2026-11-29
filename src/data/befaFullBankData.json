@@ -1,0 +1,5691 @@
+[
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Business Structure. Explain the different types of Business Entities.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P3"
+    ],
+    "co": "CO1",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P3-Q2"
+    ],
+    "matchedTopic": "Business Entities / Business Structure - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q2",
+      "P2-Q2a",
+      "P3-Q2",
+      "P6-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is a business cycle? Discuss the features and phases of the business cycle.",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO1",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Cycle - meaning, features and phases",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1a",
+      "P2-Q2b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the concept of Inflation and its effect on the economy.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q7a"
+    ],
+    "matchedTopic": "Inflation - meaning, types, effect on the economy",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1a",
+      "P5-Q2b",
+      "P5-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What are the different sources of capital for a company (business entity)? Explain the internal and external sources of finance in detail.",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sources of Capital / Finance for a business entity",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1f",
+      "P5-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Business Economics. Discuss the nature and scope of Business Economics.",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Economics. What are the different types of Economics? Explain in detail.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "MP-1",
+      "LR21 P6"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q2"
+    ],
+    "matchedTopic": "Economics - definition and types (Micro / Macro)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1a",
+      "P5-Q2a",
+      "P6-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is the Business Firm?",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "MP-1",
+      "LR21 P4"
+    ],
+    "co": "CO1",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P4-Q1a"
+    ],
+    "matchedTopic": "Business Firm - what is a business firm",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P4-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is National Income?",
+    "sources": [
+      "LR21 Synthesis",
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "\u2014",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "National Income",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain about Sole Trading business. (Also: Define Partnership Deed.)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO1",
+    "btl": "\u2014",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sole Trading Business and Partnership Deed",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Law of Demand. Explain the various types of Elasticity of Demand.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "MP-2",
+      "LR21 P4"
+    ],
+    "co": "CO2",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q3"
+    ],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Demand. Explain the factors which affect the demand for a product.",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO2",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Demand - definition and factors affecting demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q3",
+      "P2-Q3a",
+      "P4-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the Law of Demand with examples.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO2",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q3a"
+    ],
+    "matchedTopic": "Law of Demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q3",
+      "P5-Q3a",
+      "P6-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Demand Forecasting. Explain the various methods of Demand Forecasting.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "MP-1",
+      "LR21 P3",
+      "LR21 P6"
+    ],
+    "co": "CO2",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P3-Q3",
+      "P6-Q3"
+    ],
+    "matchedTopic": "Demand Forecasting - methods and good technique",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q3b",
+      "P3-Q3",
+      "P5-Q3b",
+      "P6-Q3"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain in detail the Law of Supply. What are the determinants of Supply?",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO2",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Law of Supply and determinants of Supply",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1b",
+      "P2-Q1b",
+      "P3-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Production Function. Discuss different types of Production Functions.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P1"
+    ],
+    "co": "CO3",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P1-Q4"
+    ],
+    "matchedTopic": "Production Function - definition and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q4",
+      "P4-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What are the Factors of Production? Discuss different types of Factors of Production.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "CIE-2",
+      "MP-1",
+      "LR21 P3"
+    ],
+    "co": "CO3",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [
+      "P3-Q4"
+    ],
+    "matchedTopic": "Factors of Production - types and factors affecting production",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1c",
+      "P3-Q4",
+      "P4-Q1c",
+      "P5-Q4a",
+      "P6-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the concept of Break Even Analysis with suitable illustrations.",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO3",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Market. Discuss different types of Markets.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "MP-1",
+      "LR21 P6"
+    ],
+    "co": "CO3",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q4"
+    ],
+    "matchedTopic": "Markets - types of markets / market structure",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P3-Q1c",
+      "P6-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the various types of Competition with examples.",
+    "sources": [
+      "LR21 Synthesis",
+      "LR21 P2"
+    ],
+    "co": "CO3",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [
+      "P2-Q4a"
+    ],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain the various methods of Pricing with appropriate examples.",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO3",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Pricing - types and methods of pricing",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss the various types of Costs used in production analysis.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "CIE-2",
+      "LR21 P5"
+    ],
+    "co": "CO3",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [
+      "P5-Q7b"
+    ],
+    "matchedTopic": "Costs in production analysis - types of costs",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q7b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is Perfect Competition? Explain the features of Perfect Competition.",
+    "sources": [
+      "LR21 Synthesis",
+      "CIE-2"
+    ],
+    "co": "CO3",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Perfect Competition - meaning and features",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P6-Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain the concept of Returns to Scale. (Also: Iso-Quants, Cobb-Douglas production function, Opportunity Cost.)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO3",
+    "btl": "\u2014",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Returns to Scale, Iso-Quants, Cobb-Douglas, Opportunity Cost",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain in detail the Accounting Concepts and Conventions.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "CIE-2",
+      "LR21 P1"
+    ],
+    "co": "CO4",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P1-Q5"
+    ],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Accounting. Explain in detail the Principle of Double Entry System of Accounting.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P4",
+      "LR21 P6"
+    ],
+    "co": "CO4",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P4-Q5",
+      "P6-Q5"
+    ],
+    "matchedTopic": "Double Entry System of Accounting",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q5",
+      "P5-Q5a",
+      "P6-Q5"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Journalise the following transactions. (Numerical problem - practise the full transactions from the question bank.)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO4",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What do you understand by Ledger Accounts?",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P3"
+    ],
+    "co": "CO4",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P3-Q1f"
+    ],
+    "matchedTopic": "Ledger Accounts",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1d",
+      "P3-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "From the Trial Balance, prepare the Trading and Profit and Loss Account for the year ended 31st March. (Numerical problem - practise the full Trial Balance from the question bank.)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO4",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the elements of Financial Statements with suitable illustration. (Also: What do you understand by Balance Sheet?)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO4",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Financial Statements - elements / Balance Sheet",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q7b",
+      "P6-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What do you understand by Trial Balance?",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO4",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Trial Balance - meaning",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P4-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Outline the Steps in the Accounting Cycle.",
+    "sources": [
+      "LR21 Synthesis",
+      "LR21 P2"
+    ],
+    "co": "CO4",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q7a"
+    ],
+    "matchedTopic": "Accounting Cycle - steps",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P2-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Financial Accounting.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "CIE-2",
+      "MP-2",
+      "LR21 P3"
+    ],
+    "co": "CO4",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P3-Q1d"
+    ],
+    "matchedTopic": "Financial Accounting - definition",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What do you understand by Final Accounts?",
+    "sources": [
+      "LR21 Synthesis",
+      "LR21 P1"
+    ],
+    "co": "CO4",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P1-Q1f"
+    ],
+    "matchedTopic": "Final Accounts - meaning",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2023
+    ],
+    "papers": [
+      "P1-Q1f"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2023"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is Accounting? Explain the classification of accounts with examples. (Also: Rules of Debit and Credit.)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO4",
+    "btl": "\u2014",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Classification of Accounts / Rules of Debit and Credit",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the utility of Liquidity Ratios in Financial Analysis.",
+    "sources": [
+      "LR21 Synthesis",
+      "LR21 P2",
+      "LR21 P5"
+    ],
+    "co": "CO5",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "matchedTopic": "Liquidity Ratios - utility and objectives",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q1e",
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain how Profitability Ratios are used in Financial Analysis.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "CIE-2",
+      "MP-1",
+      "LR21 P2",
+      "LR21 P5"
+    ],
+    "co": "CO5",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q6b",
+      "P5-Q6b"
+    ],
+    "matchedTopic": "Profitability Ratios - use and importance",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q6b",
+      "P4-Q1e",
+      "P5-Q6b",
+      "P6-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is Ratio Analysis? Discuss the importance of Ratio Analysis.",
+    "sources": [
+      "LR21 Synthesis",
+      "LR21 P4"
+    ],
+    "co": "CO5",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q6"
+    ],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is Financial Analysis? Discuss the different tools of Financial Analysis.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P3"
+    ],
+    "co": "CO5",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [
+      "P3-Q6"
+    ],
+    "matchedTopic": "Financial Analysis - meaning and tools",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q6",
+      "P3-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Classify Accounting Ratios based on their Purpose.",
+    "sources": [
+      "LR21 Synthesis",
+      "QB",
+      "LR21 P2"
+    ],
+    "co": "CO5",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P2-Q1e"
+    ],
+    "matchedTopic": "Accounting Ratios - classification by purpose",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P2-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "How is Cash Flow Analysis important?",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO5",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Cash Flow Analysis - importance",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain in detail the different Solvency Ratios. (Also: Turnover Ratios with formulas, Debt-Equity Ratio.)",
+    "sources": [
+      "LR21 Synthesis"
+    ],
+    "co": "CO5",
+    "btl": "\u2014",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Solvency Ratios and Turnover Ratios",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write about multidisciplinary nature of Business Economics?",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Illustrate the meaning of Inflation.",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Inflation - meaning, types, effect on the economy",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1a",
+      "P5-Q2b",
+      "P5-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write about phases of Business cycle?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Cycle - meaning, features and phases",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1a",
+      "P2-Q2b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define (what is) Inflation.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Inflation - meaning, types, effect on the economy",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1a",
+      "P5-Q2b",
+      "P5-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Partnership deed.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sole Trading Business and Partnership Deed",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain about Sole trading business.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sole Trading Business and Partnership Deed",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "List the factors of Micro Economics.",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Economics - definition and types (Micro / Macro)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1a",
+      "P5-Q2a",
+      "P6-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Business Economics?",
+    "sources": [
+      "QB",
+      "MP-2",
+      "LR21 P3"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P3-Q1a"
+    ],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain about Non-Conventional Sources of finance.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sources of Capital / Finance for a business entity",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1f",
+      "P5-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the different sources of capital for a company (Business Entity)?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sources of Capital / Finance for a business entity",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1f",
+      "P5-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain theory of firm.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Firm - what is a business firm",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P4-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Micro and Macro Economics.",
+    "sources": [
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q1a"
+    ],
+    "matchedTopic": "Economics - definition and types (Micro / Macro)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1a",
+      "P5-Q2a",
+      "P6-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Classify the Sources of Capital for a Company.",
+    "sources": [
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q1f"
+    ],
+    "matchedTopic": "Sources of Capital / Finance for a business entity",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1f",
+      "P5-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the different types of Business Entities?",
+    "sources": [
+      "QB",
+      "MP-2",
+      "LR21 P6"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q1a"
+    ],
+    "matchedTopic": "Business Entities / Business Structure - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q2",
+      "P2-Q2a",
+      "P3-Q2",
+      "P6-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the business uses of demand forecasting?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Demand Forecasting - methods and good technique",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q3b",
+      "P3-Q3",
+      "P5-Q3b",
+      "P6-Q3"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Enumerate factors affecting elasticity of demand.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Law of Supply.",
+    "sources": [
+      "QB",
+      "LR21 P3"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P3-Q1b"
+    ],
+    "matchedTopic": "Law of Supply and determinants of Supply",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1b",
+      "P2-Q1b",
+      "P3-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the determinants of Supply?",
+    "sources": [
+      "QB",
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q1b"
+    ],
+    "matchedTopic": "Law of Supply and determinants of Supply",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1b",
+      "P2-Q1b",
+      "P3-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Demand.",
+    "sources": [
+      "QB",
+      "LR21 P4"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q1b"
+    ],
+    "matchedTopic": "Demand - definition and factors affecting demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q3",
+      "P2-Q3a",
+      "P4-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Law of Demand.",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Law of Demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q3",
+      "P5-Q3a",
+      "P6-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Cross Elasticity of demand.",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Income Elasticity of demand",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain factors affecting demand forecasting.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Demand - definition and factors affecting demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q3",
+      "P2-Q3a",
+      "P4-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Classify Elasticity of demand.",
+    "sources": [
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q1b"
+    ],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define production function.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Production Function - definition and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q4",
+      "P4-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write about Cobb Douglas production function.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Production Function - definition and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q4",
+      "P4-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What do you understand by Production function?",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Production Function - definition and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q4",
+      "P4-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Opportunity cost.",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Returns to Scale, Iso-Quants, Cobb-Douglas, Opportunity Cost",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain Fixed and Variable costs.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Costs in production analysis - types of costs",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q7b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define any three cost concepts.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Costs in production analysis - types of costs",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q7b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Differentiation Explicit and Implicit costs.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Costs in production analysis - types of costs",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q7b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Break Even Analysis",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain Break Even Point.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain Iso-Quants.",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Returns to Scale, Iso-Quants, Cobb-Douglas, Opportunity Cost",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the types of Markets?",
+    "sources": [
+      "QB",
+      "CIE-2",
+      "MP-2",
+      "LR21 P3"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P3-Q1c"
+    ],
+    "matchedTopic": "Markets - types of markets / market structure",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P3-Q1c",
+      "P6-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Illustrate the various types of Pricing.",
+    "sources": [
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q1c"
+    ],
+    "matchedTopic": "Pricing - types and methods of pricing",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Perfect Competition.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the factors of production?",
+    "sources": [
+      "QB",
+      "LR21 P4"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q1c"
+    ],
+    "matchedTopic": "Factors of Production - types and factors affecting production",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1c",
+      "P3-Q4",
+      "P4-Q1c",
+      "P5-Q4a",
+      "P6-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Summarize the factors influencing Production.",
+    "sources": [
+      "QB",
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q1c"
+    ],
+    "matchedTopic": "Factors of Production - types and factors affecting production",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1c",
+      "P3-Q4",
+      "P4-Q1c",
+      "P5-Q4a",
+      "P6-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Describe Perfect Competition.",
+    "sources": [
+      "QB",
+      "LR21 P6"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q1d"
+    ],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Trail Balance?",
+    "sources": [
+      "QB",
+      "CIE-2",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What do you understand by Trail Balance?",
+    "sources": [
+      "QB",
+      "MP-2",
+      "LR21 P4"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q1f"
+    ],
+    "matchedTopic": "Financial Statements - elements / Balance Sheet",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q7b",
+      "P6-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Balance Sheet?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Financial Statements - elements / Balance Sheet",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q7b",
+      "P6-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain Accounting cycle.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Accounting Cycle - steps",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P2-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Rules of Debit and Credit.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Classification of Accounts / Rules of Debit and Credit",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Journal entries.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Double entry of book-keeping",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Double Entry System of Accounting",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q5",
+      "P5-Q5a",
+      "P6-Q5"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write advantages of Journal and Ledger.",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "Question Bank only (no 2023-2025 LR21 repeat)"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Accounting.",
+    "sources": [
+      "QB",
+      "LR21 P4"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q1d"
+    ],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the Accounting Conventions?",
+    "sources": [
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q1d"
+    ],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is the difference between Journal and Ledger?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "Question Bank only (no 2023-2025 LR21 repeat)"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Illustrate briefly the concepts of Accounting.",
+    "sources": [
+      "QB",
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q1d"
+    ],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What do you understand by Balance Sheet?",
+    "sources": [
+      "QB",
+      "MP-1",
+      "LR21 P6"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q1e"
+    ],
+    "matchedTopic": "Financial Statements - elements / Balance Sheet",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q7b",
+      "P6-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Debt equity ratio?",
+    "sources": [
+      "QB",
+      "CIE-2",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Solvency Ratios and Turnover Ratios",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Concept of ratio analysis.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Working capital.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "Question Bank only (no 2023-2025 LR21 repeat)"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Current Assets.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "Question Bank only (no 2023-2025 LR21 repeat)"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is solvency ratio?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Solvency Ratios and Turnover Ratios",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "How the Cash Flow Analysis is important?",
+    "sources": [
+      "QB",
+      "LR21 P3"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P3-Q1e"
+    ],
+    "matchedTopic": "Cash Flow Analysis - importance",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain the Concept of Ratio Analysis.",
+    "sources": [
+      "QB",
+      "MP-1",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q1e"
+    ],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "How is Profitability Rations important?",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Profitability Ratios - use and importance",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q6b",
+      "P4-Q1e",
+      "P5-Q6b",
+      "P6-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Liquidity Ratios.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Liquidity Ratios - utility and objectives",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q1e",
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the types of Ratio?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the Profitability Ratios?",
+    "sources": [
+      "QB",
+      "CIE-2",
+      "LR21 P6"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q1f"
+    ],
+    "matchedTopic": "Profitability Ratios - use and importance",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q6b",
+      "P4-Q1e",
+      "P5-Q6b",
+      "P6-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is a business cycle and discuss phases of business cycle",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Cycle - meaning, features and phases",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1a",
+      "P2-Q2b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Mention the characteristics and phases of Business Cycle.",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Cycle - meaning, features and phases",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1a",
+      "P2-Q2b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "How is business economics different from general economics? Explain.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain the internal and external sources of Finance (capital) in detail.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Sources of Capital / Finance for a business entity",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1f",
+      "P5-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Classify the different types of business entities. Explain in detail about Sole trading business, Partnership business, Limited liability company, Private and Public company.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Entities / Business Structure - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q2",
+      "P2-Q2a",
+      "P3-Q2",
+      "P6-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain the Nature and Scope of Business Economics.",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Define Business Economics; Discuss Nature and Scope of Business Economics.",
+    "sources": [
+      "QB",
+      "LR21 P4"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q2"
+    ],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is Business Economics? Outline its nature and scope.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Business Economics - nature and scope",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P3-Q1a",
+      "P4-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Analyze the Micro and Macro Variables in Economics.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Economics - definition and types (Micro / Macro)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1a",
+      "P5-Q2a",
+      "P6-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) List the types of Inflation with suitable examples.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Inflation - meaning, types, effect on the economy",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1a",
+      "P5-Q2b",
+      "P5-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is Elasticity of Demand? Explain Price Elasticity of Demand and different types of Price Elasticity of Demand.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Define Demand, Law of Demand and discuss exceptions to law of demand.",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Law of Demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q3",
+      "P5-Q3a",
+      "P6-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain in detail, the law of supply",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Law of Supply and determinants of Supply",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1b",
+      "P2-Q1b",
+      "P3-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "How is law of supply helpful in decision making?",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Law of Supply and determinants of Supply",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1b",
+      "P2-Q1b",
+      "P3-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain the characteristics of a good Demand Forecasting Technique.",
+    "sources": [
+      "QB",
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q3b"
+    ],
+    "matchedTopic": "Demand Forecasting - methods and good technique",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q3b",
+      "P3-Q3",
+      "P5-Q3b",
+      "P6-Q3"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Explain the Law of Demand with examples.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Law of Demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q3",
+      "P5-Q3a",
+      "P6-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Explain the characteristics of a good demand forecasting technique.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Demand Forecasting - methods and good technique",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q3b",
+      "P3-Q3",
+      "P5-Q3b",
+      "P6-Q3"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Explain the factors which affect the demand for a product.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Demand - definition and factors affecting demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q3",
+      "P2-Q3a",
+      "P4-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Compare the various methods of Demand Forecasting.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Demand Forecasting - methods and good technique",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q3b",
+      "P3-Q3",
+      "P5-Q3b",
+      "P6-Q3"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain the concept returns to scale",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Returns to Scale, Iso-Quants, Cobb-Douglas, Opportunity Cost",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain long run and short run cost function",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Returns to Scale, Iso-Quants, Cobb-Douglas, Opportunity Cost",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Discuss about different types of elasticity of demand",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Elasticity of Demand - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q3",
+      "P4-Q3",
+      "P5-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain various methods of Pricing with appropriate examples.",
+    "sources": [
+      "QB",
+      "MP-1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Pricing - types and methods of pricing",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is market structure? explain the types of market structure with suitable examples",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Markets - types of markets / market structure",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P3-Q1c",
+      "P6-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Illustrate the meaning of Perfect Competition and explain the features of Perfect Competition",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain Monopoly, Monopolistic Competition, and Oligopoly in detail",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain Break-Even Analysis diagrammatically and describe importance of BEP.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Examine in detail the various factors affecting production.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Factors of Production - types and factors affecting production",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1c",
+      "P3-Q4",
+      "P4-Q1c",
+      "P5-Q4a",
+      "P6-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Categorize the various types of Competition with examples.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain Monopoly? How is price determined in Monopolistic Competition?",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Compare and contrast the features of Perfect Competition and Monopoly markets.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Explain the various types of Competition with examples.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Explain the concept of Break Even Analysis with suitable illustrations.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is accounting? Explain the classification of accounts with examples.",
+    "sources": [
+      "QB",
+      "CIE-2",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Classification of Accounts / Rules of Debit and Credit",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Explain Double Entry system of Accounting.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Double Entry System of Accounting",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q5",
+      "P5-Q5a",
+      "P6-Q5"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Discuss the various concepts and conventions of Accounts.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Outline the Steps in the Accounting Cycle.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Accounting Cycle - steps",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "P2-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Explain the elements of Financial Statements with suitable illustration.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Financial Statements - elements / Balance Sheet",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q7b",
+      "P6-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Journalize the following transactions in the books of Madhu.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": [
+      [
+        "2024 January 1",
+        "Madhu commenced Business with Rs.25,000/-"
+      ],
+      [
+        "2",
+        "Paid into bank Rs.20,000/-"
+      ],
+      [
+        "3",
+        "Purchased goods from \u2018B\u2019 for Rs.3,000/-"
+      ],
+      [
+        "4",
+        "Returned goods to \u2018B\u2019 to Rs.200/-"
+      ],
+      [
+        "5",
+        "Paid to \u2018B\u2019 in full settlement of account Rs. 2000/-"
+      ],
+      [
+        "7",
+        "Received interest from the bank Rs.750/-"
+      ],
+      [
+        "9",
+        "Sold goods for cash Rs.8,000/-"
+      ],
+      [
+        "12",
+        "Sold goods to Don for Rs.5,000/-"
+      ],
+      [
+        "15",
+        "Received goods worth Rs.200/- from Don with a complaint about damage."
+      ],
+      [
+        "16",
+        "Paid salaries Rs.1000/-"
+      ],
+      [
+        "17",
+        "Entertainment Rs.250/-"
+      ],
+      [
+        "20",
+        "Received a cheque from Don Rs.600/-"
+      ],
+      [
+        "25",
+        "Issued a cheque for Rs.1200/- towards rent to landlord."
+      ]
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Journalize the following transactions.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": [
+      [
+        "2025 January 1",
+        "ABC firm commenced business with Rs.14,000"
+      ],
+      [
+        "2",
+        "Deposited cash Rs.5,500 into bank"
+      ],
+      [
+        "3",
+        "Brought goods worth Rs.9,000 from Mahesh"
+      ],
+      [
+        "4",
+        "Sold goods worth Rs.16,000"
+      ],
+      [
+        "5",
+        "Bought furniture for Rs.6,000"
+      ],
+      [
+        "6",
+        "Sold goods to Suresh for Rs.9,000"
+      ],
+      [
+        "7",
+        "Paid Rs.3,000 to Mahesh on account"
+      ],
+      [
+        "8",
+        "Paid Insurance Rs.500, Advertising Rs.800"
+      ],
+      [
+        "9",
+        "Settled Mahesh account, he allows a discount of Rs.300"
+      ],
+      [
+        "10",
+        "Suresh pays Rs.8, 900 in full settlement of account."
+      ]
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "From the following Trial Balance of ABC Ltd. Trading and Profit and loss account for the year ended 31st March 2023.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Journalize the following transactions in the books of Mr. Rohan for 2023",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "From the following Trial Balance of Apex Ltd. prepare Trading and Profit and loss account for the year ended 31st March 2023.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is Ratio Analysis? Explain the importance of Ratio Analysis.",
+    "sources": [
+      "QB",
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What is Ratio Analysis? Explain the utility of Ratio Analysis.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What are the objectives of liquidity ratio",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Liquidity Ratios - utility and objectives",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q1e",
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain the importance of ratio analysis as a technique for analyzing financial statements",
+    "sources": [
+      "QB",
+      "MP-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain Liquidity ratio and Turnover ratio.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Solvency Ratios and Turnover Ratios",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "a) Explain the utility of Liquidity Ratios in Financial Analysis.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Liquidity Ratios - utility and objectives",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q1e",
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "b) Explain how Profitability Ratios are used in Financial Analysis.",
+    "sources": [
+      "QB"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Profitability Ratios - use and importance",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q6b",
+      "P4-Q1e",
+      "P5-Q6b",
+      "P6-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Oligopoly.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Price Discrimination?",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write the advantages of Journal.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Suggest 4 Current Assets.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "Question Bank only (no 2023-2025 LR21 repeat)"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the 4 types of Ratio?",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Formula of Current Ratio.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain Break Even Analysis diagrammatically and suggest why BEP is important for any organization.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain in detail the different Solvency Ratios.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Solvency Ratios and Turnover Ratios",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "What are the objectives and importance of Liquidity Ratios",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Liquidity Ratios - utility and objectives",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q1e",
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Explain about different type of Turnover Rations with their formulas.",
+    "sources": [
+      "CIE-2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Solvency Ratios and Turnover Ratios",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "NEW - never asked, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "From the following Trial Balance of ABC Ltd. Trading and Profit and loss account for the year ended 31st March 2023. (data not given in the QB)",
+    "sources": [
+      "MP-1"
+    ],
+    "co": "CO4",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Journalize the following transactions in the books of Madhu. 6. Paid salaries Rs.400/-.",
+    "sources": [
+      "MP-2"
+    ],
+    "co": "CO4",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Business Cycle?",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO1",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P1-Q1a"
+    ],
+    "matchedTopic": "Business Cycle - meaning, features and phases",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1a",
+      "P2-Q2b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is the Law of Supply?",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO2",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P1-Q1b"
+    ],
+    "matchedTopic": "Law of Supply and determinants of Supply",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1b",
+      "P2-Q1b",
+      "P3-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Break Even Point.",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO3",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P1-Q1c"
+    ],
+    "matchedTopic": "Break Even Point / Break Even Analysis",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1c",
+      "P2-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Ledger Account?",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO4",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P1-Q1d"
+    ],
+    "matchedTopic": "Ledger Accounts",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1d",
+      "P3-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the Liquidity Ratios?",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO5",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P1-Q1e"
+    ],
+    "matchedTopic": "Liquidity Ratios - utility and objectives",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q1e",
+      "P2-Q6a",
+      "P5-Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Business Structure. Explain different types of Business Entities.",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P1-Q2"
+    ],
+    "matchedTopic": "Business Entities / Business Structure - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q2",
+      "P2-Q2a",
+      "P3-Q2",
+      "P6-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Demand. Explain the various types of Elasticities of Demand.",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO2",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P1-Q3"
+    ],
+    "matchedTopic": "Demand - definition and factors affecting demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q3",
+      "P2-Q3a",
+      "P4-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is Financial Analysis? Discuss the different types of Ratios.",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO5",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [
+      "P1-Q6"
+    ],
+    "matchedTopic": "Financial Analysis - meaning and tools",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q6",
+      "P3-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "From the Trial Balance of ABC Ltd., prepare the Trading and Profit and Loss Account for the year ended 31st March 2023. (Numerical)",
+    "sources": [
+      "LR21 P1"
+    ],
+    "co": "CO4",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P1-Q7"
+    ],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Inflation.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P2-Q1a"
+    ],
+    "matchedTopic": "Inflation - meaning, types, effect on the economy",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1a",
+      "P5-Q2b",
+      "P5-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Illustrate the various sources of Capital for a Business Entity.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P2-Q1f"
+    ],
+    "matchedTopic": "Sources of Capital / Finance for a business entity",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1f",
+      "P5-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Distinguish the various types of Business Entities.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P2-Q2a"
+    ],
+    "matchedTopic": "Business Entities / Business Structure - types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q2",
+      "P2-Q2a",
+      "P3-Q2",
+      "P6-Q1a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Examine the features and Phases of Business cycle.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO1",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P2-Q2b"
+    ],
+    "matchedTopic": "Business Cycle - meaning, features and phases",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q1a",
+      "P2-Q2b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Examine the factors which affect the demand for a product.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO2",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P2-Q3a"
+    ],
+    "matchedTopic": "Demand - definition and factors affecting demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q3",
+      "P2-Q3a",
+      "P4-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare the various methods of Demand Forecasting.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO2",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [
+      "P2-Q3b"
+    ],
+    "matchedTopic": "Demand Forecasting - methods and good technique",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q3b",
+      "P3-Q3",
+      "P5-Q3b",
+      "P6-Q3"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Journalize the following transactions. (Numerical - January transactions)",
+    "sources": [
+      "LR21 P2",
+      "LR21 P3"
+    ],
+    "co": "CO4",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [
+      "P2-Q5",
+      "P3-Q7"
+    ],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the elements of Financial Statements with suitable illustration.",
+    "sources": [
+      "LR21 P2"
+    ],
+    "co": "CO4",
+    "btl": "BTL5",
+    "table": null,
+    "rawCitations": [
+      "P2-Q7b"
+    ],
+    "matchedTopic": "Financial Statements - elements / Balance Sheet",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q7b",
+      "P6-Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain in detail the Accounting Concept and Convention.",
+    "sources": [
+      "LR21 P3"
+    ],
+    "co": "CO4",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P3-Q5"
+    ],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "How is Profitability Ratios important?",
+    "sources": [
+      "LR21 P4"
+    ],
+    "co": "CO5",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [
+      "P4-Q1e"
+    ],
+    "matchedTopic": "Profitability Ratios - use and importance",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q6b",
+      "P4-Q1e",
+      "P5-Q6b",
+      "P6-Q1f"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Define Production Function. Discuss different types of Production Function.",
+    "sources": [
+      "LR21 P4"
+    ],
+    "co": "CO3",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P4-Q4"
+    ],
+    "matchedTopic": "Production Function - definition and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q4",
+      "P4-Q4"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "From the Trial Balance of Apex Ltd., prepare the Trading and Profit and Loss Account for the year ended 31st March 2023. (Numerical)",
+    "sources": [
+      "LR21 P4"
+    ],
+    "co": "CO5",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P4-Q7"
+    ],
+    "matchedTopic": "Trading and Profit & Loss Account from Trial Balance (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024
+    ],
+    "papers": [
+      "P1-Q7",
+      "P4-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Analyze the Micro and Macro Variables in Economics.",
+    "sources": [
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL4",
+    "table": null,
+    "rawCitations": [
+      "P5-Q2a"
+    ],
+    "matchedTopic": "Economics - definition and types (Micro / Macro)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "P5-Q1a",
+      "P5-Q2a",
+      "P6-Q2"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "List the types of Inflation with suitable examples.",
+    "sources": [
+      "LR21 P5"
+    ],
+    "co": "CO1",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q2b"
+    ],
+    "matchedTopic": "Inflation - meaning, types, effect on the economy",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1a",
+      "P5-Q2b",
+      "P5-Q7a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Examine in detail the various factors affecting production.",
+    "sources": [
+      "LR21 P5"
+    ],
+    "co": "CO3",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q4a"
+    ],
+    "matchedTopic": "Factors of Production - types and factors affecting production",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1c",
+      "P3-Q4",
+      "P4-Q1c",
+      "P5-Q4a",
+      "P6-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Categorize the various types of Competition with examples.",
+    "sources": [
+      "LR21 P5"
+    ],
+    "co": "CO3",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [
+      "P5-Q4b"
+    ],
+    "matchedTopic": "Competition - types of competition",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q4a",
+      "P5-Q4b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain Double Entry system of Accounting.",
+    "sources": [
+      "LR21 P5"
+    ],
+    "co": "CO4",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q5a"
+    ],
+    "matchedTopic": "Double Entry System of Accounting",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q5",
+      "P5-Q5a",
+      "P6-Q5"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss the various concepts and conventions of Accounts.",
+    "sources": [
+      "LR21 P5"
+    ],
+    "co": "CO4",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P5-Q5b"
+    ],
+    "matchedTopic": "Accounting Concepts and Conventions",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2023,
+      2024,
+      2025
+    ],
+    "papers": [
+      "P1-Q5",
+      "P3-Q5",
+      "P5-Q1d",
+      "P5-Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2023, 2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Law of Demand?",
+    "sources": [
+      "LR21 P6"
+    ],
+    "co": "CO2",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P6-Q1b"
+    ],
+    "matchedTopic": "Law of Demand",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q3",
+      "P5-Q3a",
+      "P6-Q1b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define Factors of Production.",
+    "sources": [
+      "LR21 P6"
+    ],
+    "co": "CO3",
+    "btl": "BTL1",
+    "table": null,
+    "rawCitations": [
+      "P6-Q1c"
+    ],
+    "matchedTopic": "Factors of Production - types and factors affecting production",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q1c",
+      "P3-Q4",
+      "P4-Q1c",
+      "P5-Q4a",
+      "P6-Q1c"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "What is Ratio Analysis? Discuss the various types of Ratio Analysis in detail.",
+    "sources": [
+      "LR21 P6"
+    ],
+    "co": "CO5",
+    "btl": "BTL2",
+    "table": null,
+    "rawCitations": [
+      "P6-Q6"
+    ],
+    "matchedTopic": "Ratio Analysis - concept, importance and types",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P4-Q6",
+      "P5-Q1e",
+      "P6-Q6"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Write the Journal Entries in the books of XYZ as on April 2023. (Numerical)",
+    "sources": [
+      "LR21 P6"
+    ],
+    "co": "CO4",
+    "btl": "BTL3",
+    "table": null,
+    "rawCitations": [
+      "P6-Q7"
+    ],
+    "matchedTopic": "Journal Entries (numerical)",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "P2-Q5",
+      "P3-Q7",
+      "P6-Q7"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025, IMP, Model Paper"
+  }
+]
