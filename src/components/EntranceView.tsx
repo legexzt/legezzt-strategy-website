@@ -1,22 +1,32 @@
-import React, { useRef, useState } from 'react';
-import { ArrowRight, UserPlus } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowRight, RotateCcw, Trash2, UserPlus } from 'lucide-react';
 import type { OwnerConfig } from '../types/app';
 
 interface Props {
   initialName: string;
   reducedMotion: boolean;
   ownerConfig: OwnerConfig;
+  isReturningDisconnected?: boolean;
   onComplete: (name: string) => void;
+  onReplayOnboarding?: () => void;
+  onRemoveProfile?: () => void;
 }
 
 export const EntranceView: React.FC<Props> = ({
   initialName,
   reducedMotion,
   ownerConfig,
+  isReturningDisconnected = false,
   onComplete,
+  onReplayOnboarding,
+  onRemoveProfile,
 }) => {
   const [showNameInput, setShowNameInput] = useState<boolean>(false);
   const [nameInput, setNameInput] = useState<string>(initialName);
+
+  useEffect(() => {
+    setNameInput(initialName);
+  }, [initialName]);
   const [tilt, setTilt] = useState<{ rx: number; ry: number; px: number; py: number; active: boolean }>({
     rx: 0,
     ry: 0,
@@ -171,10 +181,16 @@ export const EntranceView: React.FC<Props> = ({
                   </div>
 
                   <h1 className="hero-brand-title" style={{ letterSpacing: '0.18em', textIndent: '0.18em' }}>
-                    Legezt Strategy
+                    {isReturningDisconnected && initialName.trim()
+                      ? `Welcome back, ${initialName.trim()}`
+                      : isReturningDisconnected
+                        ? 'Welcome back'
+                        : 'Legezt Strategy'}
                   </h1>
                   <p className="entrance-subtext">
-                    Semester V exam prep
+                    {isReturningDisconnected
+                      ? 'Your local profile is saved on this browser — one tap to resume.'
+                      : 'Semester V exam prep'}
                   </p>
 
                   <div className="entrance-actions">
@@ -183,7 +199,11 @@ export const EntranceView: React.FC<Props> = ({
                       className="folio-btn-primary entrance-primary-btn"
                       onClick={handleEnter}
                     >
-                      <span>Open study planner</span>
+                      <span>
+                        {isReturningDisconnected
+                          ? `Continue as ${nameInput.trim() || 'Guest'}`
+                          : 'Open study planner'}
+                      </span>
                       <ArrowRight size={17} />
                     </button>
 
@@ -194,8 +214,39 @@ export const EntranceView: React.FC<Props> = ({
                         onClick={openNameField}
                       >
                         <UserPlus size={15} />
-                        <span>{nameInput.trim() ? `Display name: ${nameInput.trim()}` : 'Add a display name'}</span>
+                        <span>
+                          {nameInput.trim()
+                            ? isReturningDisconnected
+                              ? 'Change display name'
+                              : `Display name: ${nameInput.trim()}`
+                            : 'Add a display name'}
+                        </span>
                       </button>
+                    )}
+
+                    {isReturningDisconnected && (
+                      <div className="entrance-secondary-links">
+                        {onReplayOnboarding && (
+                          <button
+                            type="button"
+                            className="entrance-secondary-link"
+                            onClick={onReplayOnboarding}
+                          >
+                            <RotateCcw size={13} aria-hidden="true" />
+                            <span>View intro slides</span>
+                          </button>
+                        )}
+                        {onRemoveProfile && (
+                          <button
+                            type="button"
+                            className="entrance-secondary-link entrance-secondary-link--danger"
+                            onClick={onRemoveProfile}
+                          >
+                            <Trash2 size={13} aria-hidden="true" />
+                            <span>Remove profile</span>
+                          </button>
+                        )}
+                      </div>
                     )}
                   </div>
                 </div>

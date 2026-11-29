@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Check, RotateCcw } from 'lucide-react';
+import { Check, LogOut, RotateCcw, Trash2 } from 'lucide-react';
 import type { MlStudentState, ThemeName } from '../types/app';
 
 interface Props {
@@ -8,6 +8,8 @@ interface Props {
   reducedMotion: boolean;
   motionIsExplicit: boolean;
   onUpdateName: (name: string) => void;
+  onDisconnect: () => void;
+  onRemoveProfile: () => void;
   onSelectTheme: (theme: ThemeName) => void;
   onToggleReducedMotion: (val: boolean) => void;
   onResetReducedMotion: () => void;
@@ -57,6 +59,8 @@ export const SettingsView: React.FC<Props> = ({
   reducedMotion,
   motionIsExplicit,
   onUpdateName,
+  onDisconnect,
+  onRemoveProfile,
   onSelectTheme,
   onToggleReducedMotion,
   onResetReducedMotion,
@@ -241,6 +245,33 @@ export const SettingsView: React.FC<Props> = ({
             <span>{statusMessage}</span>
           </p>
         )}
+
+        <div className="settings-profile-actions">
+          <div className="settings-profile-status">
+            Signed in as{' '}
+            <strong>{mlState.studentName.trim() || 'Guest'}</strong>
+          </div>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+            <button
+              type="button"
+              className="folio-btn-secondary"
+              style={{ minHeight: 40 }}
+              onClick={onDisconnect}
+            >
+              <LogOut size={15} aria-hidden="true" />
+              <span>Disconnect (keep name)</span>
+            </button>
+            <button
+              type="button"
+              className="folio-btn-secondary settings-danger-btn"
+              style={{ minHeight: 40 }}
+              onClick={onRemoveProfile}
+            >
+              <Trash2 size={15} aria-hidden="true" />
+              <span>Remove profile</span>
+            </button>
+          </div>
+        </div>
       </form>
 
       {/* 2. Appearance */}

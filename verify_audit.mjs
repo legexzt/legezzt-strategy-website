@@ -107,6 +107,17 @@ import { getQuestionsForSubject, getPapersAndRawQuestions, resolveUnifiedAnswer 
 import { getSabseImportantDeck } from '${ROOT}/src/data/sabseImportant';
 import { computeGenericSubjectEstimator } from '${ROOT}/src/data/subjectEstimator';
 import { ALL_FORMULAS_MAP } from '${ROOT}/src/data/subjectFormulas';
+import { PROOF_PDF_CATALOG } from '${ROOT}/src/data/proofCatalog';
+import {
+  setProfileStoreAdapter,
+  getProfileStoreAdapter,
+  loadProfile,
+  completeProfileOnboarding,
+  disconnectProfileSession,
+  resumeProfileSession,
+  removeProfile,
+  type StudentProfile,
+} from '${ROOT}/src/data/profileStore';
 
 const SUBJECTS = ['BEFA', 'OS', 'AI', 'BDS', 'CN'] as const;
 const FORBIDDEN_RE = /\\b(confirmed|guarantee|guaranteed|lock|locks|sure\\s*shot|100%|radar)\\b/i;
@@ -175,6 +186,34 @@ for (const code of SUBJECTS) {
     );
   }
 }
+
+// Onboarding & Profile store seam checks
+const totalQs = SUBJECTS_CATALOG.reduce((s, item) => s + item.bankQuestionCount, 0);
+assert(totalQs === 1144, 'Verified bank questions total === 1144', String(totalQs));
+assert(PROOF_PDF_CATALOG.length === 14, 'Proof PDFs total === 14', String(PROOF_PDF_CATALOG.length));
+
+const onboardingSrc = fs.readFileSync('${ROOT}/src/components/OnboardingPresentation.tsx', 'utf8');
+assert(!/43\\s+papers/i.test(onboardingSrc), 'Onboarding avoids unverified "43 papers" claim');
+assert(!FORBIDDEN_RE.test(onboardingSrc), 'Onboarding avoids forbidden guarantee language');
+
+let memProfile: StudentProfile | null = null;
+const prevAdapter = getProfileStoreAdapter();
+setProfileStoreAdapter({
+  load: () => memProfile ? { ...memProfile } : { name: '', onboardingCompleted: false, sessionActive: false, updatedAt: 0 },
+  save: (p) => { memProfile = { ...p }; return { ...memProfile }; },
+  clear: () => { memProfile = null; },
+});
+const fresh = loadProfile();
+assert(!fresh.onboardingCompleted && !fresh.sessionActive && fresh.name === '', 'ProfileStore starts empty');
+const onboarded = completeProfileOnboarding('  Aarav   Sharma  ');
+assert(onboarded.name === 'Aarav Sharma' && onboarded.onboardingCompleted && onboarded.sessionActive, 'ProfileStore normalizes and completes onboarding');
+const disconnected = disconnectProfileSession();
+assert(disconnected.name === 'Aarav Sharma' && disconnected.onboardingCompleted && !disconnected.sessionActive, 'ProfileStore Disconnect preserves saved name and onboarding flag');
+const resumed = resumeProfileSession();
+assert(resumed.name === 'Aarav Sharma' && resumed.sessionActive, 'ProfileStore Resume restores active session with saved name');
+const removed = removeProfile();
+assert(removed.name === '' && !removed.onboardingCompleted && !removed.sessionActive, 'ProfileStore Remove deletes name and resets onboarding');
+setProfileStoreAdapter(prevAdapter);
 
 console.log(JSON.stringify(report));
 `
@@ -360,34 +399,77 @@ async function runBrowserAudit() {
       mobile: false,
     });
 
-    // A. Entrance + optional display name + persistence
-    await sleep(450);
-    const entrance = JSON.parse(
+    // A. First-visit Onboarding presentation + Next/Next/Submit + persistence across reload
+    await sleep(500);
+    const slide1 = JSON.parse(
       await cdp.evalJs(`JSON.stringify({
-        title: document.title,
         h1Count: document.querySelectorAll('h1').length,
-        h1: document.querySelector('h1')?.textContent?.trim(),
-        sub: document.querySelector('.entrance-subtext')?.textContent?.trim(),
-        btn: document.querySelector('.entrance-primary-btn')?.textContent?.trim(),
-        nameBtn: document.querySelector('.entrance-name-toggle')?.textContent?.trim(),
+        counter: document.querySelector('.onboarding-step-counter')?.textContent?.trim(),
+        text: document.querySelector('.onboarding-frame')?.textContent,
+        noEntranceYet: !document.querySelector('.entrance-frame'),
       })`)
     );
-    check(entrance.h1Count === 1 && entrance.h1 === 'Legezt Strategy', 'Entrance single H1 "Legezt Strategy"', entrance.h1);
-    check(entrance.sub === 'Semester V exam prep', 'Entrance subtext matches', entrance.sub);
-    check(entrance.btn?.includes('Open study planner'), 'Entrance CTA "Open study planner"', entrance.btn);
-    check(entrance.nameBtn?.includes('Add a display name'), 'Entrance optional name affordance', entrance.nameBtn);
+    check(slide1.h1Count === 1 && slide1.noEntranceYet, 'First entry shows Onboarding presentation before main site', JSON.stringify(slide1));
+    check(slide1.counter === 'Slide 1 of 5', 'Onboarding starts on Slide 1 of 5', slide1.counter);
+    check(
+      slide1.text?.includes('3 Years') &&
+        slide1.text?.includes('2023, 2024, 2025') &&
+        slide1.text?.includes('32 Papers') &&
+        slide1.text?.includes('5 Subjects') &&
+        slide1.text?.includes('1,144 Questions') &&
+        !slide1.text?.includes('43 Papers'),
+      'Slide 1 displays verified archive numbers without fabricated 43 papers',
+      (slide1.text || '').replace(/\s+/g, ' ').slice(0, 260)
+    );
 
-    await cdp.evalJs(`document.querySelector('.entrance-name-toggle').click(); true;`);
-    await sleep(250);
+    // Advance slides 1 -> 2 -> 3 -> 4 -> 5 via Next button
+    for (let step = 2; step <= 5; step++) {
+      await cdp.evalJs(`document.querySelector('.onboarding-nav-btn--primary')?.click(); true;`);
+      await sleep(220);
+      const curCounter = await cdp.evalJs(`document.querySelector('.onboarding-step-counter')?.textContent?.trim()`);
+      check(curCounter === `Slide ${step} of 5`, `Onboarding Next advances to Slide ${step} of 5`, curCounter);
+    }
+
+    // Slide 3 honest evidence check (via Prev Prev -> Back -> Forward, or read DOM on Slide 3 before advancing — verify Slide 2 & Slide 3 text inside track)
+    const slidesBodyText = await cdp.evalJs(`document.querySelector('.onboarding-track')?.textContent || ''`);
+    check(
+      slidesBodyText.includes('14 Original PDFs') &&
+        slidesBodyText.includes('Appeared in') &&
+        !/\\b(confirmed|guaranteed|sure\\s*shot|lock)\\b/i.test(slidesBodyText),
+      'Onboarding Slides 2-3 show 14 PDFs and honest frequency evidence'
+    );
+
+    // Fill optional display name on Slide 5 and click Submit
     await cdp.evalJs(`(() => {
-      const inp = document.querySelector('#student-name-input');
+      const inp = document.querySelector('#onboarding-name-input');
       const setter = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set;
       setter.call(inp, 'AuditStudent');
       inp.dispatchEvent(new Event('input', { bubbles: true }));
-      document.querySelector('.name-slip-card button[type="submit"]').click();
+      document.querySelector('.onboarding-submit-btn').click();
       return true;
     })()`);
-    await sleep(400);
+    await sleep(450);
+
+    // Reload browser page and verify user skips onboarding & keeps name automatically
+    await cdp.send('Page.reload', { ignoreCache: false });
+    await sleep(650);
+    const afterReloadSignedIn = JSON.parse(
+      await cdp.evalJs(`JSON.stringify({
+        hasOnboarding: Boolean(document.querySelector('.onboarding-frame')),
+        hash: location.hash,
+        profileText: document.querySelector('.profile-menu-trigger-name')?.textContent?.trim(),
+        stored: JSON.parse(localStorage.getItem('legezt.profile.v1') || 'null'),
+      })`)
+    );
+    check(
+      !afterReloadSignedIn.hasOnboarding &&
+        afterReloadSignedIn.hash === '#/subjects' &&
+        afterReloadSignedIn.profileText === 'AuditStudent' &&
+        afterReloadSignedIn.stored?.onboardingCompleted === true &&
+        afterReloadSignedIn.stored?.sessionActive === true,
+      'Reload opens straight into workspace with saved name (never replays onboarding)',
+      JSON.stringify(afterReloadSignedIn)
+    );
 
     // B. Subjects grid/list + full names + persistence across reload
     const subjState = JSON.parse(
@@ -718,8 +800,162 @@ async function runBrowserAudit() {
       }
     }
 
+    // J. Profile Menu (Escape, 3-theme contrast, Disconnect -> 1-tap Resume, Remove profile -> Onboarding + Reduced Motion + Onboarding responsive)
+    await cdp.send('Emulation.setDeviceMetricsOverride', {
+      width: 1440,
+      height: 900,
+      deviceScaleFactor: 1,
+      mobile: false,
+    });
+    await cdp.evalJs(`location.hash = '#/subjects'; true;`);
+    await sleep(300);
+
+    // Check Profile Menu contrast across all 3 themes & Escape close
+    for (const theme of ['graphite', 'paper', 'midnight']) {
+      await cdp.evalJs(`
+        localStorage.setItem('legezt.ui.theme.v1', '${theme}');
+        document.documentElement.setAttribute('data-theme', '${theme}');
+        document.querySelector('.profile-menu-trigger--sidebar')?.click();
+        true;
+      `);
+      await sleep(150);
+      const pmContrast = JSON.parse(
+        await cdp.evalJs(`(() => {
+          function parseRgb(s) {
+            const m = s.match(/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)(?:,\\s*([\\d.]+))?\\)/);
+            return m ? [Number(m[1]), Number(m[2]), Number(m[3]), m[4] !== undefined ? Number(m[4]) : 1] : [0,0,0,1];
+          }
+          function comp(fg, bg) { const a = fg[3]; return [fg[0]*a+bg[0]*(1-a), fg[1]*a+bg[1]*(1-a), fg[2]*a+bg[2]*(1-a)]; }
+          function lum(rgb) {
+            const v = rgb.slice(0,3).map(c => { const s = c/255; return s <= 0.03928 ? s/12.92 : Math.pow((s+0.055)/1.055, 2.4); });
+            return 0.2126*v[0] + 0.7152*v[1] + 0.0722*v[2];
+          }
+          function ratio(c1, c2) { const l1 = lum(c1), l2 = lum(c2); return Math.round(((Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05))*100)/100; }
+          function bgOf(el) {
+            const chain = []; let cur = el;
+            while (cur) { chain.unshift(parseRgb(getComputedStyle(cur).backgroundColor)); cur = cur.parentElement; }
+            let out = [17,21,19];
+            for (const c of chain) if (c[3] > 0) out = comp(c, out);
+            return out;
+          }
+          const pop = document.querySelector('.profile-menu-popover--sidebar');
+          const normal = pop.querySelector('.profile-menu-item');
+          const danger = pop.querySelector('.profile-menu-item--danger');
+          return JSON.stringify({
+            normal: ratio(parseRgb(getComputedStyle(normal).color), bgOf(normal)),
+            danger: ratio(parseRgb(getComputedStyle(danger).color), bgOf(danger)),
+          });
+        })()`)
+      );
+      check(pmContrast.normal >= 4.5 && pmContrast.danger >= 4.5, `ProfileMenu ${theme} WCAG AA contrast >= 4.5:1`, JSON.stringify(pmContrast));
+      // Close menu cleanly via trigger click / Escape
+      await cdp.evalJs(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true })); true;`);
+      await sleep(100);
+      const closedState = await cdp.evalJs(`document.querySelector('.profile-menu-trigger--sidebar')?.getAttribute('aria-expanded')`);
+      check(closedState === 'false', `ProfileMenu Escape closes menu (${theme})`);
+    }
+
+    // Disconnect -> keeps saved name, reload preserves name, 1-tap Continue skips onboarding
+    await cdp.evalJs(`
+      document.querySelector('.profile-menu-trigger--sidebar')?.click();
+      setTimeout(() => {
+        Array.from(document.querySelectorAll('.profile-menu-item')).find(b => b.textContent?.includes('Disconnect'))?.click();
+      }, 40);
+      true;
+    `);
+    await sleep(350);
+    const disconn = JSON.parse(
+      await cdp.evalJs(`JSON.stringify({
+        h1: document.querySelector('.hero-brand-title')?.textContent?.trim(),
+        cta: document.querySelector('.entrance-primary-btn')?.textContent?.trim(),
+        hasOnboarding: Boolean(document.querySelector('.onboarding-frame')),
+        sleeveHeight: Math.round(document.querySelector('.entrance-sleeve')?.getBoundingClientRect()?.height || 0),
+        stored: JSON.parse(localStorage.getItem('legezt.profile.v1') || 'null'),
+      })`)
+    );
+    check(
+      !disconn.hasOnboarding &&
+        disconn.h1 === 'Welcome back, AuditStudent' &&
+        disconn.cta?.includes('Continue as AuditStudent') &&
+        disconn.sleeveHeight >= 450 &&
+        disconn.stored?.name === 'AuditStudent' &&
+        disconn.stored?.sessionActive === false,
+      'Disconnect returns to visible 1-tap Continue card WITH saved name intact',
+      JSON.stringify(disconn)
+    );
+
+    // Disconnected reload preserves saved name & zero mobile overflow at 360px
+    await cdp.send('Page.reload', { ignoreCache: false });
+    await sleep(550);
+    await cdp.send('Emulation.setDeviceMetricsOverride', { width: 360, height: 800, deviceScaleFactor: 1, mobile: true });
+    await sleep(200);
+    const disconnReload = JSON.parse(
+      await cdp.evalJs(`JSON.stringify({
+        cta: document.querySelector('.entrance-primary-btn')?.textContent?.trim(),
+        sw: document.documentElement.scrollWidth,
+        cw: document.documentElement.clientWidth,
+      })`)
+    );
+    check(disconnReload.cta?.includes('Continue as AuditStudent'), 'Reload while disconnected keeps saved name without re-entry');
+    check(disconnReload.sw <= disconnReload.cw, 'Disconnected Entrance 360px zero overflow', `${disconnReload.sw} <= ${disconnReload.cw}`);
+
+    // Click 1-tap Continue -> resumes directly into #/subjects
+    await cdp.send('Emulation.setDeviceMetricsOverride', { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
+    await cdp.evalJs(`document.querySelector('.entrance-primary-btn')?.click(); true;`);
+    await sleep(400);
+    check((await cdp.evalJs(`location.hash`)) === '#/subjects', '1-tap Continue resumes into #/subjects');
+
+    // Remove profile -> deletes saved name and resets to Slide 1 onboarding
+    await cdp.evalJs(`
+      document.querySelector('.profile-menu-trigger--sidebar')?.click();
+      setTimeout(() => {
+        Array.from(document.querySelectorAll('.profile-menu-item')).find(b => b.textContent?.includes('Remove profile'))?.click();
+      }, 40);
+      true;
+    `);
+    await sleep(350);
+    const afterRemove = JSON.parse(
+      await cdp.evalJs(`JSON.stringify({
+        counter: document.querySelector('.onboarding-step-counter')?.textContent?.trim(),
+        nameVal: document.querySelector('#onboarding-name-input')?.value,
+        rawStored: localStorage.getItem('legezt.profile.v1'),
+      })`)
+    );
+    check(
+      afterRemove.counter === 'Slide 1 of 5' && afterRemove.nameVal === '' && afterRemove.rawStored === null,
+      'Remove profile erases saved name and returns to Slide 1 onboarding',
+      JSON.stringify(afterRemove)
+    );
+
+    // Reload after Remove profile + reduced motion check + Onboarding responsive viewports (360, 390, 768, 1440)
+    await cdp.evalJs(`localStorage.setItem('legezt.ui.reducedMotion.v1', 'true'); true;`);
+    await cdp.send('Page.reload', { ignoreCache: false });
+    await sleep(550);
+    check(
+      (await cdp.evalJs(`document.documentElement.getAttribute('data-reduced-motion')`)) === 'true' &&
+        (await cdp.evalJs(`document.querySelector('.onboarding-step-counter')?.textContent?.trim()`)) === 'Slide 1 of 5',
+      'Reload after Remove profile stays at Slide 1 with reduced motion active'
+    );
+    for (const [label, vw, vh] of [['360', 360, 800], ['390', 390, 844], ['768', 768, 1024], ['1440', 1440, 900]]) {
+      await cdp.send('Emulation.setDeviceMetricsOverride', { width: vw, height: vh, deviceScaleFactor: 1, mobile: vw < 768 });
+      await sleep(180);
+      const obDims = JSON.parse(
+        await cdp.evalJs(`JSON.stringify({
+          sw: document.documentElement.scrollWidth,
+          cw: document.documentElement.clientWidth,
+          controlsBottom: Math.round(document.querySelector('.onboarding-controls')?.getBoundingClientRect()?.bottom || 9999),
+          vh: window.innerHeight,
+        })`)
+      );
+      check(
+        obDims.sw <= obDims.cw && obDims.controlsBottom <= obDims.vh,
+        `Onboarding viewport ${label} zero overflow & controls visible`,
+        JSON.stringify(obDims)
+      );
+    }
+
     check(cdp.consoleErrors.length === 0, 'Zero browser console/runtime errors', JSON.stringify(cdp.consoleErrors));
-    console.log('  Verified Entrance, Subjects, all 5 Subject Dashboards/Question Banks/Past Papers, Sabse Important, Revision Notes, Study Plan, Study Progress, 5 PDFs, Settings, 3-theme WCAG AA contrast, 5 responsive viewports, and 0 console errors.');
+    console.log('  Verified Onboarding, Profile Store, Disconnect/Remove flows, Subjects, all 5 Subject Dashboards/Question Banks/Past Papers, Sabse Important, Revision Notes, Study Plan, Study Progress, 5 PDFs, Settings, 3-theme WCAG AA contrast, responsive viewports, and 0 console errors.');
     cdp.close();
   } finally {
     try { chrome.kill('SIGTERM'); } catch {}

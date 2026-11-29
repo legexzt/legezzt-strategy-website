@@ -17,6 +17,15 @@ import {
   updateLastUnit,
   updatePreferredModes,
 } from './data/mlEngine';
+import {
+  completeProfileOnboarding,
+  disconnectProfileSession,
+  loadProfile,
+  removeProfile,
+  resumeProfileSession,
+  updateProfileName,
+  type StudentProfile,
+} from './data/profileStore';
 import type { UnitName } from './types/befa';
 import type {
   AnswerDifficulty,
@@ -34,6 +43,7 @@ import {
 } from './utils/hashRouter';
 import { AppShell } from './components/AppShell';
 import { EntranceView } from './components/EntranceView';
+import { OnboardingPresentation } from './components/OnboardingPresentation';
 import { ExamAnswerView } from './components/ExamAnswerView';
 import { ModelPapersView } from './components/ModelPapersView';
 import { MyPreparationView } from './components/MyPreparationView';
@@ -48,7 +58,13 @@ import { SubjectCoversView } from './components/SubjectCoversView';
 import { SubjectDashboardView } from './components/SubjectDashboardView';
 
 export const App: React.FC = () => {
-  const [mlState, setMlState] = useState<MlStudentState>(() => loadMlStudentState());
+  const [profile, setProfile] = useState<StudentProfile>(() => loadProfile());
+  const [replayOnboarding, setReplayOnboarding] = useState<boolean>(false);
+  const [mlState, setMlState] = useState<MlStudentState>(() => {
+    const base = loadMlStudentState();
+    const loaded = loadProfile();
+    return loaded.onboardingCompleted ? { ...base, studentName: loaded.name } : base;
+  });
   const [theme, setTheme] = useState<ThemeName>(() =>
     loadStudentTheme(DEFAULT_OWNER_CONFIG.defaultTheme)
   );
@@ -70,7 +86,12 @@ export const App: React.FC = () => {
     return parseHashRoute(window.location.hash, defaults);
   });
 
-  const [screen, setScreen] = useState<ScreenId>(initialRoute.screen);
+  const [screen, setScreen] = useState<ScreenId>(() => {
+    if (profile.onboardingCompleted && profile.sessionActive && initialRoute.screen === 'entrance') {
+      return 'subjects';
+    }
+    return initialRoute.screen;
+  });
   const [activeSubject, setActiveSubject] = useState<SubjectCode>(
     initialRoute.activeSubject ?? 'BEFA'
   );
@@ -132,8 +153,10 @@ export const App: React.FC = () => {
 
   // Synchronize URL hash and page <title> on route state updates
   useEffect(() => {
+    const isGated = !profile.onboardingCompleted || !profile.sessionActive || replayOnboarding;
+    const effectiveScreen: ScreenId = isGated ? 'entrance' : screen;
     const nextHash = serializeHashRoute({
-      screen,
+      screen: effectiveScreen,
       activeSubject,
       selectedUnit,
       selectedKind,
@@ -141,20 +164,35 @@ export const App: React.FC = () => {
       proofPaperId,
       refIndex,
     });
-    if (window.location.hash !== nextHash) {
-      window.history.pushState(null, '', nextHash);
+    if (!isGated || window.location.hash === '' || window.location.hash === '#/' || !window.location.hash) {
+      if (window.location.hash !== nextHash) {
+        window.history.pushState(null, '', nextHash);
+      }
     }
 
     const detail =
-      screen === 'answer' && answerItem
+      effectiveScreen === 'answer' && answerItem
         ? answerItem.topicName
-        : screen === 'paper-reader'
+        : effectiveScreen === 'paper-reader'
           ? getProofPdfById(proofPaperId)?.title
-          : screen === 'reference-card' && refCards[refIndex]
+          : effectiveScreen === 'reference-card' && refCards[refIndex]
             ? refCards[refIndex].title
             : undefined;
-    document.title = buildDocumentTitle(screen, activeSubject, detail);
-  }, [screen, activeSubject, selectedUnit, selectedKind, activeQuestionId, answerItem, proofPaperId, refIndex, refCards]);
+    document.title = buildDocumentTitle(effectiveScreen, activeSubject, detail);
+  }, [
+    profile.onboardingCompleted,
+    profile.sessionActive,
+    replayOnboarding,
+    screen,
+    activeSubject,
+    selectedUnit,
+    selectedKind,
+    activeQuestionId,
+    answerItem,
+    proofPaperId,
+    refIndex,
+    refCards,
+  ]);
 
   // Support browser Back / Forward via hashchange
   const applyHashRoute = useCallback(() => {
@@ -185,30 +223,78 @@ export const App: React.FC = () => {
       setRefIndex(Math.min(parsed.refIndex ?? 0, Math.max(0, deck.length - 1)));
     }
 
+    if (parsed.screen === 'entrance' && profile.onboardingCompleted && profile.sessionActive && !replayOnboarding) {
+      setScreen('subjects');
+      return;
+    }
+
     setScreen(parsed.screen);
-  }, [activeSubject, selectedUnit, selectedKind, proofPaperId]);
+  }, [activeSubject, selectedUnit, selectedKind, proofPaperId, profile.onboardingCompleted, profile.sessionActive, replayOnboarding]);
 
   useEffect(() => {
     window.addEventListener('hashchange', applyHashRoute);
     return () => window.removeEventListener('hashchange', applyHashRoute);
   }, [applyHashRoute]);
 
-  const handleEntranceComplete = (enteredName: string) => {
+  const recordVisitAndEnter = (resolvedName: string, targetScreen?: ScreenId) => {
     setMlState((prev) =>
       appendMlEvent(
         {
           ...prev,
-          studentName: enteredName,
+          studentName: resolvedName,
           visitCount: prev.visitCount + 1,
         },
         {
           type: 'visit',
           subject: activeSubject,
-          detail: enteredName || 'guest',
+          detail: resolvedName || 'guest',
         }
       )
     );
-    setScreen('subjects');
+    const destination =
+      targetScreen && targetScreen !== 'entrance'
+        ? targetScreen
+        : initialRoute.screen !== 'entrance'
+          ? initialRoute.screen
+          : 'subjects';
+    setScreen(destination);
+    window.scrollTo(0, 0);
+  };
+
+  const handleOnboardingSubmit = (enteredName: string) => {
+    const nextProfile = completeProfileOnboarding(enteredName);
+    setProfile(nextProfile);
+    setReplayOnboarding(false);
+    recordVisitAndEnter(nextProfile.name);
+  };
+
+  const handleEntranceComplete = (enteredName: string) => {
+    const clean = enteredName.trim();
+    let updated = resumeProfileSession();
+    if (clean !== updated.name) {
+      updated = updateProfileName(clean);
+    }
+    setProfile(updated);
+    setReplayOnboarding(false);
+    recordVisitAndEnter(updated.name);
+  };
+
+  const handleDisconnectProfile = () => {
+    const nextProfile = disconnectProfileSession();
+    setProfile(nextProfile);
+    setReplayOnboarding(false);
+    setScreen('entrance');
+    window.history.pushState(null, '', '#/');
+    window.scrollTo(0, 0);
+  };
+
+  const handleRemoveProfile = () => {
+    const nextProfile = removeProfile();
+    setProfile(nextProfile);
+    setReplayOnboarding(false);
+    setMlState((prev) => ({ ...prev, studentName: '' }));
+    setScreen('entrance');
+    window.history.pushState(null, '', '#/');
     window.scrollTo(0, 0);
   };
 
@@ -362,14 +448,29 @@ export const App: React.FC = () => {
     setReducedMotion(osVal);
   };
 
-  if (screen === 'entrance') {
+  if (!profile.onboardingCompleted || replayOnboarding) {
+    return (
+      <div className="app-root">
+        <OnboardingPresentation
+          initialName={profile.onboardingCompleted ? profile.name : mlState.studentName}
+          reducedMotion={reducedMotion}
+          onSubmitProfile={handleOnboardingSubmit}
+        />
+      </div>
+    );
+  }
+
+  if (!profile.sessionActive || screen === 'entrance') {
     return (
       <div className="app-root">
         <EntranceView
-          initialName={mlState.studentName}
+          initialName={profile.onboardingCompleted ? profile.name : mlState.studentName}
           reducedMotion={reducedMotion}
           ownerConfig={DEFAULT_OWNER_CONFIG}
+          isReturningDisconnected={profile.onboardingCompleted}
           onComplete={handleEntranceComplete}
+          onReplayOnboarding={() => setReplayOnboarding(true)}
+          onRemoveProfile={handleRemoveProfile}
         />
       </div>
     );
@@ -418,10 +519,12 @@ export const App: React.FC = () => {
       <AppShell
         activeScreen={screen}
         activeSubject={activeSubject}
-        studentName={mlState.studentName}
+        studentName={profile.onboardingCompleted ? profile.name : mlState.studentName}
         breadcrumbs={buildBreadcrumbs()}
         onNavigate={(s) => handleNavigate(s)}
         onSelectSubject={(code) => handleSelectSubject(code, screen)}
+        onDisconnectProfile={handleDisconnectProfile}
+        onRemoveProfile={handleRemoveProfile}
       >
         {screen === 'subjects' && (
           <SubjectCoversView
@@ -538,11 +641,20 @@ export const App: React.FC = () => {
 
         {screen === 'settings' && (
           <SettingsView
-            mlState={mlState}
+            mlState={{
+              ...mlState,
+              studentName: profile.onboardingCompleted ? profile.name : mlState.studentName,
+            }}
             activeTheme={theme}
             reducedMotion={reducedMotion}
             motionIsExplicit={motionIsExplicit}
-            onUpdateName={(n) => setMlState((prev) => ({ ...prev, studentName: n }))}
+            onUpdateName={(n) => {
+              const updated = updateProfileName(n);
+              setProfile(updated);
+              setMlState((prev) => ({ ...prev, studentName: updated.name }));
+            }}
+            onDisconnect={handleDisconnectProfile}
+            onRemoveProfile={handleRemoveProfile}
             onSelectTheme={handleSelectTheme}
             onToggleReducedMotion={handleToggleReducedMotion}
             onResetReducedMotion={handleResetReducedMotion}

@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { SUBJECTS_CATALOG, SUBJECT_BY_CODE } from '../data/subjectsCatalog';
 import type { ScreenId, SubjectCode } from '../types/app';
+import { ProfileMenu } from './ProfileMenu';
 
 interface Props {
   activeScreen: ScreenId;
@@ -20,6 +21,8 @@ interface Props {
   breadcrumbs: Array<{ label: string; screen?: ScreenId }>;
   onNavigate: (screen: ScreenId) => void;
   onSelectSubject: (code: SubjectCode) => void;
+  onDisconnectProfile: () => void;
+  onRemoveProfile: () => void;
   children: React.ReactNode;
 }
 
@@ -30,6 +33,8 @@ export const AppShell: React.FC<Props> = ({
   breadcrumbs,
   onNavigate,
   onSelectSubject,
+  onDisconnectProfile,
+  onRemoveProfile,
   children,
 }) => {
   const zThumb = '/assets/hero-z-thumb.webp';
@@ -67,10 +72,18 @@ export const AppShell: React.FC<Props> = ({
           <div>
             <div className="shell-brand-name">Legezt Strategy</div>
             <div style={{ fontSize: '0.74rem', color: 'var(--sidebar-ink-muted)' }}>
-              {studentName ? `${studentName} · Semester V` : 'Semester V · LR24'}
+              Semester V · LR24
             </div>
           </div>
         </button>
+
+        <ProfileMenu
+          studentName={studentName}
+          variant="sidebar"
+          onOpenSettings={() => onNavigate('settings')}
+          onDisconnect={onDisconnectProfile}
+          onRemoveProfile={onRemoveProfile}
+        />
 
         <div className="shell-subject-switcher">
           <label
@@ -173,6 +186,13 @@ export const AppShell: React.FC<Props> = ({
             >
               <Settings size={17} />
             </button>
+            <ProfileMenu
+              studentName={studentName}
+              variant="mobile"
+              onOpenSettings={() => onNavigate('settings')}
+              onDisconnect={onDisconnectProfile}
+              onRemoveProfile={onRemoveProfile}
+            />
           </div>
         </header>
 
