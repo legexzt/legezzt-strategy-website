@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
-import { befaMeta, getTopicIdForCitation } from '../data/befaData';
+import { ChevronDown, ChevronUp } from 'lucide-react';
+import { getTopicIdForCitation } from '../data/befaData';
 import {
   getPapersAndRawQuestions,
   getQuestionsForSubject,
@@ -80,7 +81,6 @@ export const ModelPapersView: React.FC<Props> = ({
       if (byPrefix) return byPrefix;
     }
 
-    // Fallback: overlap of meaningful words
     const tokens = cleanRaw.split(/\s+/).filter((w) => w.length > 3).slice(0, 6);
     if (tokens.length > 0) {
       let best: UnifiedQuestionItem | null = null;
@@ -100,11 +100,11 @@ export const ModelPapersView: React.FC<Props> = ({
   };
 
   return (
-    <section aria-labelledby="model-papers-heading">
+    <section aria-labelledby="past-papers-heading">
       <div
         className="folio-card"
         style={{
-          padding: '20px 22px',
+          padding: '22px 24px',
           marginBottom: 18,
           display: 'flex',
           flexDirection: 'column',
@@ -114,21 +114,23 @@ export const ModelPapersView: React.FC<Props> = ({
         }}
       >
         <div style={{ color: 'var(--action-primary)' }}>
-          <LaurelZCrest size={50} />
+          <LaurelZCrest size={48} />
         </div>
         <h1
-          id="model-papers-heading"
+          id="past-papers-heading"
           className="serif-heading"
-          style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', margin: 0 }}
+          style={{ fontSize: 'clamp(1.75rem, 3vw, 2.3rem)', margin: 0 }}
         >
-          {subjectCode} · Real Papers ({activePaper?.id ?? '—'})
+          Past papers
         </h1>
-        <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--app-ink-secondary)' }}>
-          Original past-paper question sequence preserved verbatim. Select any question to inspect repeats and open its answer.
+        <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--app-ink-secondary)', maxWidth: '66ch' }}>
+          {subjectCode} archived question sequence preserved verbatim ({papers.length} extracted paper{papers.length === 1 ? '' : 's'}). Select any question to view matches and open its answer.
         </p>
 
         {/* Paper Selector */}
         <div
+          role="group"
+          aria-label="Select archived past paper"
           style={{
             display: 'flex',
             gap: 8,
@@ -137,20 +139,24 @@ export const ModelPapersView: React.FC<Props> = ({
             marginTop: 8,
           }}
         >
-          {papers.map((p) => (
-            <button
-              key={p.id}
-              type="button"
-              onClick={() => {
-                setSelectedPaperId(p.id);
-                setActiveRawKey(null);
-              }}
-              className={activePaper?.id === p.id ? 'folio-btn-primary' : 'folio-btn-secondary'}
-              style={{ padding: '7px 12px', fontSize: '0.8rem' }}
-            >
-              {p.id} · {p.year} ({p.category})
-            </button>
-          ))}
+          {papers.map((p) => {
+            const active = activePaper?.id === p.id;
+            return (
+              <button
+                key={p.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => {
+                  setSelectedPaperId(p.id);
+                  setActiveRawKey(null);
+                }}
+                className={active ? 'folio-btn-primary' : 'folio-btn-secondary'}
+                style={{ padding: '8px 13px', minHeight: 40, fontSize: '0.82rem' }}
+              >
+                {p.id} · {p.year} ({p.category})
+              </button>
+            );
+          })}
         </div>
       </div>
 
@@ -158,21 +164,24 @@ export const ModelPapersView: React.FC<Props> = ({
         <div
           className="folio-card"
           style={{
-            padding: '13px 16px',
+            padding: '14px 18px',
             marginBottom: 14,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
             flexWrap: 'wrap',
             gap: 10,
-            fontSize: '0.83rem',
+            fontSize: '0.86rem',
           }}
         >
           <div>
             <strong>{activePaper.exam}</strong> · Sem {activePaper.sem} · {activePaper.dept}
           </div>
-          <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'var(--app-ink-secondary)' }}>
-            {activePaper.date} · {activePaper.course_code} · {activePaper.max_marks} Marks
+          <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.78rem', color: 'var(--app-ink-secondary)', fontVariantNumeric: 'tabular-nums' }}>
+            {activePaper.date} · {activePaper.course_code} ·{' '}
+            {activePaper.max_marks != null
+              ? `${activePaper.max_marks} marks`
+              : 'Total marks not recorded in source'}
           </div>
         </div>
       )}
@@ -185,20 +194,12 @@ export const ModelPapersView: React.FC<Props> = ({
           const isOpen = activeRawKey === rawKey;
 
           return (
-            <div
+            <article
               key={rawKey}
               className={`q-row-card ${isOpen ? 'is-active' : ''}`}
-              tabIndex={0}
-              onClick={() => setActiveRawKey(isOpen ? null : rawKey)}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                  e.preventDefault();
-                  setActiveRawKey(isOpen ? null : rawKey);
-                }
-              }}
             >
               <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 12 }}>
-                <div style={{ display: 'flex', gap: 12, alignItems: 'flex-start', flex: 1 }}>
+                <div style={{ display: 'flex', gap: 12, alignItems: 'flex-start', flex: 1, minWidth: 0 }}>
                   <span
                     style={{
                       flexShrink: 0,
@@ -212,28 +213,73 @@ export const ModelPapersView: React.FC<Props> = ({
                   >
                     {rq.qno}
                   </span>
-                  <div>
-                    <div className="q-row-title" style={{ fontSize: '0.96rem', fontWeight: 600, lineHeight: 1.45 }}>
+                  <div style={{ minWidth: 0 }}>
+                    <h2
+                      className="q-row-title"
+                      style={{ margin: 0, fontSize: '1rem', fontWeight: 600, lineHeight: 1.48 }}
+                    >
                       {rq.text}
-                    </div>
-                    <div style={{ marginTop: 6, fontFamily: 'var(--font-mono)', fontSize: '0.73rem', color: 'var(--app-ink-muted)' }}>
-                      {rq.co} · {rq.btl} {linked ? `· Mapped to ${linked.unit} (${linked.tier})` : ''}
+                    </h2>
+                    <div style={{ marginTop: 6, fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: 'var(--app-ink-muted)' }}>
+                      {rq.co} · {rq.btl} {linked ? `· ${linked.unit} (${linked.tier})` : ''}
                     </div>
                   </div>
                 </div>
                 <span
                   style={{
+                    flexShrink: 0,
                     fontFamily: 'var(--font-mono)',
-                    fontSize: '0.75rem',
+                    fontSize: '0.76rem',
                     fontWeight: 700,
                     padding: '4px 9px',
                     borderRadius: 8,
-                    border: '1px solid var(--app-border)',
+                    border: '1px solid var(--app-border-strong)',
                     whiteSpace: 'nowrap',
+                    fontVariantNumeric: 'tabular-nums',
                   }}
                 >
-                  [{rq.marks}]
+                  {rq.marks} marks
                 </span>
+              </div>
+
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  flexWrap: 'wrap',
+                  gap: 8,
+                  marginTop: 12,
+                  paddingTop: 10,
+                  borderTop: '1px solid var(--app-border)',
+                }}
+              >
+                {linked ? (
+                  <>
+                    <button
+                      type="button"
+                      aria-expanded={isOpen}
+                      onClick={() => setActiveRawKey(isOpen ? null : rawKey)}
+                      className="folio-btn-secondary"
+                      style={{ padding: '7px 12px', minHeight: 38, fontSize: '0.82rem' }}
+                    >
+                      {isOpen ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+                      <span>{isOpen ? 'Hide history' : 'Paper history'}</span>
+                    </button>
+                    <button
+                      type="button"
+                      className="btn-answer-green"
+                      style={{ minHeight: 40 }}
+                      onClick={() => onViewAnswer(linked)}
+                    >
+                      <span>View answer</span>
+                    </button>
+                  </>
+                ) : (
+                  <span style={{ fontSize: '0.8rem', color: 'var(--app-ink-muted)' }}>
+                    Verbatim extracted question · no linked solution cluster yet
+                  </span>
+                )}
               </div>
 
               {isOpen && linked && (
@@ -243,21 +289,21 @@ export const ModelPapersView: React.FC<Props> = ({
                   onViewAnswer={onViewAnswer}
                 />
               )}
-            </div>
+            </article>
           );
         })}
       </div>
 
-      {/* Provenance Note on Faculty Banks & Scanned Papers */}
-      <div className="folio-card" style={{ padding: '14px 18px', fontSize: '0.82rem', color: 'var(--app-ink-secondary)' }}>
+      {/* Provenance Note */}
+      <div className="folio-card" style={{ padding: '15px 18px', fontSize: '0.84rem', color: 'var(--app-ink-secondary)', lineHeight: 1.55 }}>
         <div>
-          <strong>Match-check sources:</strong> {subject.impSources.join(' · ')}
+          <strong style={{ color: 'var(--app-ink)' }}>Matched banks:</strong> {subject.impSources.join(' · ')}
         </div>
-        {subjectCode === 'BEFA' && befaMeta.blocked.length > 0 && (
-          <div style={{ marginTop: 6, color: 'var(--app-ink-muted)' }}>
-            <strong>Excluded scanned file:</strong> {befaMeta.blocked[0].file} — {befaMeta.blocked[0].reason}
+        {subject.blockedPapers.map((bp, idx) => (
+          <div key={`${bp.file}-${idx}`} style={{ marginTop: 6, color: 'var(--app-ink-muted)' }}>
+            <strong>Excluded scan:</strong> {bp.file} — {bp.reason}
           </div>
-        )}
+        ))}
       </div>
     </section>
   );

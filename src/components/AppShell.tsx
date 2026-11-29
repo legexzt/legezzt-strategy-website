@@ -8,20 +8,18 @@ import {
   Layers,
   Library,
   Settings,
-  ShieldCheck,
   Sparkles,
 } from 'lucide-react';
-import { befaMeta } from '../data/befaData';
-import { SUBJECT_BY_CODE } from '../data/subjectsCatalog';
-import type { OwnerConfig, ScreenId, SubjectCode } from '../types/app';
+import { SUBJECTS_CATALOG, SUBJECT_BY_CODE } from '../data/subjectsCatalog';
+import type { ScreenId, SubjectCode } from '../types/app';
 
 interface Props {
   activeScreen: ScreenId;
   activeSubject: SubjectCode;
   studentName: string;
-  ownerConfig: OwnerConfig;
   breadcrumbs: Array<{ label: string; screen?: ScreenId }>;
   onNavigate: (screen: ScreenId) => void;
+  onSelectSubject: (code: SubjectCode) => void;
   children: React.ReactNode;
 }
 
@@ -29,24 +27,23 @@ export const AppShell: React.FC<Props> = ({
   activeScreen,
   activeSubject,
   studentName,
-  ownerConfig,
   breadcrumbs,
   onNavigate,
+  onSelectSubject,
   children,
 }) => {
-  const zThumb = ownerConfig.customHeroZUrl || '/assets/hero-z-thumb.webp';
+  const zThumb = '/assets/hero-z-thumb.webp';
+  const subjectMeta = SUBJECT_BY_CODE.get(activeSubject);
 
-  const isBuilt = SUBJECT_BY_CODE.get(activeSubject)?.isFullyBuilt ?? false;
-
-  const navItems: Array<{ id: ScreenId; label: string; icon: React.ReactNode; disabled?: boolean }> = [
-    { id: 'subjects', label: 'My Subjects', icon: <Home size={18} /> },
-    { id: 'dashboard', label: `${activeSubject} Dashboard`, icon: <Layers size={18} /> },
-    { id: 'question-bank', label: 'Question Bank', icon: <BookOpen size={18} />, disabled: !isBuilt },
-    { id: 'model-papers', label: 'Model Papers', icon: <FileText size={18} />, disabled: !isBuilt },
-    { id: 'revision-desk', label: 'Revision Desk', icon: <Sparkles size={18} />, disabled: !isBuilt },
-    { id: 'study-planner', label: 'Study Plan', icon: <CalendarClock size={18} />, disabled: !isBuilt },
-    { id: 'my-preparation', label: 'My Preparation', icon: <BarChart3 size={18} />, disabled: !isBuilt },
-    { id: 'proof-library', label: 'Proof Library', icon: <Library size={18} /> },
+  const navItems: Array<{ id: ScreenId; label: string; icon: React.ReactNode }> = [
+    { id: 'subjects', label: 'Subjects', icon: <Home size={18} /> },
+    { id: 'dashboard', label: 'Overview', icon: <Layers size={18} /> },
+    { id: 'question-bank', label: 'Question bank', icon: <BookOpen size={18} /> },
+    { id: 'model-papers', label: 'Past papers', icon: <FileText size={18} /> },
+    { id: 'revision-desk', label: 'Revision notes', icon: <Sparkles size={18} /> },
+    { id: 'study-planner', label: 'Study plan', icon: <CalendarClock size={18} /> },
+    { id: 'my-preparation', label: 'Study progress', icon: <BarChart3 size={18} /> },
+    { id: 'proof-library', label: 'Sources', icon: <Library size={18} /> },
     { id: 'settings', label: 'Settings', icon: <Settings size={18} /> },
   ];
 
@@ -60,58 +57,71 @@ export const AppShell: React.FC<Props> = ({
   return (
     <div className="shell-layout">
       {/* Desktop Left Sidebar */}
-      <aside className="shell-sidebar" aria-label="Primary Navigation">
+      <aside className="shell-sidebar" aria-label="Primary navigation">
         <button
           type="button"
           className="shell-brand-btn"
           onClick={() => onNavigate('subjects')}
         >
-          <img src={zThumb} alt="Legezt Z" className="shell-brand-z" />
+          <img src={zThumb} alt="Legezt emblem" className="shell-brand-z" />
           <div>
             <div className="shell-brand-name">Legezt Strategy</div>
-            <div style={{ fontSize: '0.7rem', color: 'rgba(240,235,225,0.55)' }}>
-              {studentName ? `${studentName} · LR24 V-Sem` : 'LR24 V-Sem Radar'}
+            <div style={{ fontSize: '0.74rem', color: 'var(--sidebar-ink-muted)' }}>
+              {studentName ? `${studentName} · Semester V` : 'Semester V · LR24'}
             </div>
           </div>
         </button>
 
-        <div className="shell-subject-pill">
-          <span>Active Subject</span>
-          <span
+        <div className="shell-subject-switcher">
+          <label
+            htmlFor="sidebar-subject-select"
             style={{
-              padding: '2px 8px',
-              borderRadius: 6,
-              background: 'rgba(43, 107, 77, 0.45)',
-              color: '#8cf4c2',
-              fontSize: '0.75rem',
+              display: 'block',
+              fontSize: '0.7rem',
               fontFamily: 'var(--font-mono)',
+              letterSpacing: '0.06em',
+              textTransform: 'uppercase',
+              color: 'var(--sidebar-ink-muted)',
+              marginBottom: 6,
             }}
           >
-            {activeSubject}
-          </span>
+            Active subject
+          </label>
+          <select
+            id="sidebar-subject-select"
+            value={activeSubject}
+            onChange={(e) => onSelectSubject(e.target.value as SubjectCode)}
+            className="shell-subject-select"
+          >
+            {SUBJECTS_CATALOG.map((s) => (
+              <option key={s.code} value={s.code}>
+                {s.code} — {s.name}
+              </option>
+            ))}
+          </select>
         </div>
 
         <nav className="shell-nav-list">
-          {navItems.map((item) => (
-            <button
-              key={item.id}
-              type="button"
-              disabled={item.disabled}
-              title={item.disabled ? `${activeSubject} full bank building next` : undefined}
-              className={`shell-nav-item ${isNavActive(item.id) ? 'is-active' : ''}`}
-              style={item.disabled ? { opacity: 0.42, cursor: 'not-allowed' } : undefined}
-              onClick={() => onNavigate(item.id)}
-            >
-              {item.icon}
-              <span>{item.label}</span>
-            </button>
-          ))}
+          {navItems.map((item) => {
+            const active = isNavActive(item.id);
+            return (
+              <button
+                key={item.id}
+                type="button"
+                aria-current={active ? 'page' : undefined}
+                className={`shell-nav-item ${active ? 'is-active' : ''}`}
+                onClick={() => onNavigate(item.id)}
+              >
+                {item.icon}
+                <span>{item.label}</span>
+              </button>
+            );
+          })}
         </nav>
 
         <div className="shell-sidebar-footer">
-          <div style={{ fontSize: '0.72rem', color: 'rgba(240,235,225,0.52)', display: 'flex', alignItems: 'center', gap: 6, padding: '4px 8px' }}>
-            <ShieldCheck size={14} />
-            <span>Zero Hallucination Data</span>
+          <div style={{ fontSize: '0.72rem', color: 'var(--sidebar-ink-muted)', padding: '4px 8px', lineHeight: 1.4 }}>
+            LR21 Past Papers &amp; LR24 Model Archive
           </div>
         </div>
       </aside>
@@ -125,17 +135,32 @@ export const AppShell: React.FC<Props> = ({
             className="mobile-header-left"
             onClick={() => onNavigate('subjects')}
           >
-            <img src={zThumb} alt="Legezt Z" style={{ width: 26, height: 19, objectFit: 'contain' }} />
-            <span className="shell-brand-name" style={{ fontSize: '0.98rem' }}>
+            <img src={zThumb} alt="Legezt emblem" style={{ width: 26, height: 19, objectFit: 'contain' }} />
+            <span className="shell-brand-name" style={{ fontSize: '0.96rem' }}>
               Legezt Strategy
             </span>
           </button>
 
           <div className="mobile-header-actions">
+            <label htmlFor="mobile-subject-select" className="sr-only">
+              Select subject
+            </label>
+            <select
+              id="mobile-subject-select"
+              value={activeSubject}
+              onChange={(e) => onSelectSubject(e.target.value as SubjectCode)}
+              className="mobile-subject-select"
+            >
+              {SUBJECTS_CATALOG.map((s) => (
+                <option key={s.code} value={s.code}>
+                  {s.code}
+                </option>
+              ))}
+            </select>
             <button
               type="button"
               className="mobile-icon-btn"
-              aria-label="Proof Library"
+              aria-label="Sources"
               onClick={() => onNavigate('proof-library')}
             >
               <Library size={17} />
@@ -151,43 +176,7 @@ export const AppShell: React.FC<Props> = ({
           </div>
         </header>
 
-        {/* Times-Now-style Top Prediction Ticker */}
-        {ownerConfig.effects.tickerEnabled && (() => {
-          const tickerItems = SUBJECT_BY_CODE.get(activeSubject)?.top5High ?? befaMeta.top5High;
-          return (
-            <div className="shell-ticker-bar ticker-wrap" aria-label="Top High-Yield Predictions">
-              <div className="shell-ticker-tag">
-                <span className="live-dot" />
-                {activeSubject} LIVE
-              </div>
-              <div style={{ overflow: 'hidden', flex: 1 }}>
-                <div className="ticker-track">
-                  {[...tickerItems, ...tickerItems].map((t, idx) => (
-                    <span
-                      key={`${t.topic}-${idx}`}
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        gap: 10,
-                        padding: '0 22px',
-                        whiteSpace: 'nowrap',
-                        color: 'rgba(235, 240, 236, 0.86)',
-                      }}
-                    >
-                      <strong style={{ color: '#7ee8b4', fontFamily: 'var(--font-mono)' }}>
-                        {t.unit}{t.marks !== null ? ` · ${t.marks}M` : ''}
-                      </strong>
-                      <span>{t.topic}</span>
-                      <span style={{ opacity: 0.45 }}>|</span>
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </div>
-          );
-        })()}
-
-        {/* Breadcrumb Strip */}
+        {/* Clean Top Breadcrumb + Exam Metadata Strip */}
         <div className="shell-topbar">
           <nav className="shell-breadcrumbs" aria-label="Breadcrumb">
             {breadcrumbs.map((b, i) => (
@@ -207,15 +196,22 @@ export const AppShell: React.FC<Props> = ({
               </React.Fragment>
             ))}
           </nav>
+
+          {subjectMeta && (
+            <span className="shell-exam-meta">
+              {subjectMeta.code} · {subjectMeta.examDate}
+            </span>
+          )}
         </div>
 
         <main className="shell-content">{children}</main>
       </div>
 
       {/* Mobile Bottom Navigation */}
-      <nav className="mobile-bottom-nav" aria-label="Mobile Navigation">
+      <nav className="mobile-bottom-nav" aria-label="Mobile navigation">
         <button
           type="button"
+          aria-current={activeScreen === 'subjects' ? 'page' : undefined}
           className={`mobile-nav-btn ${activeScreen === 'subjects' ? 'is-active' : ''}`}
           onClick={() => onNavigate('subjects')}
         >
@@ -224,8 +220,11 @@ export const AppShell: React.FC<Props> = ({
         </button>
         <button
           type="button"
-          disabled={!isBuilt}
-          style={!isBuilt ? { opacity: 0.42 } : undefined}
+          aria-current={
+            activeScreen === 'question-bank' || activeScreen === 'answer' || activeScreen === 'model-papers'
+              ? 'page'
+              : undefined
+          }
           className={`mobile-nav-btn ${
             activeScreen === 'question-bank' || activeScreen === 'answer' || activeScreen === 'model-papers'
               ? 'is-active'
@@ -238,20 +237,22 @@ export const AppShell: React.FC<Props> = ({
         </button>
         <button
           type="button"
-          disabled={!isBuilt}
-          style={!isBuilt ? { opacity: 0.42 } : undefined}
+          aria-current={
+            activeScreen === 'revision-desk' || activeScreen === 'reference-card' ? 'page' : undefined
+          }
           className={`mobile-nav-btn ${
             activeScreen === 'revision-desk' || activeScreen === 'reference-card' ? 'is-active' : ''
           }`}
           onClick={() => onNavigate('revision-desk')}
         >
           <Sparkles size={18} />
-          <span>Revision</span>
+          <span>Notes</span>
         </button>
         <button
           type="button"
-          disabled={!isBuilt}
-          style={!isBuilt ? { opacity: 0.42 } : undefined}
+          aria-current={
+            activeScreen === 'my-preparation' || activeScreen === 'study-planner' ? 'page' : undefined
+          }
           className={`mobile-nav-btn ${
             activeScreen === 'my-preparation' || activeScreen === 'study-planner' ? 'is-active' : ''
           }`}
@@ -262,6 +263,11 @@ export const AppShell: React.FC<Props> = ({
         </button>
         <button
           type="button"
+          aria-current={
+            activeScreen === 'settings' || activeScreen === 'proof-library' || activeScreen === 'paper-reader'
+              ? 'page'
+              : undefined
+          }
           className={`mobile-nav-btn ${
             activeScreen === 'settings' || activeScreen === 'proof-library' || activeScreen === 'paper-reader'
               ? 'is-active'

@@ -13,7 +13,7 @@ const PDF_QA_MAP = bdsPdfAnswersRaw as Record<string, ExtractedPdfQa>;
 
 export const BDS_TOPIC_ANSWERS: Record<string, AnswerSpec> = {
   'What is Data Science — definition, need, applications, three basic areas': {
-    verifiedLabel: 'Top 95% Radar Anchor (Unit I)',
+    verifiedLabel: 'Recurring Core Topic (Unit I)',
     summary:
       'Data Science is the interdisciplinary field that combines computer science, statistics, and domain expertise to extract actionable knowledge and predictions from raw structured and unstructured data.',
     sections: [
@@ -38,7 +38,7 @@ export const BDS_TOPIC_ANSWERS: Record<string, AnswerSpec> = {
   },
 
   'Structured vs unstructured data (+ converting unstructured to structured)': {
-    verifiedLabel: 'Top 95% Radar Anchor (Unit I)',
+    verifiedLabel: 'Recurring Core Topic (Unit I)',
     summary:
       'Structured data fits neatly into fixed table rows and columns (SQL/CSV), while unstructured data lacks a predefined tabular schema (tweets, emails, photos, audio, PDFs).',
     sections: [
@@ -161,7 +161,7 @@ export const BDS_TOPIC_ANSWERS: Record<string, AnswerSpec> = {
   },
 
   'Data frame — definition, syntax for rows/columns, first 5 rows (pandas)': {
-    verifiedLabel: 'Top 95% Radar Anchor (Unit II)',
+    verifiedLabel: 'Recurring Core Topic (Unit II)',
     summary:
       'A pandas DataFrame is a 2-dimensional, size-mutable labeled tabular data structure with rows (index) and named columns of potentially different data types.',
     sections: [
@@ -359,7 +359,7 @@ export const BDS_TOPIC_ANSWERS: Record<string, AnswerSpec> = {
   },
 
   'OLTP vs OLAP': {
-    verifiedLabel: 'Top 95% Radar Anchor (Unit III)',
+    verifiedLabel: 'Recurring Core Topic (Unit III)',
     summary:
       'OLTP (Online Transaction Processing) manages fast day-to-day operational CRUD transactions, while OLAP (Online Analytical Processing) powers complex multidimensional historical queries for management decisions.',
     sections: [
@@ -471,7 +471,7 @@ export const BDS_TOPIC_ANSWERS: Record<string, AnswerSpec> = {
 
   // ================= UNIT IV =================
   "Similarity coefficients — Euclidean distance, Jaccard's Index, Cosine Similarity": {
-    verifiedLabel: 'Top 95% Radar Anchor (Unit IV)',
+    verifiedLabel: 'Recurring Core Topic (Unit IV)',
     summary:
       'Similarity and dissimilarity metrics quantify how close two data records are: Euclidean measures straight-line spatial distance, Jaccard measures set overlap, and Cosine measures vector angle orientation.',
     sections: [

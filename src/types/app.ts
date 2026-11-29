@@ -40,6 +40,12 @@ export interface SubjectTopPrediction {
   evidence: string;
 }
 
+export interface BlockedPaperNote {
+  file: string;
+  reason: string;
+  exam?: string;
+}
+
 export interface SubjectCatalogEntry {
   code: SubjectCode;
   name: string;
@@ -50,12 +56,17 @@ export interface SubjectCatalogEntry {
   papersUsed: number;
   questionsExtracted: number;
   topicCount: number;
+  revisionGroupCount: number;
+  bankQuestionCount: number;
+  saqCount: number;
+  laqCount: number;
   unitCount: number;
   tierCounts: Record<Tier, number>;
   newCount: number;
   honestLimits: string[];
   impSources: string[];
   blockedCount: number;
+  blockedPapers: BlockedPaperNote[];
   units: SubjectUnitSummary[];
   top5High: SubjectTopPrediction[];
 }

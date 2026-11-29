@@ -10,7 +10,7 @@ export interface UnitDashboardStripData {
 export const BEFA_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
   {
     unit: 'Unit I',
-    examFocus: 'Always expect 1 LAQ on Business Entities or Business Cycle + 1 SAQ on Economics/Inflation.',
+    examFocus: 'Frequently tested focus: Business Entities or Business Cycle LAQs and Economics/Inflation SAQs.',
     keywords: [
       'Sole Proprietorship',
       'Partnership Deed',
@@ -33,7 +33,7 @@ export const BEFA_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
   },
   {
     unit: 'Unit II',
-    examFocus: '100% HIGH unit: every single topic in Unit II is HIGH tier — Elasticity & Demand Forecasting are locks.',
+    examFocus: 'High historical density: every topic in Unit II is HIGH tier, especially Elasticity and Demand Forecasting.',
     keywords: [
       'Law of Demand',
       'Ceteris Paribus',

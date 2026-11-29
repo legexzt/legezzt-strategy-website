@@ -16,7 +16,7 @@ export interface PaperMeta {
   sem: string;
   dept: string;
   course_code: string;
-  max_marks: number;
+  max_marks: number | null;
   file: string;
   question_count: number;
   category: PaperCategory;
@@ -149,15 +149,15 @@ export interface EstimatorSummary {
   totalTopicCount: number;
   selectedMarkWeight: number;
   totalMarkWeight: number;
-  confirmedMarks: number;
-  rank: RankLetter;
-  rankTitle: string;
-  rankVerdict: string;
+  coverageBandLabel: string;
+  coverageNote: string;
   minBacktest: number;
   avgBacktest: number;
   maxBacktest: number;
   saqAvgBacktest: number;
   laqAvgBacktest: number;
+  paperCount: number;
+  calculationNote: string;
   unitCoverage: Record<UnitName, { selected: number; total: number; pct: number }>;
   paperResults: PaperBacktestResult[];
 }

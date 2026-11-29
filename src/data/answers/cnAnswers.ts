@@ -128,7 +128,7 @@ export const CN_ANSWERS: Record<string, AnswerSpec> = {
       },
     ],
     examTip:
-      'Two quick line diagrams (Node A — Node B vs Bus sharing Node A, B, C) lock full 2/2 marks.',
+      'Include two quick line diagrams (Node A — Node B vs Bus sharing Node A, B, C) for a complete 2/2 answer.',
   },
 
   'Multiplexing — FDM, WDM, Synchronous and Statistical TDM': {

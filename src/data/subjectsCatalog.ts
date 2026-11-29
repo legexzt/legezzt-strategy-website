@@ -6,12 +6,14 @@ import osJson from '@data/OS_analysis.json';
 import summaryJson from '@data/summary.json';
 import type { Tier, UnitName } from '../types/befa';
 import type {
+  BlockedPaperNote,
   SubjectCatalogEntry,
   SubjectCode,
   SubjectTopPrediction,
   SubjectUnitSummary,
 } from '../types/app';
 import { UNIT_META, UNITS } from './befaData';
+import { getQuestionsForSubject } from './subjectBankRegistry';
 
 const SUBJECT_UNIT_TITLES: Record<SubjectCode, Record<UnitName, string>> = {
   BEFA: {
@@ -127,6 +129,21 @@ function buildCatalogEntry(
   const [examDate, examTime] = raw.exam.split(',').map((s) => s.trim());
   const unitSummaries = buildUnitSummaries(code, raw.topics);
   const activeUnitCount = unitSummaries.filter((u) => u.topicCount > 0).length;
+  const bankQuestions = getQuestionsForSubject(code);
+  const revisionGroupCount =
+    new Set(bankQuestions.map((q) => q.topicId)).size || summaryEntry.topics;
+  const saqCount = bankQuestions.filter((q) => q.kind === 'SAQ').length;
+  const laqCount = bankQuestions.length - saqCount;
+  const blockedPapers: BlockedPaperNote[] = Array.isArray(raw.blocked)
+    ? raw.blocked.map((b) => {
+        const obj = b as Record<string, unknown>;
+        return {
+          file: String(obj.file ?? 'Archived PDF'),
+          reason: String(obj.reason ?? 'Scanned image-only PDF without extractable text.'),
+          exam: obj.exam ? String(obj.exam) : undefined,
+        };
+      })
+    : [];
 
   return {
     code,
@@ -138,6 +155,10 @@ function buildCatalogEntry(
     papersUsed: summaryEntry.papers_used,
     questionsExtracted: summaryEntry.questions_extracted,
     topicCount: summaryEntry.topics,
+    revisionGroupCount,
+    bankQuestionCount: bankQuestions.length,
+    saqCount,
+    laqCount,
     unitCount: activeUnitCount || 5,
     tierCounts: {
       HIGH: (summaryEntry.tier_counts.HIGH ?? 0) as number,
@@ -147,7 +168,8 @@ function buildCatalogEntry(
     newCount: summaryEntry.new_count,
     honestLimits: raw.honest_limits ?? [],
     impSources: normalizeImpSources(raw.imp_sources),
-    blockedCount: Array.isArray(raw.blocked) ? raw.blocked.length : 0,
+    blockedCount: blockedPapers.length,
+    blockedPapers,
     units: unitSummaries,
     top5High: (summaryEntry.top5_high ?? []).map(
       (item): SubjectTopPrediction => ({

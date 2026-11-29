@@ -1,12 +1,11 @@
 import React, { useMemo, useState } from 'react';
-import { BookOpen, ChevronLeft, ChevronRight, FileText, GitBranch, Sigma } from 'lucide-react';
+import { ArrowRight, BookOpen, ChevronLeft, ChevronRight, FileText, GitBranch, Sigma } from 'lucide-react';
+import { buildRevisionCards, type RevisionTab } from '../data/revisionDeckBuilder';
 import { getDiagramsForSubject, getFormulasForSubject } from '../data/subjectFormulas';
 import { getUnitStudyStripForSubject } from '../data/subjectKeywordsAndTricks';
 import type { SubjectCode } from '../types/app';
 import type { ReferenceCardPayload } from './ReferenceCardView';
 import { SubjectDiagramSvg } from './SubjectDiagramSvg';
-
-export type RevisionTab = 'keywords' | 'keynotes' | 'formulas' | 'diagrams';
 
 interface Props {
   subjectCode: SubjectCode;
@@ -21,46 +20,10 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
   const subjectFormulas = useMemo(() => getFormulasForSubject(subjectCode), [subjectCode]);
   const subjectDiagrams = useMemo(() => getDiagramsForSubject(subjectCode), [subjectCode]);
 
-  const cards = useMemo<ReferenceCardPayload[]>(() => {
-    if (activeTab === 'keywords') {
-      return unitStrip.map((u) => ({
-        id: `kw-${subjectCode}-${u.unit}`,
-        category: 'Keywords',
-        unit: u.unit,
-        title: `${u.unit} — Essential Exam Keywords`,
-        subtitle: u.examFocus,
-        keywords: u.keywords,
-      }));
-    }
-    if (activeTab === 'keynotes') {
-      return unitStrip.map((u) => ({
-        id: `kn-${subjectCode}-${u.unit}`,
-        category: 'Key Notes',
-        unit: u.unit,
-        title: `${u.unit} — High-Yield Keynotes`,
-        subtitle: u.examFocus,
-        notes: u.keynotes,
-      }));
-    }
-    if (activeTab === 'formulas') {
-      return subjectFormulas.map((f) => ({
-        id: f.id,
-        category: 'Formulas',
-        unit: f.unit,
-        title: f.title,
-        subtitle: f.plainNote,
-        formulaSrc: f.src,
-      }));
-    }
-    return subjectDiagrams.map((d) => ({
-      id: d.id,
-      category: 'Diagrams',
-      unit: d.unit,
-      title: d.title,
-      subtitle: d.caption,
-      diagramId: d.id,
-    }));
-  }, [activeTab, subjectCode, unitStrip, subjectFormulas, subjectDiagrams]);
+  const cards = useMemo(
+    () => buildRevisionCards(subjectCode, activeTab),
+    [subjectCode, activeTab]
+  );
 
   const safeIdx = Math.min(carouselIdx, Math.max(0, cards.length - 1));
   const currentCard = cards[safeIdx];
@@ -71,22 +34,24 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
   };
 
   return (
-    <section aria-labelledby="revision-desk-heading">
+    <section aria-labelledby="revision-notes-heading">
       <div style={{ marginBottom: 18 }}>
         <h1
-          id="revision-desk-heading"
+          id="revision-notes-heading"
           className="serif-heading"
-          style={{ fontSize: 'clamp(1.65rem, 3vw, 2.3rem)', margin: 0 }}
+          style={{ fontSize: 'clamp(1.75rem, 3vw, 2.3rem)', margin: 0 }}
         >
-          {subjectCode} Revision Desk
+          Revision notes
         </h1>
-        <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.92rem' }}>
-          Keywords, Key Notes, {subjectFormulas.length} Handwritten Formulas and {subjectDiagrams.length} Exam Diagrams — tap any card to open the full Reference Card viewer.
+        <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.94rem', maxWidth: '68ch' }}>
+          {subjectCode} unit keywords, summary key notes, {subjectFormulas.length} handwritten formulas, and {subjectDiagrams.length} diagrams.
         </p>
       </div>
 
       {/* 4 Category Selector Cards */}
       <div
+        role="group"
+        aria-label="Revision note categories"
         style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
@@ -95,39 +60,41 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
         }}
       >
         {[
-          { id: 'keywords' as RevisionTab, label: 'Keywords', sub: `${unitStrip.length} Unit Decks`, icon: <BookOpen size={17} /> },
-          { id: 'keynotes' as RevisionTab, label: 'Key Notes', sub: `${unitStrip.length} Unit Briefs`, icon: <FileText size={17} /> },
-          { id: 'formulas' as RevisionTab, label: 'Formulas', sub: `${subjectFormulas.length} Handwritten Notes`, icon: <Sigma size={17} /> },
-          { id: 'diagrams' as RevisionTab, label: 'Diagrams', sub: `${subjectDiagrams.length} Sketch Cards`, icon: <GitBranch size={17} /> },
+          { id: 'keywords' as RevisionTab, label: 'Keywords', sub: `${unitStrip.length} unit decks`, icon: <BookOpen size={17} /> },
+          { id: 'keynotes' as RevisionTab, label: 'Key notes', sub: `${unitStrip.length} unit briefs`, icon: <FileText size={17} /> },
+          { id: 'formulas' as RevisionTab, label: 'Formulas', sub: `${subjectFormulas.length} handwritten notes`, icon: <Sigma size={17} /> },
+          { id: 'diagrams' as RevisionTab, label: 'Diagrams', sub: `${subjectDiagrams.length} sketch cards`, icon: <GitBranch size={17} /> },
         ].map((tab) => {
           const active = activeTab === tab.id;
           return (
             <button
               key={tab.id}
               type="button"
+              aria-pressed={active}
               onClick={() => handleTabChange(tab.id)}
               className="folio-card"
               style={{
-                padding: '13px 14px',
+                padding: '14px 16px',
                 textAlign: 'left',
+                cursor: 'pointer',
                 background: active ? 'var(--action-primary)' : 'var(--app-surface)',
                 color: active ? 'var(--action-primary-ink)' : 'var(--app-ink)',
-                borderColor: active ? 'transparent' : 'var(--app-border)',
+                borderColor: active ? 'transparent' : 'var(--app-border-strong)',
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 700, fontSize: '0.92rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontWeight: 700, fontSize: '0.94rem' }}>
                 {tab.icon}
                 <span>{tab.label}</span>
               </div>
-              <div style={{ fontSize: '0.76rem', opacity: 0.78, marginTop: 4 }}>{tab.sub}</div>
+              <div style={{ fontSize: '0.78rem', opacity: 0.84, marginTop: 4 }}>{tab.sub}</div>
             </button>
           );
         })}
       </div>
 
-      {/* Featured Carousel Stage (matches PDF p10) */}
+      {/* Featured Card Stage */}
       {currentCard && (
-        <div
+        <article
           className="folio-card"
           style={{
             padding: 20,
@@ -143,13 +110,13 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
               className="folio-btn-secondary"
               aria-label="Previous card"
               onClick={() => setCarouselIdx((i) => (i - 1 + cards.length) % cards.length)}
-              style={{ padding: 8 }}
+              style={{ padding: 10, minHeight: 42 }}
             >
               <ChevronLeft size={18} />
             </button>
 
             <div style={{ textAlign: 'center', flex: 1 }}>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.74rem', color: 'var(--app-ink-muted)' }}>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'var(--app-ink-muted)', fontVariantNumeric: 'tabular-nums' }}>
                 {currentCard.unit} · Card {safeIdx + 1} of {cards.length}
               </div>
               <h2 className="serif-heading" style={{ fontSize: '1.35rem', margin: '4px 0 0' }}>
@@ -162,33 +129,22 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
               className="folio-btn-secondary"
               aria-label="Next card"
               onClick={() => setCarouselIdx((i) => (i + 1) % cards.length)}
-              style={{ padding: 8 }}
+              style={{ padding: 10, minHeight: 42 }}
             >
               <ChevronRight size={18} />
             </button>
           </div>
 
-          {/* Card Content Preview */}
           <div
-            role="button"
-            tabIndex={0}
-            onClick={() => onOpenCard(cards, safeIdx)}
-            onKeyDown={(e) => {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                onOpenCard(cards, safeIdx);
-              }
-            }}
             style={{
               borderRadius: 14,
-              padding: 16,
+              padding: 18,
               background: 'var(--folio-paper)',
               color: 'var(--folio-ink)',
               border: '1px solid var(--folio-paper-edge)',
-              cursor: 'pointer',
             }}
           >
-            <p style={{ margin: '0 0 12px', fontSize: '0.9rem', color: '#414a43' }}>{currentCard.subtitle}</p>
+            <p style={{ margin: '0 0 12px', fontSize: '0.94rem', color: '#38413a', lineHeight: 1.5 }}>{currentCard.subtitle}</p>
 
             {currentCard.formulaSrc && (
               <img
@@ -198,6 +154,7 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
                   width: '100%',
                   maxHeight: 340,
                   objectFit: 'contain',
+                  display: 'block',
                   borderRadius: 10,
                   border: '1px solid rgba(26,30,27,0.14)',
                   background: '#f9f5eb',
@@ -221,7 +178,7 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
                       borderRadius: 999,
                       background: 'rgba(30, 75, 53, 0.11)',
                       color: '#173e2b',
-                      fontSize: '0.84rem',
+                      fontSize: '0.86rem',
                       fontWeight: 600,
                     }}
                   >
@@ -232,18 +189,25 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
             )}
 
             {currentCard.notes && (
-              <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.9rem' }}>
+              <ul style={{ margin: 0, paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.95rem', lineHeight: 1.55 }}>
                 {currentCard.notes.map((n, idx) => (
                   <li key={idx}>{n}</li>
                 ))}
               </ul>
             )}
 
-            <div style={{ marginTop: 12, textAlign: 'right', fontSize: '0.8rem', fontWeight: 700, color: '#1b4a33' }}>
-              Tap to open Reference Card →
+            <div style={{ marginTop: 14, display: 'flex', justifyContent: 'flex-end' }}>
+              <button
+                type="button"
+                className="folio-btn-primary"
+                onClick={() => onOpenCard(cards, safeIdx)}
+              >
+                <span>Open reference card</span>
+                <ArrowRight size={15} />
+              </button>
             </div>
           </div>
-        </div>
+        </article>
       )}
 
       {/* Full Grid of All Cards in Active Category */}
@@ -258,19 +222,19 @@ export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) =
           <button
             key={card.id}
             type="button"
-            className="folio-card"
+            className="folio-card folio-card-interactive"
             onClick={() => onOpenCard(cards, idx)}
             style={{
-              padding: 14,
+              padding: 15,
               textAlign: 'left',
               borderColor: idx === safeIdx ? 'var(--app-border-strong)' : 'var(--app-border)',
             }}
           >
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.72rem', color: 'var(--app-ink-muted)', marginBottom: 4 }}>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.73rem', color: 'var(--app-ink-muted)', marginBottom: 4 }}>
               {card.unit} · #{idx + 1}
             </div>
-            <div style={{ fontWeight: 700, fontSize: '0.9rem', marginBottom: 4 }}>{card.title}</div>
-            <div style={{ fontSize: '0.78rem', color: 'var(--app-ink-secondary)', lineHeight: 1.4 }}>
+            <div style={{ fontWeight: 700, fontSize: '0.94rem', marginBottom: 4 }}>{card.title}</div>
+            <div style={{ fontSize: '0.82rem', color: 'var(--app-ink-secondary)', lineHeight: 1.45 }}>
               {card.subtitle}
             </div>
           </button>

@@ -111,23 +111,26 @@ function buildUnifiedBank(
   rows: RawSubjectMergedRow[],
   papers: Array<{ id: string; year: number; exam: string; date?: string | null; sem?: string | null; semester?: string | null }>
 ): UnifiedQuestionItem[] {
+  const archivedTotal = papers.length;
   const list: UnifiedQuestionItem[] = rows.map((entry, idx) => {
     const hasRepeatEvidence = (entry.years?.length ?? 0) > 0 || (entry.papers?.length ?? 0) > 0;
     const pct = entry.predictionPct;
     const bucket = entry.tier === 'HIGH' && !entry.isNew ? 'HIGH' : 'RANDOM';
 
-    let verdictLabel = 'no repeat data — yaad kar liye to randomly aa sakta hai';
-    if (pct !== null) {
-      if (entry.tier === 'HIGH' && !entry.isNew) {
-        verdictLabel = `${pct}% — ye aa sakta hai`;
-      } else if (entry.tier === 'MEDIUM') {
-        verdictLabel = `${pct}% — aa sakta hai (medium)`;
-      } else {
-        verdictLabel = `${pct}% — random — yaad kar liye to aa sakta hai`;
-      }
+    const citations = entry.rawCitations.length > 0 ? entry.rawCitations : entry.papers;
+    const yearBreakdown = buildGenericYearBreakdown(papers, citations);
+    const distinctIds = new Set<string>();
+    for (const row of yearBreakdown) {
+      for (const hit of row.hits) distinctIds.add(hit.paperId);
     }
 
-    const citations = entry.rawCitations.length > 0 ? entry.rawCitations : entry.papers;
+    const verdictLabel =
+      hasRepeatEvidence && distinctIds.size > 0
+        ? `Appeared in ${distinctIds.size} of ${archivedTotal} archived papers`
+        : hasRepeatEvidence
+          ? `${citations.length} archived paper reference${citations.length === 1 ? '' : 's'}`
+          : 'Question bank / model paper · no archived paper match';
+
     const uTag = entry.unit.toLowerCase().replace(/\s+/g, '');
 
     return {
@@ -150,7 +153,7 @@ function buildUnifiedBank(
       evidence: entry.evidence,
       years: entry.years,
       citations,
-      yearBreakdown: buildGenericYearBreakdown(papers, citations),
+      yearBreakdown,
       repeatCount: citations.length,
       predictionPct: pct,
       hasRepeatEvidence,
@@ -251,7 +254,7 @@ export function getPapersAndRawQuestions(subject: SubjectCode): {
       sem: String(p.sem ?? p.semester ?? 'V'),
       dept: String(p.dept ?? p.department ?? 'CSE'),
       course_code: String(p.course_code ?? ''),
-      max_marks: Number(p.max_marks ?? 60),
+      max_marks: p.max_marks != null ? Number(p.max_marks) : null,
       file: String(p.file ?? ''),
       question_count: Number(p.question_count ?? 0),
       category: classifyCat(exam),

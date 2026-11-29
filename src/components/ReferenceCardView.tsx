@@ -50,7 +50,7 @@ export const ReferenceCardView: React.FC<Props> = ({
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 14 }}>
         <button type="button" className="folio-btn-secondary" onClick={onBack}>
           <ArrowLeft size={16} />
-          <span>Revision Desk</span>
+          <span>Revision notes</span>
         </button>
 
         <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.8rem', color: 'var(--app-ink-secondary)' }}>

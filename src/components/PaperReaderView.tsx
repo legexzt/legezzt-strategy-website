@@ -17,6 +17,7 @@ import {
   getProofPdfById,
   type ProofPageMatch,
 } from '../data/proofCatalog';
+import { SUBJECT_BY_CODE } from '../data/subjectsCatalog';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
@@ -225,6 +226,7 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
       : pagePredictionSummary.tier === 'MEDIUM'
         ? '#ffb84d'
         : '#9aa6b4';
+  const subjectTopicTotal = SUBJECT_BY_CODE.get(docMeta.subject)?.topicCount ?? 0;
 
   const resetZoom = () => {
     setZoomPct(100);
@@ -247,7 +249,7 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
           <button type="button" className="folio-btn-secondary" onClick={onBack}>
             <ArrowLeft size={16} />
-            <span>Proof Library</span>
+            <span>Sources</span>
           </button>
           <h1
             id="paper-reader-heading"
@@ -272,21 +274,23 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
 
           <button
             type="button"
+            aria-pressed={viewMode === 'spread'}
             onClick={() => setViewMode('spread')}
             className={viewMode === 'spread' ? 'folio-btn-primary' : 'folio-btn-secondary'}
             style={{ padding: '7px 11px', fontSize: '0.8rem' }}
           >
             <BookOpen size={14} />
-            <span>Book (Spread)</span>
+            <span>Two pages</span>
           </button>
           <button
             type="button"
+            aria-pressed={viewMode === 'single'}
             onClick={() => setViewMode('single')}
             className={viewMode === 'single' ? 'folio-btn-primary' : 'folio-btn-secondary'}
             style={{ padding: '7px 11px', fontSize: '0.8rem' }}
           >
             <Smartphone size={14} />
-            <span>Mobile (Single)</span>
+            <span>Single page</span>
           </button>
 
           <div
@@ -310,14 +314,16 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
                 setZoomPct(next);
                 if (next <= 100) setPan({ x: 0, y: 0 });
               }}
-              style={{ border: 'none', background: 'transparent', color: 'var(--app-ink)' }}
+              style={{ border: 'none', background: 'transparent', color: 'var(--app-ink)', padding: '4px 6px' }}
             >
               <ZoomOut size={15} />
             </button>
             <button
               type="button"
+              aria-label="Reset zoom"
+              title="Reset zoom"
               onClick={resetZoom}
-              style={{ border: 'none', background: 'transparent', color: 'var(--app-ink)', fontFamily: 'inherit' }}
+              style={{ border: 'none', background: 'transparent', color: 'var(--app-ink)', fontFamily: 'inherit', padding: '4px 6px' }}
             >
               {zoomPct}%
             </button>
@@ -325,7 +331,7 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
               type="button"
               aria-label="Zoom in"
               onClick={() => setZoomPct((z) => Math.min(200, z + 25))}
-              style={{ border: 'none', background: 'transparent', color: 'var(--app-ink)' }}
+              style={{ border: 'none', background: 'transparent', color: 'var(--app-ink)', padding: '4px 6px' }}
             >
               <ZoomIn size={15} />
             </button>
@@ -364,13 +370,13 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
                 }}
               >
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.7rem', color: 'var(--app-ink-muted)' }}>
-                  PAGE {visiblePageNums.join('–')} TOPIC RADAR
+                  PAGE {visiblePageNums.join('–')} TOPIC MATCHES
                 </div>
                 {pagePredictionSummary.matches.map((m) => (
                   <div key={m.topic} style={{ display: 'flex', justifyContent: 'space-between', gap: 8 }}>
                     <span style={{ color: 'var(--app-ink)' }}>{m.topic}</span>
                     <strong style={{ fontFamily: 'var(--font-mono)', flexShrink: 0, color: m.tier === 'HIGH' ? 'var(--badge-high-ink)' : 'var(--badge-med-ink)' }}>
-                      {m.pct !== null ? `${m.pct}%` : 'no data'}
+                      {m.tier}
                     </strong>
                   </div>
                 ))}
@@ -380,9 +386,10 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
             <button
               type="button"
               onClick={() => setShowSquareDetails((v) => !v)}
-              aria-label="Toggle page prediction breakdown"
+              aria-expanded={showSquareDetails}
+              aria-label="Question matches"
               style={{
-                width: 126,
+                width: 136,
                 minHeight: 126,
                 padding: 10,
                 borderRadius: 12,
@@ -399,26 +406,30 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
                 flexShrink: 0,
               }}
             >
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.62rem', opacity: 0.72, letterSpacing: '0.06em' }}>
-                PAGE {visiblePageNums.join('+')} RADAR
+              <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.62rem', opacity: 0.78, letterSpacing: '0.06em' }}>
+                PAGE {visiblePageNums.join('–')} MATCHES
               </span>
               <span
                 style={{
                   fontFamily: 'var(--font-serif)',
-                  fontSize: pagePredictionSummary.pct !== null ? '1.85rem' : '0.95rem',
+                  fontSize: pagePredictionSummary.matches.length > 0 ? '1.7rem' : '0.95rem',
                   fontWeight: 600,
                   lineHeight: 1.05,
                   color: boxAccent,
                 }}
               >
-                {pagePredictionSummary.pct !== null ? `${pagePredictionSummary.pct}%` : 'No repeat data'}
+                {pagePredictionSummary.matches.length > 0
+                  ? `${pagePredictionSummary.matches.length}${subjectTopicTotal > 0 ? ` / ${subjectTopicTotal}` : ''}`
+                  : 'None'}
               </span>
-              <span style={{ fontSize: '0.7rem', lineHeight: 1.2, color: '#e5dfd3' }}>
-                {pagePredictionSummary.verdict}
+              <span style={{ fontSize: '0.72rem', lineHeight: 1.25, color: '#e5dfd3' }}>
+                {pagePredictionSummary.matches.length > 0
+                  ? `matched of ${subjectTopicTotal || docMeta.subject} ${docMeta.subject} topics`
+                  : 'No archived topic matches on this page'}
               </span>
               {pagePredictionSummary.matches.length > 0 && (
-                <span style={{ fontSize: '0.64rem', opacity: 0.75, display: 'inline-flex', alignItems: 'center', gap: 2 }}>
-                  {pagePredictionSummary.matches.length} matched {showSquareDetails ? <ChevronUp size={11} /> : <ChevronDown size={11} />}
+                <span style={{ fontSize: '0.66rem', opacity: 0.8, display: 'inline-flex', alignItems: 'center', gap: 2 }}>
+                  Question matches {showSquareDetails ? <ChevronUp size={11} /> : <ChevronDown size={11} />}
                 </span>
               )}
             </button>
@@ -472,7 +483,7 @@ export const PaperReaderView: React.FC<Props> = ({ paperId, onBack }) => {
               <div style={{ padding: 28, gridColumn: '1 / -1', textAlign: 'center', color: '#1b1e1b' }}>
                 <p>{loadError}</p>
                 <a href={docMeta.pdfUrl} target="_blank" rel="noopener noreferrer" className="folio-btn-primary">
-                  Open Original PDF
+                  Open PDF
                 </a>
               </div>
             ) : viewMode === 'spread' ? (

@@ -1,4 +1,5 @@
 import type { QuestionKind, RankLetter, Tier, UnitName, YearBreakdown } from '../types/befa';
+import { countDistinctPapers } from './citationFormat';
 import type {
   AnswerDifficulty,
   AnswerLength,
@@ -108,6 +109,15 @@ export function saveStudentTheme(theme: ThemeName): void {
   }
 }
 
+export function hasExplicitReducedMotionPreference(): boolean {
+  try {
+    const raw = localStorage.getItem(REDUCED_MOTION_KEY);
+    return raw === 'true' || raw === 'false';
+  } catch {
+    return false;
+  }
+}
+
 export function loadReducedMotionPreference(): boolean {
   try {
     const raw = localStorage.getItem(REDUCED_MOTION_KEY);
@@ -126,6 +136,16 @@ export function saveReducedMotionPreference(val: boolean): void {
   } catch {
     // ignore
   }
+}
+
+export function clearReducedMotionPreference(): boolean {
+  try {
+    localStorage.removeItem(REDUCED_MOTION_KEY);
+  } catch {
+    // ignore
+  }
+  return typeof window !== 'undefined' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
 export function loadMlStudentState(): MlStudentState {
@@ -208,54 +228,57 @@ export function buildTopicAnalysis(
   item: AnalyzableQuestionItem,
   mlState: MlStudentState
 ): TopicStrategicAnalysis {
-  const subjectLabel = item.subject ?? 'BEFA';
+  const subjectLabel = item.subject;
   const activeYears = item.yearBreakdown.filter((y) => y.totalCount > 0);
   const yearList = activeYears.map((y) => String(y.year)).join(', ');
   const mainHits = item.yearBreakdown.reduce((acc, y) => acc + y.mainCount, 0);
   const backlogHits = item.yearBreakdown.reduce((acc, y) => acc + y.backlogCount, 0);
   const combinedHits = item.yearBreakdown.reduce((acc, y) => acc + y.bothCount, 0);
+  const distinctPapers = countDistinctPapers(item.yearBreakdown);
 
   const signalParts: string[] = [];
   if (activeYears.length > 0) {
-    signalParts.push(`appeared in ${activeYears.length} exam year(s) (${yearList})`);
+    signalParts.push(`appeared across ${activeYears.length} exam year(s) (${yearList})`);
   } else {
-    signalParts.push('appears in Question Banks / Model Papers with no extracted past-paper repeat');
+    signalParts.push('listed in Question Banks / Model Papers with no archived paper match');
   }
-  if (item.inImp) signalParts.push('flagged in Question Banks');
+  if (item.inImp) signalParts.push('flagged in faculty Question Banks');
   if (item.inModelPaper) signalParts.push('included in Model Papers');
 
-  const radarLabel =
-    item.predictionPct !== null ? `${item.predictionPct}% radar score` : 'no repeat data';
+  const priorityNote =
+    item.predictionPct !== null
+      ? `historical frequency score ${item.predictionPct}/100 (${distinctPapers} archived paper${distinctPapers === 1 ? '' : 's'})`
+      : 'no archived paper match recorded';
 
   const whyItMatters =
-    `${item.tier} priority (${radarLabel}): ${signalParts.join(', ')}. ` +
-    `Reflects historical paper & faculty bank signals rather than an exam guarantee.`;
+    `${item.tier} priority (${priorityNote}): ${signalParts.join(', ')}. ` +
+    `Based strictly on extracted past papers and question banks; not an exam guarantee.`;
 
   let repeatPattern = '';
   if (item.citations.length === 0) {
-    repeatPattern = `No extracted past-paper hit — surfaced from ${subjectLabel} Question Banks & Model Papers (yaad kar liye to randomly aa sakta hai).`;
+    repeatPattern = `No match in archived past papers — sourced from ${subjectLabel} Question Banks or Model Papers.`;
   } else {
     const splitParts: string[] = [];
     if (mainHits > 0) splitParts.push(`${mainHits} Main/Regular`);
     if (backlogHits > 0) splitParts.push(`${backlogHits} Backlog`);
     if (combinedHits > 0) splitParts.push(`${combinedHits} Main & Backlog`);
     const breakdown = splitParts.length > 0 ? ` [${splitParts.join(' · ')}]` : '';
-    repeatPattern = `${item.repeatCount} total hit(s) across ${activeYears.length} year(s)${breakdown}: ${item.citations.join(', ')}.`;
+    repeatPattern = `${distinctPapers} archived paper(s) (${item.repeatCount} total hit${item.repeatCount === 1 ? '' : 's'} across ${activeYears.length} year(s))${breakdown}: ${item.citations.join(', ')}.`;
   }
 
   const paperWeightInsight =
     item.kind === 'SAQ'
-      ? `2-mark Part A item (${item.co}, ${item.btl}). Part A contains compulsory short-answer questions — concise exact definitions lock quick marks.`
-      : `${item.marks}-mark Part B essay (${item.co}, ${item.btl}). Part B lets you choose one essay per unit block, making ${item.unit} ${item.marks}M mastery high-leverage.`;
+      ? `2-mark Part A item (${item.co}, ${item.btl}). Part A contains compulsory short-answer questions — concise, exact definitions help cover full 2 marks.`
+      : `${item.marks}-mark Part B essay (${item.co}, ${item.btl}). Part B offers unit-level choices, so solid mastery of one core topic in ${item.unit} prepares an essay option.`;
 
   const opens = mlState.topicOpenCounts[item.topicId] ?? 0;
   const views = mlState.answerViewCounts[item.topicId] ?? 0;
   const isRevised = mlState.revisedTopicIds.includes(item.topicId);
   const studyConfidenceNote = isRevised
-    ? `Marked revised in your profile (${views} answer view(s), ${opens} inspection(s)). Revisit once before exam day.`
+    ? `Marked revised in your browser profile (${views} answer view(s), ${opens} detail inspection(s)). Revisit once before exam day.`
     : views > 0
-      ? `You opened this answer ${views} time(s). Mark it Revised once you can recall the core points without peeking.`
-      : 'Not opened yet in this browser session. Inspect repeat history and read in your preferred difficulty mode.';
+      ? `Opened ${views} time(s). Mark as revised once you can recall the key points cleanly without notes.`
+      : 'Not opened yet in this session. Inspect past-paper appearances and review in your chosen format.';
 
   return {
     whyItMatters,

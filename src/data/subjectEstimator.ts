@@ -5,11 +5,11 @@ import osJson from '@data/OS_analysis.json';
 import {
   computeBefaEstimator,
   computeBefaUnitProjection,
-  getRankForMarks,
+  getCoverageBand,
   getTopicIdsForPreset,
 } from './estimator';
 import { UNITS } from './befaData';
-import type { EstimatorSummary, PaperBacktestResult, PaperCategory, RankLetter, Tier, UnitName } from '../types/befa';
+import type { EstimatorSummary, PaperBacktestResult, PaperCategory, Tier, UnitName } from '../types/befa';
 import type { SubjectCode } from '../types/app';
 import type { SubjectUnitProjection } from '../types/subjectBank';
 
@@ -243,28 +243,23 @@ export function computeGenericSubjectEstimator(
     ? Math.round((paperResults.reduce((a, b) => a + b.laqMatched, 0) / paperResults.length) * 10) / 10
     : 0;
 
-  // Honest estimate capped below 60; fallback proportional calculation when paper tags are coarse
-  const markShare = totalMarkWeight > 0 ? selectedMarkWeight / totalMarkWeight : 0;
-  const baselineFromWeight = Math.round(markShare * 56);
-  const effectiveAvg = avgBacktest > 0 ? avgBacktest : baselineFromWeight;
-  const rawConfirmed = Math.round(effectiveAvg * (0.76 + 0.21 * markShare));
-  const confirmedMarks = selectedTopicCount === 0 ? 0 : Math.min(57, Math.max(2, rawConfirmed));
-  const rankInfo = getRankForMarks(confirmedMarks);
+  const band = getCoverageBand(selectedTopicCount, topics.length, paperResults.length);
 
   return {
     selectedTopicCount,
     totalTopicCount: topics.length,
     selectedMarkWeight,
     totalMarkWeight,
-    confirmedMarks,
-    rank: rankInfo.rank as RankLetter,
-    rankTitle: rankInfo.title,
-    rankVerdict: rankInfo.verdict,
+    coverageBandLabel: band.label,
+    coverageNote: band.note,
     minBacktest,
     avgBacktest,
     maxBacktest,
     saqAvgBacktest,
     laqAvgBacktest,
+    paperCount: paperResults.length,
+    calculationNote:
+      `Matches ${selectedTopicCount} of ${topics.length} syllabus topics against ${paperResults.length} archived paper(s). Part A is capped at 12M and Part B at 48M (reflecting best 4 of 6 essay blocks in a 60M SEE scheme). Historical overlap is descriptive, not predictive.`,
     unitCoverage,
     paperResults,
   };
@@ -283,26 +278,19 @@ export function computeSubjectUnitProjection(
     .filter(({ t }) => normalizeUnit(t.unit) === unit);
   const unitIds = new Set(unitTopics.map((x) => x.id));
   const unitSummary = computeGenericSubjectEstimator(code, 'ALL', unitIds);
-
-  const combinedIds = new Set(unitIds);
-  topics.forEach((t, idx) => {
-    if (t.tier === 'HIGH') combinedIds.add(`${code.toLowerCase()}-topic-${idx}`);
-  });
-  const combinedSummary = computeGenericSubjectEstimator(code, 'ALL', combinedIds);
-
   const highCount = unitTopics.filter((x) => x.t.tier === 'HIGH').length;
-  const baseMarks = Math.max(unitSummary.confirmedMarks, 10 + Math.min(6, highCount));
-  const unitRankInfo = getRankForMarks(baseMarks);
 
   return {
     unit,
     unitTopicsCount: unitTopics.length,
     highTopicsCount: highCount,
-    unitStandaloneMarks: baseMarks,
-    unitStandaloneRank: unitRankInfo.rank,
-    unitWithCoreHighMarks: combinedSummary.confirmedMarks,
-    unitWithCoreHighRank: combinedSummary.rank,
-    avgUnitPaperContribution: unitSummary.avgBacktest || baseMarks,
-    note: `Studying ${unit} alone covers ~${baseMarks}/60 (Rank ${unitRankInfo.rank} — one unit is ~14M in LR24 SEE). Combining ${unit} with all HIGH anchors across Units I–V projects ${combinedSummary.confirmedMarks}/60 → Rank ${combinedSummary.rank}.`,
+    avgUnitPaperMarks: unitSummary.avgBacktest,
+    minUnitPaperMarks: unitSummary.minBacktest,
+    maxUnitPaperMarks: unitSummary.maxBacktest,
+    paperCount: unitSummary.paperCount,
+    note:
+      unitSummary.paperCount > 0 && unitSummary.maxBacktest > 0
+        ? `${unit} covers ${unitTopics.length} syllabus topics (${highCount} HIGH priority). Across ${unitSummary.paperCount} archived papers, matched topics accounted for ${unitSummary.minBacktest}–${unitSummary.maxBacktest} marks per paper (avg ${unitSummary.avgBacktest}M).`
+        : `${unit} covers ${unitTopics.length} syllabus topics (${highCount} HIGH priority). Individual archived paper mark totals vary by optional block pairing.`,
   };
 }

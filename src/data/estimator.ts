@@ -8,57 +8,12 @@ import {
 import type {
   EstimatorSummary,
   PaperBacktestResult,
-  RankLetter,
   Tier,
   UnitName,
 } from '../types/befa';
+import type { SubjectUnitProjection } from '../types/subjectBank';
 
 export type StudyPreset = 'HIGH' | 'HIGH_MEDIUM' | 'ALL' | 'CUSTOM';
-
-const RANK_BANDS: Array<{ min: number; rank: RankLetter; title: string; verdict: string }> = [
-  {
-    min: 54,
-    rank: 'S',
-    title: 'Paper-Mastery Lock',
-    verdict:
-      'Covers every high-yield repeat plus medium/wildcard buffers across all 5 units — ready to target 54–58/60.',
-  },
-  {
-    min: 46,
-    rank: 'A',
-    title: 'Distinction Territory',
-    verdict:
-      'Locks down the 24 HIGH-tier core topics across all units; strong shot at 46–53/60 if pattern holds.',
-  },
-  {
-    min: 38,
-    rank: 'B',
-    title: 'Safe First-Class Zone',
-    verdict:
-      'Solid grasp of multiple units; adding remaining HIGH SAQs/LAQs pushes this cleanly into Rank A/S.',
-  },
-  {
-    min: 30,
-    rank: 'C',
-    title: 'Mid-Band Pass Zone',
-    verdict:
-      'Clears passing threshold comfortably, though unexpected unit splits in Part B could trim choice.',
-  },
-  {
-    min: 24,
-    rank: 'D',
-    title: 'Borderline Pass Zone',
-    verdict:
-      'Near the 40% SEE pass mark (24/60). Prioritize Unit I–V HIGH LAQs to build safety margin.',
-  },
-  {
-    min: 0,
-    rank: 'E',
-    title: 'High Risk / Incomplete',
-    verdict:
-      'Insufficient unit coverage for a 60-mark SEE paper. Select at least HIGH topics across 4–5 units.',
-  },
-];
 
 export function getTopicIdsForPreset(preset: Exclude<StudyPreset, 'CUSTOM'>): Set<string> {
   const allowed: Set<Tier> =
@@ -71,26 +26,45 @@ export function getTopicIdsForPreset(preset: Exclude<StudyPreset, 'CUSTOM'>): Se
   return new Set(befaTopics.filter((t) => allowed.has(t.tier)).map((t) => t.topicId));
 }
 
-export function getRankForMarks(marks: number): {
-  rank: RankLetter;
-  title: string;
-  verdict: string;
-} {
-  for (const band of RANK_BANDS) {
-    if (marks >= band.min) {
-      return { rank: band.rank, title: band.title, verdict: band.verdict };
-    }
+export function getCoverageBand(
+  selectedCount: number,
+  totalCount: number,
+  paperCount: number
+): { label: string; note: string } {
+  const ratio = totalCount > 0 ? selectedCount / totalCount : 0;
+  if (selectedCount === 0) {
+    return {
+      label: 'No topics selected',
+      note: `Select a topic preset above to inspect historical overlap across ${paperCount} archived papers.`,
+    };
   }
-  const last = RANK_BANDS[RANK_BANDS.length - 1];
-  return { rank: last.rank, title: last.title, verdict: last.verdict };
+  if (ratio >= 0.85) {
+    return {
+      label: 'Full archive selection',
+      note: 'Covers all or nearly all cataloged syllabus topics. Past-paper overlap measures historical recurrence, not a future exam guarantee.',
+    };
+  }
+  if (ratio >= 0.55) {
+    return {
+      label: 'High + core selection',
+      note: 'Combines recurring multi-year topics with supporting medium-priority concepts from archived papers and faculty banks.',
+    };
+  }
+  if (ratio >= 0.25) {
+    return {
+      label: 'Recurring core subset',
+      note: 'Focuses on multi-year recurring topics (HIGH tier). Narrower coverage increases risk if Part B choices emphasize other topics.',
+    };
+  }
+  return {
+    label: 'Single-unit / narrow subset',
+    note: 'A single unit or small subset covers only a portion of Part A and Part B options in archived papers.',
+  };
 }
 
 /**
- * Computes marks out of 60 directly from BEFA_analysis.json:
- * - Backtests the selected topics against all 6 real LR21 papers (P1..P6)
- *   using the official 60M Lords SEE rule: 6x2M SAQs (12M) + best 4 of 6 LAQs (48M).
- * - Derives a conservative LR24 confirmed estimate factoring in unstudied syllabus marks
- *   and the honest limit that Dec 2026 is the first LR24 V-sem SEE.
+ * Computes transparent historical backtest ranges across the 6 archived LR21 BEFA papers
+ * using the 60M SEE scoring ceiling: 6x2M SAQs (12M) + best 4 of 6 Part B unit blocks (48M).
  */
 export function computeBefaEstimator(selectedTopicIds: Set<string>): EstimatorSummary {
   const totalTopicCount = befaTopics.length;
@@ -173,68 +147,45 @@ export function computeBefaEstimator(selectedTopicIds: Set<string>): EstimatorSu
       ) / 10
     : 0;
 
-  // Conservative LR24 Confirmed Estimate (never guarantees 60/60 due to honest_limits)
-  const markShare = totalMarkWeight > 0 ? selectedMarkWeight / totalMarkWeight : 0;
-  const rawConfirmed = Math.round(avgBacktest * (0.72 + 0.25 * markShare));
-  const confirmedMarks = selectedTopicCount === 0 ? 0 : Math.min(58, rawConfirmed);
-
-  const rankInfo = getRankForMarks(confirmedMarks);
+  const band = getCoverageBand(selectedTopicCount, totalTopicCount, befaPapers.length);
 
   return {
     selectedTopicCount,
     totalTopicCount,
     selectedMarkWeight,
     totalMarkWeight,
-    confirmedMarks,
-    rank: rankInfo.rank,
-    rankTitle: rankInfo.title,
-    rankVerdict: rankInfo.verdict,
+    coverageBandLabel: band.label,
+    coverageNote: band.note,
     minBacktest,
     avgBacktest,
     maxBacktest,
     saqAvgBacktest,
     laqAvgBacktest,
+    paperCount: befaPapers.length,
+    calculationNote:
+      `Matches ${selectedTopicCount} selected syllabus topics against all ${befaPapers.length} archived LR21 BEFA papers (P1–P6). For each paper, Part A SAQs (up to 12M) and Part B essay blocks (capped at 48M per best-4-of-6 SEE rules) are summed, giving min–avg–max coverage.`,
     unitCoverage,
     paperResults,
   };
 }
 
-export interface UnitRankProjection {
-  unit: UnitName;
-  unitTopicsCount: number;
-  highTopicsCount: number;
-  unitStandaloneMarks: number;
-  unitStandaloneRank: RankLetter;
-  unitWithCoreHighMarks: number;
-  unitWithCoreHighRank: RankLetter;
-  avgUnitPaperContribution: number;
-  note: string;
-}
-
 /**
- * Computes honest mark + Rank (S..E) projection when a student opens a specific Unit,
- * derived strictly from BEFA_analysis.json backtesting across all 6 LR21 papers.
+ * Computes historical past-paper coverage summary for a single BEFA unit.
  */
-export function computeBefaUnitProjection(unit: UnitName): UnitRankProjection {
+export function computeBefaUnitProjection(unit: UnitName): SubjectUnitProjection {
   const unitTopics = befaTopics.filter((t) => t.unit === unit);
   const unitIds = new Set(unitTopics.map((t) => t.topicId));
   const unitSummary = computeBefaEstimator(unitIds);
-
-  const highPlusUnitIds = new Set(unitIds);
-  for (const t of befaTopics) {
-    if (t.tier === 'HIGH') highPlusUnitIds.add(t.topicId);
-  }
-  const combinedSummary = computeBefaEstimator(highPlusUnitIds);
+  const highCount = unitTopics.filter((t) => t.tier === 'HIGH').length;
 
   return {
     unit,
     unitTopicsCount: unitTopics.length,
-    highTopicsCount: unitTopics.filter((t) => t.tier === 'HIGH').length,
-    unitStandaloneMarks: unitSummary.confirmedMarks,
-    unitStandaloneRank: unitSummary.rank,
-    unitWithCoreHighMarks: combinedSummary.confirmedMarks,
-    unitWithCoreHighRank: combinedSummary.rank,
-    avgUnitPaperContribution: unitSummary.avgBacktest,
-    note: `Studying ${unit} alone covers ~${unitSummary.avgBacktest}/60 avg across LR21 papers (${unitSummary.confirmedMarks}/60 conservative → Rank ${unitSummary.rank}). Pairing ${unit} with all HIGH anchors across Units I–V projects ${combinedSummary.confirmedMarks}/60 → Rank ${combinedSummary.rank}.`,
+    highTopicsCount: highCount,
+    avgUnitPaperMarks: unitSummary.avgBacktest,
+    minUnitPaperMarks: unitSummary.minBacktest,
+    maxUnitPaperMarks: unitSummary.maxBacktest,
+    paperCount: unitSummary.paperCount,
+    note: `${unit} includes ${unitTopics.length} syllabus topics (${highCount} HIGH priority). Across ${unitSummary.paperCount} archived LR21 BEFA papers, questions from this unit matched ${unitSummary.minBacktest}–${unitSummary.maxBacktest} marks per paper (avg ${unitSummary.avgBacktest}M).`,
   };
 }

@@ -37,7 +37,7 @@ export const UNIT1_LAQ_ANSWERS: Record<string, AnswerSpec> = {
       },
     ],
     examTip:
-      'For a 12M answer, draw the Business Entities tree + include the 5-row Comparison Matrix to lock full marks.',
+      'For a 12M answer, draw the Business Entities tree + include the 5-row Comparison Matrix for a complete response.',
   },
 
   'Business Cycle - meaning, features and phases': {

@@ -216,7 +216,7 @@ export const AI_ANSWERS: Record<string, AnswerSpec> = {
 
   // ================= UNIT II =================
   'A* Search algorithm — explain with an example / apply to a graph problem': {
-    verifiedLabel: 'Top 87% Radar Anchor (Unit II)',
+    verifiedLabel: 'Recurring Core Topic (Unit II)',
     summary:
       'A* Search is the most widely used informed best-first search algorithm. It evaluates each node n using f(n) = g(n) + h(n), combining actual path cost from the start with an admissible heuristic estimate to the goal.',
     sections: [

@@ -1,33 +1,37 @@
-import React, { useEffect, useState } from 'react';
-import { getProofPdfsForSubject } from './data/proofCatalog';
+import React, { useCallback, useEffect, useState } from 'react';
+import { getProofPdfById, getProofPdfsForSubject } from './data/proofCatalog';
+import { buildAllRevisionCards } from './data/revisionDeckBuilder';
 import { getQuestionsForSubject } from './data/subjectBankRegistry';
 import { SUBJECT_BY_CODE } from './data/subjectsCatalog';
 import {
   DEFAULT_OWNER_CONFIG,
   appendMlEvent,
+  clearReducedMotionPreference,
+  hasExplicitReducedMotionPreference,
   loadMlStudentState,
-  loadOwnerPublishedConfig,
   loadReducedMotionPreference,
   loadStudentTheme,
   saveMlStudentState,
-  saveOwnerPublishedConfig,
   saveReducedMotionPreference,
   saveStudentTheme,
   updateLastUnit,
   updatePreferredModes,
-  updateTargetGrade,
 } from './data/mlEngine';
-import type { QuestionKind, RankLetter, UnitName } from './types/befa';
+import type { UnitName } from './types/befa';
 import type {
   AnswerDifficulty,
   AnswerLength,
   MlStudentState,
-  OwnerConfig,
   ScreenId,
   SubjectCode,
   ThemeName,
 } from './types/app';
 import type { UnifiedQuestionItem } from './types/subjectBank';
+import {
+  buildDocumentTitle,
+  parseHashRoute,
+  serializeHashRoute,
+} from './utils/hashRouter';
 import { AppShell } from './components/AppShell';
 import { EntranceView } from './components/EntranceView';
 import { ExamAnswerView } from './components/ExamAnswerView';
@@ -35,7 +39,7 @@ import { ModelPapersView } from './components/ModelPapersView';
 import { MyPreparationView } from './components/MyPreparationView';
 import { PaperReaderView } from './components/PaperReaderView';
 import { ProofLibraryView } from './components/ProofLibraryView';
-import { QuestionBankView } from './components/QuestionBankView';
+import { QuestionBankView, type QuestionKindFilter } from './components/QuestionBankView';
 import { ReferenceCardView, type ReferenceCardPayload } from './components/ReferenceCardView';
 import { RevisionDeskView } from './components/RevisionDeskView';
 import { SettingsView } from './components/SettingsView';
@@ -44,46 +48,150 @@ import { SubjectCoversView } from './components/SubjectCoversView';
 import { SubjectDashboardView } from './components/SubjectDashboardView';
 
 export const App: React.FC = () => {
-  const [publishedOwnerConfig, setPublishedOwnerConfig] = useState<OwnerConfig>(() =>
-    loadOwnerPublishedConfig()
-  );
-  const [previewOwnerConfig, setPreviewOwnerConfig] = useState<OwnerConfig | null>(null);
-  const activeOwnerConfig = previewOwnerConfig ?? publishedOwnerConfig;
-
+  const [mlState, setMlState] = useState<MlStudentState>(() => loadMlStudentState());
   const [theme, setTheme] = useState<ThemeName>(() =>
-    loadStudentTheme(publishedOwnerConfig.defaultTheme)
+    loadStudentTheme(DEFAULT_OWNER_CONFIG.defaultTheme)
   );
   const [reducedMotion, setReducedMotion] = useState<boolean>(() =>
     loadReducedMotionPreference()
   );
+  const [motionIsExplicit, setMotionIsExplicit] = useState<boolean>(() =>
+    hasExplicitReducedMotionPreference()
+  );
 
-  const [mlState, setMlState] = useState<MlStudentState>(() => loadMlStudentState());
-  const [screen, setScreen] = useState<ScreenId>('entrance');
-  const [activeSubject, setActiveSubject] = useState<SubjectCode>('BEFA');
-  const [selectedUnit, setSelectedUnit] = useState<UnitName>(mlState.lastActiveUnit || 'Unit II');
-  const [selectedKind, setSelectedKind] = useState<QuestionKind>('LAQ');
-  const [activeQuestionId, setActiveQuestionId] = useState<string | null>(null);
-  const [answerItem, setAnswerItem] = useState<UnifiedQuestionItem | null>(null);
+  // Resolve initial route cleanly from window.location.hash so refresh & deep-links preserve context
+  const [initialRoute] = useState(() => {
+    const defaults = {
+      activeSubject: 'BEFA' as SubjectCode,
+      selectedUnit: (mlState.lastActiveUnit || 'Unit I') as UnitName,
+      selectedKind: 'ALL' as QuestionKindFilter,
+      proofPaperId: 'befa-mp-1',
+    };
+    return parseHashRoute(window.location.hash, defaults);
+  });
+
+  const [screen, setScreen] = useState<ScreenId>(initialRoute.screen);
+  const [activeSubject, setActiveSubject] = useState<SubjectCode>(
+    initialRoute.activeSubject ?? 'BEFA'
+  );
+  const [selectedUnit, setSelectedUnit] = useState<UnitName>(
+    initialRoute.selectedUnit ?? mlState.lastActiveUnit ?? 'Unit I'
+  );
+  const [selectedKind, setSelectedKind] = useState<QuestionKindFilter>(
+    initialRoute.selectedKind ?? 'ALL'
+  );
+  const [activeQuestionId, setActiveQuestionId] = useState<string | null>(
+    initialRoute.activeQuestionId ?? null
+  );
+  const [answerItem, setAnswerItem] = useState<UnifiedQuestionItem | null>(() => {
+    if (initialRoute.screen === 'answer' && initialRoute.activeQuestionId) {
+      const subj = initialRoute.activeSubject ?? 'BEFA';
+      return (
+        getQuestionsForSubject(subj).find((q) => q.id === initialRoute.activeQuestionId) ?? null
+      );
+    }
+    return null;
+  });
   const [returnScreen, setReturnScreen] = useState<ScreenId>('question-bank');
   const [savedScrollY, setSavedScrollY] = useState<number>(0);
 
-  const [refCards, setRefCards] = useState<ReferenceCardPayload[]>([]);
-  const [refIndex, setRefIndex] = useState<number>(0);
-  const [proofPaperId, setProofPaperId] = useState<string>('befa-mp-1');
+  const [refCards, setRefCards] = useState<ReferenceCardPayload[]>(() =>
+    initialRoute.screen === 'reference-card'
+      ? buildAllRevisionCards(initialRoute.activeSubject ?? 'BEFA')
+      : []
+  );
+  const [refIndex, setRefIndex] = useState<number>(initialRoute.refIndex ?? 0);
+  const [proofPaperId, setProofPaperId] = useState<string>(
+    initialRoute.proofPaperId ?? 'befa-mp-1'
+  );
 
-  // Apply active theme + reduced motion attributes to <html> for seamless CSS tokens
+  // Sync theme & reduced-motion attributes to <html>
   useEffect(() => {
     const root = document.documentElement;
     root.setAttribute('data-theme', theme);
     root.setAttribute('data-reduced-motion', String(reducedMotion));
-    root.style.setProperty('--owner-accent', activeOwnerConfig.accentColor);
-    root.style.setProperty('--rear-light-strength', String(activeOwnerConfig.rearLightStrength / 100));
-  }, [theme, reducedMotion, activeOwnerConfig]);
+  }, [theme, reducedMotion]);
 
-  // Persist ML state changes cleanly
+  // Listen to OS prefers-reduced-motion changes when student hasn't explicitly overridden
+  useEffect(() => {
+    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    if (!mq) return;
+    const handleOsChange = (e: MediaQueryListEvent) => {
+      if (!hasExplicitReducedMotionPreference()) {
+        setReducedMotion(e.matches);
+      }
+    };
+    mq.addEventListener('change', handleOsChange);
+    return () => mq.removeEventListener('change', handleOsChange);
+  }, []);
+
+  // Persist study state cleanly
   useEffect(() => {
     saveMlStudentState(mlState);
   }, [mlState]);
+
+  // Synchronize URL hash and page <title> on route state updates
+  useEffect(() => {
+    const nextHash = serializeHashRoute({
+      screen,
+      activeSubject,
+      selectedUnit,
+      selectedKind,
+      activeQuestionId: answerItem?.id ?? activeQuestionId,
+      proofPaperId,
+      refIndex,
+    });
+    if (window.location.hash !== nextHash) {
+      window.history.pushState(null, '', nextHash);
+    }
+
+    const detail =
+      screen === 'answer' && answerItem
+        ? answerItem.topicName
+        : screen === 'paper-reader'
+          ? getProofPdfById(proofPaperId)?.title
+          : screen === 'reference-card' && refCards[refIndex]
+            ? refCards[refIndex].title
+            : undefined;
+    document.title = buildDocumentTitle(screen, activeSubject, detail);
+  }, [screen, activeSubject, selectedUnit, selectedKind, activeQuestionId, answerItem, proofPaperId, refIndex, refCards]);
+
+  // Support browser Back / Forward via hashchange
+  const applyHashRoute = useCallback(() => {
+    const parsed = parseHashRoute(window.location.hash, {
+      activeSubject,
+      selectedUnit,
+      selectedKind,
+      proofPaperId,
+    });
+    const nextSubj = parsed.activeSubject ?? activeSubject;
+    if (parsed.activeSubject) setActiveSubject(parsed.activeSubject);
+    if (parsed.selectedUnit) setSelectedUnit(parsed.selectedUnit);
+    if (parsed.selectedKind) setSelectedKind(parsed.selectedKind);
+    if (parsed.proofPaperId) setProofPaperId(parsed.proofPaperId);
+
+    if (parsed.screen === 'answer') {
+      const qid = parsed.activeQuestionId;
+      const found = qid ? getQuestionsForSubject(nextSubj).find((q) => q.id === qid) ?? null : null;
+      setAnswerItem(found);
+      setActiveQuestionId(found?.id ?? qid ?? null);
+      setScreen(found ? 'answer' : 'question-bank');
+      return;
+    }
+
+    if (parsed.screen === 'reference-card') {
+      const deck = buildAllRevisionCards(nextSubj);
+      setRefCards(deck);
+      setRefIndex(Math.min(parsed.refIndex ?? 0, Math.max(0, deck.length - 1)));
+    }
+
+    setScreen(parsed.screen);
+  }, [activeSubject, selectedUnit, selectedKind, proofPaperId]);
+
+  useEffect(() => {
+    window.addEventListener('hashchange', applyHashRoute);
+    return () => window.removeEventListener('hashchange', applyHashRoute);
+  }, [applyHashRoute]);
 
   const handleEntranceComplete = (enteredName: string) => {
     setMlState((prev) =>
@@ -96,7 +204,7 @@ export const App: React.FC = () => {
         {
           type: 'visit',
           subject: activeSubject,
-          detail: enteredName,
+          detail: enteredName || 'guest',
         }
       )
     );
@@ -104,21 +212,35 @@ export const App: React.FC = () => {
     window.scrollTo(0, 0);
   };
 
-  const handleSelectSubject = (code: SubjectCode) => {
+  const handleSelectSubject = (code: SubjectCode, keepScreen?: ScreenId) => {
     setActiveSubject(code);
     setActiveQuestionId(null);
     setAnswerItem(null);
     setSelectedUnit('Unit I');
+    setSelectedKind('ALL');
     setMlState((prev) => updateLastUnit(prev, 'Unit I'));
     const docs = getProofPdfsForSubject(code);
     if (docs[0]) setProofPaperId(docs[0].id);
-    setScreen('dashboard');
+
+    const target: ScreenId =
+      keepScreen &&
+      ['dashboard', 'question-bank', 'model-papers', 'revision-desk', 'study-planner', 'my-preparation', 'proof-library'].includes(
+        keepScreen
+      )
+        ? keepScreen
+        : keepScreen === 'answer'
+          ? 'question-bank'
+          : keepScreen === 'reference-card'
+            ? 'revision-desk'
+            : 'dashboard';
+
+    setScreen(target);
     window.scrollTo(0, 0);
   };
 
   const handleNavigate = (
     nextScreen: ScreenId,
-    opts?: { unit?: UnitName; kind?: QuestionKind }
+    opts?: { unit?: UnitName; kind?: 'SAQ' | 'LAQ' }
   ) => {
     if (opts?.unit) {
       setSelectedUnit(opts.unit);
@@ -168,7 +290,6 @@ export const App: React.FC = () => {
     setAnswerItem(item);
     setActiveQuestionId(item.id);
     setSelectedUnit(item.unit);
-    setSelectedKind(item.kind);
     setMlState((prev) => {
       const nextViews = (prev.answerViewCounts[item.topicId] ?? 0) + 1;
       return appendMlEvent(
@@ -188,7 +309,6 @@ export const App: React.FC = () => {
     window.scrollTo(0, 0);
   };
 
-  // Preserve exact scroll position when returning from Exam Answer back to Question Bank / Model Papers
   const handleBackFromAnswer = () => {
     setScreen(returnScreen);
     window.requestAnimationFrame(() => {
@@ -232,17 +352,23 @@ export const App: React.FC = () => {
 
   const handleToggleReducedMotion = (val: boolean) => {
     setReducedMotion(val);
+    setMotionIsExplicit(true);
     saveReducedMotionPreference(val);
   };
 
-  // Top edge MUST remain completely empty during entrance & name entry (Visual Brief §3)
+  const handleResetReducedMotion = () => {
+    const osVal = clearReducedMotionPreference();
+    setMotionIsExplicit(false);
+    setReducedMotion(osVal);
+  };
+
   if (screen === 'entrance') {
     return (
       <div className="app-root">
         <EntranceView
           initialName={mlState.studentName}
           reducedMotion={reducedMotion}
-          ownerConfig={activeOwnerConfig}
+          ownerConfig={DEFAULT_OWNER_CONFIG}
           onComplete={handleEntranceComplete}
         />
       </div>
@@ -253,20 +379,24 @@ export const App: React.FC = () => {
     const base: Array<{ label: string; screen?: ScreenId }> = [
       { label: 'Subjects', screen: 'subjects' },
     ];
-    if (screen === 'subjects') return [{ label: 'Your subjects' }];
+    if (screen === 'subjects') return [{ label: 'Subjects' }];
     if (screen === 'settings') return [...base, { label: 'Settings' }];
-    if (screen === 'proof-library') return [...base, { label: 'Proof Library' }];
+    if (screen === 'proof-library') return [...base, { label: 'Sources' }];
     if (screen === 'paper-reader') {
+      const docTitle = getProofPdfById(proofPaperId)?.title ?? proofPaperId;
       return [
         ...base,
-        { label: 'Proof Library', screen: 'proof-library' },
-        { label: `Paper ${proofPaperId}` },
+        { label: 'Sources', screen: 'proof-library' },
+        { label: docTitle },
       ];
     }
     base.push({ label: activeSubject, screen: 'dashboard' });
-    if (screen === 'dashboard') return base;
-    if (screen === 'question-bank') return [...base, { label: `${selectedUnit} · ${selectedKind}` }];
-    if (screen === 'model-papers') return [...base, { label: 'Model & Past Papers' }];
+    if (screen === 'dashboard') return [...base, { label: 'Overview' }];
+    if (screen === 'question-bank') {
+      const kindSuffix = selectedKind === 'ALL' ? '' : ` · ${selectedKind}`;
+      return [...base, { label: 'Question bank' }, { label: `${selectedUnit}${kindSuffix}` }];
+    }
+    if (screen === 'model-papers') return [...base, { label: 'Past papers' }];
     if (screen === 'answer' && answerItem) {
       return [
         ...base,
@@ -274,12 +404,12 @@ export const App: React.FC = () => {
         { label: answerItem.topicName },
       ];
     }
-    if (screen === 'revision-desk') return [...base, { label: 'Revision Desk' }];
+    if (screen === 'revision-desk') return [...base, { label: 'Revision notes' }];
     if (screen === 'reference-card') {
-      return [...base, { label: 'Revision Desk', screen: 'revision-desk' }, { label: 'Reference Card' }];
+      return [...base, { label: 'Revision notes', screen: 'revision-desk' }, { label: 'Reference card' }];
     }
-    if (screen === 'study-planner') return [...base, { label: 'Study Plan' }];
-    if (screen === 'my-preparation') return [...base, { label: 'My Preparation' }];
+    if (screen === 'study-planner') return [...base, { label: 'Study plan' }];
+    if (screen === 'my-preparation') return [...base, { label: 'Study progress' }];
     return base;
   };
 
@@ -289,15 +419,14 @@ export const App: React.FC = () => {
         activeScreen={screen}
         activeSubject={activeSubject}
         studentName={mlState.studentName}
-        ownerConfig={activeOwnerConfig}
         breadcrumbs={buildBreadcrumbs()}
         onNavigate={(s) => handleNavigate(s)}
+        onSelectSubject={(code) => handleSelectSubject(code, screen)}
       >
         {screen === 'subjects' && (
           <SubjectCoversView
             studentName={mlState.studentName}
-            ownerConfig={activeOwnerConfig}
-            onSelectSubject={handleSelectSubject}
+            onSelectSubject={(code) => handleSelectSubject(code)}
           />
         )}
 
@@ -305,9 +434,8 @@ export const App: React.FC = () => {
           <SubjectDashboardView
             subjectCode={activeSubject}
             mlState={mlState}
-            ownerConfig={activeOwnerConfig}
             onNavigate={handleNavigate}
-            onBackToSubjects={() => handleNavigate('subjects')}
+            onViewAnswer={(item) => handleViewAnswer(item, 'dashboard')}
           />
         )}
 
@@ -324,6 +452,7 @@ export const App: React.FC = () => {
             }}
             onChangeKind={(k) => setSelectedKind(k)}
             onInspectQuestion={handleInspectQuestion}
+            onToggleRevised={handleToggleRevised}
             onViewAnswer={(item) => handleViewAnswer(item, 'question-bank')}
           />
         )}
@@ -346,9 +475,8 @@ export const App: React.FC = () => {
               <SubjectDashboardView
                 subjectCode={activeSubject}
                 mlState={mlState}
-                ownerConfig={activeOwnerConfig}
                 onNavigate={handleNavigate}
-                onBackToSubjects={() => handleNavigate('subjects')}
+                onViewAnswer={(item) => handleViewAnswer(item, 'dashboard')}
               />
             );
           }
@@ -356,7 +484,6 @@ export const App: React.FC = () => {
             <ExamAnswerView
               item={validItem}
               mlState={mlState}
-              ownerConfig={activeOwnerConfig}
               onBack={handleBackFromAnswer}
               onChangeModes={handleChangeModes}
               onToggleRevised={handleToggleRevised}
@@ -379,7 +506,7 @@ export const App: React.FC = () => {
 
         {screen === 'reference-card' && (
           <ReferenceCardView
-            cards={refCards}
+            cards={refCards.length > 0 ? refCards : buildAllRevisionCards(activeSubject)}
             initialIndex={refIndex}
             onBack={() => handleNavigate('revision-desk')}
           />
@@ -405,7 +532,6 @@ export const App: React.FC = () => {
           <MyPreparationView
             subjectCode={activeSubject}
             mlState={mlState}
-            onSelectTargetGrade={(g: RankLetter) => setMlState((prev) => updateTargetGrade(prev, g))}
             onResumeUnit={(u) => handleNavigate('question-bank', { unit: u })}
           />
         )}
@@ -415,30 +541,11 @@ export const App: React.FC = () => {
             mlState={mlState}
             activeTheme={theme}
             reducedMotion={reducedMotion}
-            publishedOwnerConfig={publishedOwnerConfig}
-            previewOwnerConfig={previewOwnerConfig}
+            motionIsExplicit={motionIsExplicit}
             onUpdateName={(n) => setMlState((prev) => ({ ...prev, studentName: n }))}
             onSelectTheme={handleSelectTheme}
             onToggleReducedMotion={handleToggleReducedMotion}
-            onOpenProofLibrary={() => handleNavigate('proof-library')}
-            onPreviewOwnerConfig={(cfg) => {
-              setPreviewOwnerConfig(cfg);
-              setTheme(cfg.defaultTheme);
-            }}
-            onPublishOwnerConfig={(cfg) => {
-              setPreviewOwnerConfig(null);
-              setPublishedOwnerConfig(cfg);
-              saveOwnerPublishedConfig(cfg);
-              setTheme(cfg.defaultTheme);
-              saveStudentTheme(cfg.defaultTheme);
-            }}
-            onRestoreOwnerDefaults={() => {
-              setPreviewOwnerConfig(null);
-              saveOwnerPublishedConfig(DEFAULT_OWNER_CONFIG);
-              setPublishedOwnerConfig(DEFAULT_OWNER_CONFIG);
-              setTheme(DEFAULT_OWNER_CONFIG.defaultTheme);
-              saveStudentTheme(DEFAULT_OWNER_CONFIG.defaultTheme);
-            }}
+            onResetReducedMotion={handleResetReducedMotion}
           />
         )}
 

@@ -1,18 +1,16 @@
 import React, { useState } from 'react';
 import { ArrowRight, BookOpen, Calendar, LayoutGrid, List } from 'lucide-react';
 import { SUBJECTS_CATALOG } from '../data/subjectsCatalog';
-import type { OwnerConfig, SubjectCode } from '../types/app';
+import type { SubjectCode } from '../types/app';
 import { SubjectArtwork } from './SubjectArtwork';
 
 interface Props {
   studentName: string;
-  ownerConfig: OwnerConfig;
   onSelectSubject: (code: SubjectCode) => void;
 }
 
 export const SubjectCoversView: React.FC<Props> = ({
   studentName,
-  ownerConfig,
   onSelectSubject,
 }) => {
   const [layoutMode, setLayoutMode] = useState<'grid' | 'list'>('grid');
@@ -26,7 +24,7 @@ export const SubjectCoversView: React.FC<Props> = ({
           justifyContent: 'space-between',
           gap: 16,
           flexWrap: 'wrap',
-          marginBottom: 22,
+          marginBottom: 24,
         }}
       >
         <div>
@@ -34,68 +32,81 @@ export const SubjectCoversView: React.FC<Props> = ({
             style={{
               margin: '0 0 6px',
               fontFamily: 'var(--font-mono)',
-              fontSize: '0.75rem',
-              letterSpacing: '0.1em',
+              fontSize: '0.76rem',
+              letterSpacing: '0.08em',
               textTransform: 'uppercase',
               color: 'var(--app-ink-muted)',
             }}
           >
-            {studentName ? `Welcome back, ${studentName}` : 'Lords B.E. V-Sem LR24'}
+            {studentName ? `${studentName} · B.E. Semester V` : 'Lords B.E. Semester V · LR24'}
           </p>
           <h1
             id="subjects-heading"
             className="serif-heading"
-            style={{ fontSize: 'clamp(1.75rem, 3.2vw, 2.5rem)', margin: 0 }}
+            style={{ fontSize: 'clamp(1.75rem, 3.2vw, 2.45rem)', margin: 0 }}
           >
-            Your subjects
+            Subjects
           </h1>
-          <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.94rem' }}>
-            Your study space for Dec 2026 predictions, unit banks, model papers and revision.
+          <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.96rem', maxWidth: '64ch' }}>
+            Select a subject to study verified question banks, archived past papers, formulas, and revision notes.
           </p>
         </div>
 
-        {/* Desktop Grid / List view switcher */}
         <div
+          role="group"
+          aria-label="Subject layout"
           style={{
             display: 'inline-flex',
             borderRadius: 10,
-            border: '1px solid var(--app-border)',
+            border: '1px solid var(--app-border-strong)',
             background: 'var(--app-surface)',
-            padding: 3,
+            padding: 4,
             gap: 4,
           }}
         >
           <button
             type="button"
-            aria-label="Grid covers view"
+            aria-pressed={layoutMode === 'grid'}
             onClick={() => setLayoutMode('grid')}
             style={{
               border: 'none',
               borderRadius: 8,
-              padding: '7px 11px',
+              padding: '8px 12px',
+              minHeight: 38,
               background: layoutMode === 'grid' ? 'var(--action-primary)' : 'transparent',
               color: layoutMode === 'grid' ? 'var(--action-primary-ink)' : 'var(--app-ink-secondary)',
               display: 'inline-flex',
               alignItems: 'center',
+              gap: 6,
+              fontSize: '0.82rem',
+              fontWeight: 600,
+              cursor: 'pointer',
             }}
           >
-            <LayoutGrid size={16} />
+            <LayoutGrid size={15} />
+            <span>Grid view</span>
           </button>
           <button
             type="button"
-            aria-label="List covers view"
+            aria-pressed={layoutMode === 'list'}
             onClick={() => setLayoutMode('list')}
             style={{
               border: 'none',
               borderRadius: 8,
-              padding: '7px 11px',
+              padding: '8px 12px',
+              minHeight: 38,
               background: layoutMode === 'list' ? 'var(--action-primary)' : 'transparent',
               color: layoutMode === 'list' ? 'var(--action-primary-ink)' : 'var(--app-ink-secondary)',
               display: 'inline-flex',
               alignItems: 'center',
+              gap: 6,
+              fontSize: '0.82rem',
+              fontWeight: 600,
+              cursor: 'pointer',
             }}
           >
-            <List size={16} />
+            <List size={15} />
+            <span>List view</span>
           </button>
         </div>
       </div>
@@ -113,38 +124,17 @@ export const SubjectCoversView: React.FC<Props> = ({
                 style={{
                   display: 'flex',
                   alignItems: 'center',
-                  gap: 8,
+                  gap: 10,
                   marginBottom: 8,
                   flexWrap: 'wrap',
+                  fontFamily: 'var(--font-mono)',
+                  fontSize: '0.76rem',
+                  color: 'rgba(241, 238, 229, 0.78)',
                 }}
               >
-                <span
-                  style={{
-                    fontFamily: 'var(--font-mono)',
-                    fontSize: '0.72rem',
-                    fontWeight: 700,
-                    padding: '2px 8px',
-                    borderRadius: 999,
-                    background: subj.isFullyBuilt
-                      ? 'rgba(110, 247, 189, 0.16)'
-                      : 'rgba(255, 255, 255, 0.1)',
-                    color: subj.isFullyBuilt ? '#7ee8b4' : '#d5dbd5',
-                    border: subj.isFullyBuilt
-                      ? '1px solid rgba(110, 247, 189, 0.35)'
-                      : '1px solid rgba(255,255,255,0.14)',
-                  }}
-                >
-                  {subj.isFullyBuilt ? 'FULL BANK READY' : 'PREVIEW ONLY'}
-                </span>
-                <span
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: 4,
-                    fontSize: '0.75rem',
-                    color: 'rgba(240, 235, 225, 0.68)',
-                  }}
-                >
+                <span style={{ fontWeight: 700, color: '#83C6A6' }}>{subj.code}</span>
+                <span aria-hidden="true">·</span>
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                   <Calendar size={12} />
                   {subj.examDate}
                 </span>
@@ -154,22 +144,24 @@ export const SubjectCoversView: React.FC<Props> = ({
                 style={{
                   margin: 0,
                   fontFamily: 'var(--font-serif)',
-                  fontSize: '1.55rem',
+                  fontSize: '1.48rem',
                   fontWeight: 500,
-                  color: '#f5efe4',
+                  color: '#F1EEE5',
+                  lineHeight: 1.2,
                 }}
               >
-                {subj.code === 'BEFA' ? 'BEFA' : subj.name}
+                {subj.name}
               </h2>
+
               <p
                 style={{
-                  margin: '4px 0 14px',
-                  fontSize: '0.86rem',
-                  color: 'rgba(240, 235, 225, 0.72)',
-                  lineHeight: 1.4,
+                  margin: '8px 0 14px',
+                  fontSize: '0.84rem',
+                  color: 'rgba(241, 238, 229, 0.76)',
+                  lineHeight: 1.45,
                 }}
               >
-                {subj.code === 'BEFA' ? subj.name : `${subj.code} · Core V-Sem Paper`}
+                {subj.papersUsed} archived paper{subj.papersUsed === 1 ? '' : 's'} · {subj.questionsExtracted} extracted past Qs
               </p>
 
               <div
@@ -177,28 +169,26 @@ export const SubjectCoversView: React.FC<Props> = ({
                   display: 'flex',
                   alignItems: 'center',
                   flexWrap: 'wrap',
-                  gap: 10,
-                  fontSize: '0.78rem',
-                  color: 'rgba(240, 235, 225, 0.84)',
+                  gap: 8,
+                  fontSize: '0.8rem',
+                  color: 'rgba(241, 238, 229, 0.88)',
+                  fontVariantNumeric: 'tabular-nums',
                 }}
               >
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                   <BookOpen size={13} />
-                  {subj.unitCount} Units
+                  {subj.unitCount} units
                 </span>
-                <span>·</span>
-                <span>{subj.topicCount} Topics</span>
-                <span>·</span>
-                <span>{subj.questionsExtracted} Past Qs</span>
-                <ArrowRight size={14} style={{ marginLeft: 'auto', opacity: 0.78 }} />
+                <span aria-hidden="true">·</span>
+                <span>{subj.topicCount} syllabus topics</span>
+                <span aria-hidden="true">·</span>
+                <span>{subj.bankQuestionCount} bank questions</span>
+                <ArrowRight size={15} style={{ marginLeft: 'auto', opacity: 0.85 }} />
               </div>
             </div>
 
             <div className="subject-cover-art">
-              <SubjectArtwork
-                code={subj.code}
-                customBefaUrl={ownerConfig.customBefaCoverUrl}
-              />
+              <SubjectArtwork code={subj.code} />
             </div>
           </button>
         ))}
@@ -209,19 +199,13 @@ export const SubjectCoversView: React.FC<Props> = ({
         className="folio-card"
         style={{
           marginTop: 22,
-          padding: '14px 18px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: 14,
-          flexWrap: 'wrap',
-          fontSize: '0.84rem',
+          padding: '15px 18px',
+          fontSize: '0.86rem',
           color: 'var(--app-ink-secondary)',
+          lineHeight: 1.55,
         }}
       >
-        <span>
-          <strong>Honest scope:</strong> Dec 2026 is the first LR24 V-sem SEE. Predictions come strictly from Lords LR21 papers (2023–2025) &amp; verified question banks — pattern-based radar, never a guarantee.
-        </span>
+        <strong style={{ color: 'var(--app-ink)' }}>Archive scope:</strong> Dec 2026 is the first LR24 Semester V SEE sitting. Topic priority tiers and backtest figures are computed strictly from extracted Lords LR21 papers (2023–2025) and official faculty question banks — descriptive historical patterns only, never an exam guarantee.
       </div>
     </section>
   );

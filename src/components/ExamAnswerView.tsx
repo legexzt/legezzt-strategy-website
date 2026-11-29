@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowLeft,
   Bookmark,
-  Brain,
+  BookOpen,
   CheckCircle2,
   Lightbulb,
   MoreVertical,
@@ -17,7 +17,6 @@ import type {
   AnswerDifficulty,
   AnswerLength,
   MlStudentState,
-  OwnerConfig,
 } from '../types/app';
 import type { UnifiedQuestionItem } from '../types/subjectBank';
 import { SubjectDiagramSvg } from './SubjectDiagramSvg';
@@ -25,7 +24,6 @@ import { SubjectDiagramSvg } from './SubjectDiagramSvg';
 interface Props {
   item: UnifiedQuestionItem;
   mlState: MlStudentState;
-  ownerConfig: OwnerConfig;
   onBack: () => void;
   onChangeModes: (difficulty: AnswerDifficulty, length: AnswerLength) => void;
   onToggleRevised: (topicId: string) => void;
@@ -35,13 +33,21 @@ interface Props {
 export const ExamAnswerView: React.FC<Props> = ({
   item,
   mlState,
-  ownerConfig,
   onBack,
   onChangeModes,
   onToggleRevised,
   onToggleBookmark,
 }) => {
   const [menuOpen, setMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [menuOpen]);
 
   const spec = resolveUnifiedAnswer(item);
   const rendered = renderAnswerForModes(
@@ -58,7 +64,7 @@ export const ExamAnswerView: React.FC<Props> = ({
 
   return (
     <section aria-labelledby="answer-title">
-      {/* Top Action Strip: Back + ⋮ Mode Picker Menu */}
+      {/* Top Action Strip: Back + Bookmark + Revised + Answer Depth Mode */}
       <div
         style={{
           display: 'flex',
@@ -72,10 +78,10 @@ export const ExamAnswerView: React.FC<Props> = ({
       >
         <button type="button" className="folio-btn-secondary" onClick={onBack}>
           <ArrowLeft size={16} />
-          <span>Back to question</span>
+          <span>Back</span>
         </button>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
           <button
             type="button"
             onClick={() => onToggleBookmark(item.topicId)}
@@ -95,10 +101,10 @@ export const ExamAnswerView: React.FC<Props> = ({
             aria-pressed={isRevised}
           >
             <CheckCircle2 size={15} />
-            <span>{isRevised ? 'Revised' : 'Mark Revised'}</span>
+            <span>{isRevised ? 'Revised' : 'Mark as revised'}</span>
           </button>
 
-          {/* ⋮ Three-Dots Mode Menu */}
+          {/* Answer format mode menu */}
           <div style={{ position: 'relative' }}>
             <button
               type="button"
@@ -116,7 +122,7 @@ export const ExamAnswerView: React.FC<Props> = ({
             {menuOpen && (
               <div
                 role="dialog"
-                aria-label="Answer Modes"
+                aria-label="Answer format options"
                 className="folio-card"
                 style={{
                   position: 'absolute',
@@ -129,13 +135,14 @@ export const ExamAnswerView: React.FC<Props> = ({
                 }}
               >
                 <div style={{ fontSize: '0.76rem', fontFamily: 'var(--font-mono)', color: 'var(--app-ink-muted)', marginBottom: 6 }}>
-                  DIFFICULTY MODE
+                  DEPTH MODE
                 </div>
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 6, marginBottom: 12 }}>
                   {(['easy', 'medium', 'hard'] as AnswerDifficulty[]).map((diff) => (
                     <button
                       key={diff}
                       type="button"
+                      aria-pressed={mlState.preferredDifficulty === diff}
                       onClick={() => onChangeModes(diff, mlState.preferredLength)}
                       className={
                         mlState.preferredDifficulty === diff
@@ -157,6 +164,7 @@ export const ExamAnswerView: React.FC<Props> = ({
                     <button
                       key={len}
                       type="button"
+                      aria-pressed={mlState.preferredLength === len}
                       onClick={() => onChangeModes(mlState.preferredDifficulty, len)}
                       className={
                         mlState.preferredLength === len
@@ -170,8 +178,8 @@ export const ExamAnswerView: React.FC<Props> = ({
                   ))}
                 </div>
 
-                <div style={{ fontSize: '0.73rem', color: 'var(--app-ink-muted)', lineHeight: 1.4 }}>
-                  Saved automatically for your next visit.
+                <div style={{ fontSize: '0.76rem', color: 'var(--app-ink-muted)', lineHeight: 1.4 }}>
+                  Saved automatically on this device.
                 </div>
               </div>
             )}
@@ -179,10 +187,8 @@ export const ExamAnswerView: React.FC<Props> = ({
         </div>
       </div>
 
-      {/* Flat Warm Ivory Paper Answer Sheet (Visual Brief §5: settle surface flat while reading) */}
-      <article
-        className={`exam-answer-sheet ${ownerConfig.effects.paperLinesEnabled ? 'with-ruled-lines' : ''}`}
-      >
+      {/* Warm Ivory Reading Paper Sheet */}
+      <article className="exam-answer-sheet with-ruled-lines">
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center', marginBottom: 10 }}>
           <span
             style={{
@@ -195,11 +201,10 @@ export const ExamAnswerView: React.FC<Props> = ({
               fontWeight: 700,
             }}
           >
-            {item.unit} · {item.marks} Marks ({item.kind})
+            {item.unit} · {item.marks} marks ({item.kind})
           </span>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.75rem', color: '#464f48' }}>
-            {item.co} · {item.btl} · {item.repeatCount} repeat(s) ·{' '}
-            {item.predictionPct !== null ? `${item.predictionPct}% radar` : 'no repeat data'}
+            {item.co} · {item.btl} · {item.verdictLabel}
           </span>
           {spec.verifiedLabel && (
             <span
@@ -221,7 +226,7 @@ export const ExamAnswerView: React.FC<Props> = ({
           id="answer-title"
           style={{
             fontFamily: 'var(--font-serif)',
-            fontSize: 'clamp(1.45rem, 2.8vw, 2.05rem)',
+            fontSize: 'clamp(1.5rem, 2.8vw, 2.05rem)',
             fontWeight: 500,
             color: '#161a17',
             margin: '0 0 8px',
@@ -232,8 +237,8 @@ export const ExamAnswerView: React.FC<Props> = ({
         </h1>
 
         {item.citations.length > 0 && (
-          <div style={{ fontSize: '0.8rem', color: '#4d574f', marginBottom: 14 }}>
-            <strong>Appeared in:</strong> {item.citations.join(', ')} ({item.evidence})
+          <div style={{ fontSize: '0.84rem', color: '#464f48', marginBottom: 14 }}>
+            <strong>Citations:</strong> {item.citations.join(', ')} ({item.evidence})
           </div>
         )}
 
@@ -247,7 +252,7 @@ export const ExamAnswerView: React.FC<Props> = ({
               background: 'rgba(180, 120, 25, 0.12)',
               border: '1px solid rgba(180, 120, 25, 0.28)',
               color: '#5c3c09',
-              fontSize: '0.84rem',
+              fontSize: '0.86rem',
               marginBottom: 16,
             }}
           >
@@ -256,7 +261,7 @@ export const ExamAnswerView: React.FC<Props> = ({
         )}
 
         {/* Lead Summary */}
-        <p style={{ fontSize: '1.02rem', lineHeight: 1.62, color: '#1b201c', margin: '0 0 20px', fontWeight: 500 }}>
+        <p style={{ fontSize: '1.05rem', lineHeight: 1.65, color: '#1b201c', margin: '0 0 20px', fontWeight: 500, maxWidth: '70ch' }}>
           {rendered.leadSummary}
         </p>
 
@@ -267,11 +272,11 @@ export const ExamAnswerView: React.FC<Props> = ({
               <h2
                 style={{
                   fontFamily: 'var(--font-sans)',
-                  fontSize: '1.02rem',
+                  fontSize: '1.04rem',
                   fontWeight: 700,
                   color: '#173e2b',
                   background: 'rgba(30, 75, 53, 0.09)',
-                  padding: '7px 12px',
+                  padding: '8px 12px',
                   borderRadius: 8,
                   margin: '0 0 10px',
                 }}
@@ -280,15 +285,15 @@ export const ExamAnswerView: React.FC<Props> = ({
               </h2>
 
               {sec.paragraph && (
-                <p style={{ margin: '0 0 10px', lineHeight: 1.62, color: '#212622', fontSize: '0.96rem' }}>
+                <p style={{ margin: '0 0 10px', lineHeight: 1.65, color: '#212622', fontSize: '0.98rem', maxWidth: '70ch' }}>
                   {sec.paragraph}
                 </p>
               )}
 
               {sec.points && sec.points.length > 0 && (
-                <ul style={{ margin: '0 0 10px', paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 7 }}>
+                <ul style={{ margin: '0 0 10px', paddingLeft: 20, display: 'flex', flexDirection: 'column', gap: 8, maxWidth: '70ch' }}>
                   {sec.points.map((pt, i) => (
-                    <li key={i} style={{ lineHeight: 1.56, color: '#212622', fontSize: '0.94rem' }}>
+                    <li key={i} style={{ lineHeight: 1.58, color: '#212622', fontSize: '0.96rem' }}>
                       {pt}
                     </li>
                   ))}
@@ -318,7 +323,7 @@ export const ExamAnswerView: React.FC<Props> = ({
                 </div>
               )}
 
-              {/* Handwritten Notebook Formula Images (no HTML/neon rendering) */}
+              {/* Handwritten Notebook Formula Images */}
               {sec.formulaIds && sec.formulaIds.length > 0 && (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10, margin: '12px 0' }}>
                   {sec.formulaIds.map((fid) => {
@@ -333,7 +338,6 @@ export const ExamAnswerView: React.FC<Props> = ({
                           overflow: 'hidden',
                           border: '1px solid rgba(26,30,27,0.16)',
                           background: '#f9f5eb',
-                          boxShadow: '0 4px 14px rgba(0,0,0,0.08)',
                         }}
                       >
                         <img
@@ -361,8 +365,9 @@ export const ExamAnswerView: React.FC<Props> = ({
                     borderRadius: 10,
                     background: 'rgba(30, 75, 53, 0.1)',
                     borderLeft: '3px solid #1e4b35',
-                    fontSize: '0.9rem',
+                    fontSize: '0.92rem',
                     color: '#192920',
+                    maxWidth: '70ch',
                   }}
                 >
                   {sec.highlightBox}
@@ -383,10 +388,10 @@ export const ExamAnswerView: React.FC<Props> = ({
               border: '1px solid rgba(26, 30, 27, 0.14)',
             }}
           >
-            <div style={{ fontWeight: 700, fontSize: '0.88rem', color: '#173e2b', marginBottom: 6 }}>
-              Examiner Depth Notes (Hard Mode)
+            <div style={{ fontWeight: 700, fontSize: '0.9rem', color: '#173e2b', marginBottom: 6 }}>
+              Detailed examiner notes (Hard mode)
             </div>
-            <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 5, fontSize: '0.88rem', color: '#283029' }}>
+            <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 5, fontSize: '0.9rem', color: '#283029' }}>
               {rendered.examinerAdditions.map((note, idx) => (
                 <li key={idx}>{note}</li>
               ))}
@@ -406,17 +411,17 @@ export const ExamAnswerView: React.FC<Props> = ({
             gap: 10,
             alignItems: 'flex-start',
             color: '#153424',
-            fontSize: '0.9rem',
+            fontSize: '0.92rem',
           }}
         >
           <Lightbulb size={18} style={{ flexShrink: 0, marginTop: 2 }} />
           <div>
-            <strong>Exam Tip:</strong> {rendered.examTip}
+            <strong>Writing tip:</strong> {rendered.examTip}
           </div>
         </div>
       </article>
 
-      {/* First-Class Memorization Trick ("Yaad karne ki trick") + ML Topic Strategy */}
+      {/* Memory Hook + Topic Context */}
       <div
         style={{
           display: 'grid',
@@ -427,12 +432,12 @@ export const ExamAnswerView: React.FC<Props> = ({
       >
         <div className="folio-card" style={{ padding: 18 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <Sparkles size={17} style={{ color: 'var(--accent-glow)' }} />
-            <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 700 }}>
-              Yaad Karne Ki Trick · {trick.hookTitle}
+            <Sparkles size={17} style={{ color: 'var(--accent)' }} />
+            <h3 style={{ margin: 0, fontSize: '1.02rem', fontWeight: 700 }}>
+              Memory hook · {trick.hookTitle}
             </h3>
           </div>
-          <p style={{ margin: '0 0 12px', fontSize: '0.9rem', color: 'var(--app-ink-secondary)', lineHeight: 1.52 }}>
+          <p style={{ margin: '0 0 12px', fontSize: '0.92rem', color: 'var(--app-ink-secondary)', lineHeight: 1.55 }}>
             {trick.trickText}
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
@@ -440,7 +445,7 @@ export const ExamAnswerView: React.FC<Props> = ({
               <span
                 key={kw}
                 style={{
-                  fontSize: '0.75rem',
+                  fontSize: '0.76rem',
                   fontFamily: 'var(--font-mono)',
                   padding: '3px 8px',
                   borderRadius: 999,
@@ -456,20 +461,20 @@ export const ExamAnswerView: React.FC<Props> = ({
 
         <div className="folio-card" style={{ padding: 18 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-            <Brain size={17} style={{ color: 'var(--accent-glow)' }} />
-            <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 700 }}>
-              Topic Radar &amp; ML Analysis
+            <BookOpen size={17} style={{ color: 'var(--accent)' }} />
+            <h3 style={{ margin: 0, fontSize: '1.02rem', fontWeight: 700 }}>
+              Topic context
             </h3>
           </div>
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.84rem', color: 'var(--app-ink-secondary)', lineHeight: 1.48 }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 8, fontSize: '0.86rem', color: 'var(--app-ink-secondary)', lineHeight: 1.5 }}>
             <div>
-              <strong style={{ color: 'var(--app-ink)' }}>Why it matters:</strong> {analysis.whyItMatters}
+              <strong style={{ color: 'var(--app-ink)' }}>Archive basis:</strong> {analysis.whyItMatters}
             </div>
             <div>
-              <strong style={{ color: 'var(--app-ink)' }}>Paper weight:</strong> {analysis.paperWeightInsight}
+              <strong style={{ color: 'var(--app-ink)' }}>Paper section:</strong> {analysis.paperWeightInsight}
             </div>
             <div>
-              <strong style={{ color: 'var(--app-ink)' }}>Your telemetry:</strong> {analysis.studyConfidenceNote}
+              <strong style={{ color: 'var(--app-ink)' }}>Study status:</strong> {analysis.studyConfidenceNote}
             </div>
           </div>
         </div>

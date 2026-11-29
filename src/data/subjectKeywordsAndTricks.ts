@@ -79,7 +79,7 @@ export const BDS_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
   },
   {
     unit: 'Unit III',
-    examFocus: 'OLTP vs OLAP, KDD 7 Steps, Data Warehouse (SITN) & Graph Databases are consistent locks.',
+    examFocus: 'OLTP vs OLAP, KDD 7 Steps, Data Warehouse (SITN) & Graph Databases appear repeatedly across archived papers.',
     keywords: ['KDD 7 Steps', 'OLTP vs OLAP', 'Star / Snowflake Schema', 'SITN Warehouse Traits', 'Roll-up / Drill-down', 'Transaction DB', 'Graph DB (Neo4j)'],
     keynotes: [
       'OLTP = live operational CRUD (3NF); OLAP = historical analytical BI cubes (Star schema).',

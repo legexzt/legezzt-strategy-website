@@ -1,4 +1,4 @@
-import type { AnswerSpec, QuestionKind, RankLetter, Tier, UnitName, YearBreakdown } from './befa';
+import type { AnswerSpec, QuestionKind, Tier, UnitName, YearBreakdown } from './befa';
 import type { SubjectCode } from './app';
 
 export type QuestionBucket = 'HIGH' | 'RANDOM';
@@ -36,11 +36,10 @@ export interface SubjectUnitProjection {
   unit: UnitName;
   unitTopicsCount: number;
   highTopicsCount: number;
-  unitStandaloneMarks: number;
-  unitStandaloneRank: RankLetter;
-  unitWithCoreHighMarks: number;
-  unitWithCoreHighRank: RankLetter;
-  avgUnitPaperContribution: number;
+  avgUnitPaperMarks: number;
+  minUnitPaperMarks: number;
+  maxUnitPaperMarks: number;
+  paperCount: number;
   note: string;
 }
 

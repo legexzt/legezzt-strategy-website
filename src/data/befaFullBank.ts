@@ -105,23 +105,23 @@ export const allBefaFullQuestions: BefaFullQuestionItem[] = mergedEntries.map((e
   const matched = entry.matchedTopic ? topicByName.get(entry.matchedTopic) : undefined;
   const hasRepeatEvidence = (entry.years?.length ?? 0) > 0 || (entry.papers?.length ?? 0) > 0;
   const predictionPct = matched && hasRepeatEvidence ? computePredictionPct(matched) : null;
+  const citationsNormalized = entry.rawCitations.length > 0 ? entry.rawCitations : entry.papers;
+  const yearBreakdown = buildBreakdown(citationsNormalized);
+  const distinctPaperSet = new Set<string>();
+  for (const row of yearBreakdown) {
+    for (const hit of row.hits) distinctPaperSet.add(hit.paperId);
+  }
+  const distinctPaperCount = distinctPaperSet.size;
   const bucket: QuestionBucket = entry.tier === 'HIGH' && !entry.isNew ? 'HIGH' : 'RANDOM';
 
-  let verdictLabel = 'no repeat data';
-  if (predictionPct !== null) {
-    if (entry.tier === 'HIGH' && !entry.isNew) {
-      verdictLabel = `${predictionPct}% — ye aa sakta hai`;
-    } else if (entry.tier === 'MEDIUM') {
-      verdictLabel = `${predictionPct}% — aa sakta hai (medium)`;
-    } else {
-      verdictLabel = `${predictionPct}% — random — yaad kar liye to aa sakta hai`;
-    }
-  } else {
-    verdictLabel = 'no repeat data — yaad kar liye to randomly aa sakta hai';
-  }
+  const verdictLabel =
+    hasRepeatEvidence && distinctPaperCount > 0
+      ? `Appeared in ${distinctPaperCount} of 6 archived papers`
+      : hasRepeatEvidence
+        ? `${citationsNormalized.length} archived paper reference${citationsNormalized.length === 1 ? '' : 's'}`
+        : 'Question bank / model paper · no archived paper match';
 
   const normalizedMarks = normalizeMarks(entry.marks, entry.kind);
-  const citations = entry.rawCitations.length > 0 ? entry.rawCitations : entry.papers;
 
   return {
     id: slugifyId(entry.unit, entry.kind, idx, entry.question),
@@ -139,9 +139,9 @@ export const allBefaFullQuestions: BefaFullQuestionItem[] = mergedEntries.map((e
     inModelPaper: entry.inModelPaper,
     evidence: entry.evidence,
     years: entry.years,
-    citations,
-    yearBreakdown: buildBreakdown(citations),
-    repeatCount: citations.length,
+    citations: citationsNormalized,
+    yearBreakdown,
+    repeatCount: citationsNormalized.length,
     predictionPct,
     hasRepeatEvidence,
     verdictLabel,

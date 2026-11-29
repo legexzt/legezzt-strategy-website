@@ -23,7 +23,6 @@ export const StudyPlannerView: React.FC<Props> = ({
     [subjectCode]
   );
 
-  // Transparent pace estimates per Visual Brief §9 (1 LAQ ≈ 30–35m, 1 SAQ ≈ 10–15m)
   const sessionQueue = useMemo(() => {
     const revisedSet = new Set(mlState.revisedTopicIds);
     const ranked = [...subjectQuestions].sort((a, b) => {
@@ -33,7 +32,7 @@ export const StudyPlannerView: React.FC<Props> = ({
       return (b.predictionPct ?? -1) - (a.predictionPct ?? -1);
     });
 
-    const items: Array<{ item: UnifiedQuestionItem; estMinutes: number }> = [];
+    const items: Array<{ item: UnifiedQuestionItem; estMinutes: number; alreadyRevised: boolean }> = [];
     let used = 0;
     const seenTopics = new Set<string>();
 
@@ -41,13 +40,18 @@ export const StudyPlannerView: React.FC<Props> = ({
       if (seenTopics.has(q.topicId)) continue;
       const est = q.kind === 'LAQ' ? 30 : 15;
       if (used + est <= budget || items.length === 0) {
-        items.push({ item: q, estMinutes: est });
+        items.push({
+          item: q,
+          estMinutes: est,
+          alreadyRevised: revisedSet.has(q.topicId),
+        });
         seenTopics.add(q.topicId);
         used += est;
       }
       if (used >= budget) break;
     }
-    return { items, totalEst: used };
+    const allRevisedInSubject = subjectQuestions.length > 0 && items.every((x) => x.alreadyRevised);
+    return { items, totalEst: used, allRevisedInSubject };
   }, [subjectQuestions, budget, mlState.revisedTopicIds]);
 
   return (
@@ -56,17 +60,17 @@ export const StudyPlannerView: React.FC<Props> = ({
         <h1
           id="study-planner-heading"
           className="serif-heading"
-          style={{ fontSize: 'clamp(1.65rem, 3vw, 2.3rem)', margin: 0 }}
+          style={{ fontSize: 'clamp(1.75rem, 3vw, 2.3rem)', margin: 0 }}
         >
-          How much time do you have?
+          Study plan
         </h1>
-        <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.92rem' }}>
-          Pick a study window — builds a prioritized {subjectCode} queue from unrevised high-radar topics (estimated pace: ~30 min/LAQ, ~15 min/SAQ).
+        <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.94rem', maxWidth: '68ch' }}>
+          Choose a time window to build a focused {subjectCode} queue prioritizing unrevised high-frequency topics (~30 min/LAQ, ~15 min/SAQ).
         </p>
       </div>
 
-      {/* Time Budget Chips (PDF p12) */}
-      <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 20 }}>
+      {/* Time Budget Chips */}
+      <div role="group" aria-label="Study time budget" style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginBottom: 20 }}>
         {(
           [
             { mins: 30, label: '30 min' },
@@ -77,6 +81,7 @@ export const StudyPlannerView: React.FC<Props> = ({
           <button
             key={opt.mins}
             type="button"
+            aria-pressed={budget === opt.mins}
             onClick={() => setBudget(opt.mins)}
             className={budget === opt.mins ? 'folio-btn-primary' : 'folio-btn-secondary'}
           >
@@ -103,41 +108,46 @@ export const StudyPlannerView: React.FC<Props> = ({
               fontFamily: 'var(--font-mono)',
               fontSize: '0.78rem',
               fontWeight: 700,
-              letterSpacing: '0.08em',
+              letterSpacing: '0.06em',
               color: 'var(--app-ink-muted)',
+              fontVariantNumeric: 'tabular-nums',
             }}
           >
-            ESTIMATED SESSION (~{sessionQueue.totalEst} MIN)
+            SUGGESTED SESSION (~{sessionQueue.totalEst} MIN)
           </span>
-          <span style={{ fontSize: '0.8rem', color: 'var(--app-ink-secondary)' }}>
-            {sessionQueue.items.length} topic(s) queued
+          <span style={{ fontSize: '0.84rem', color: 'var(--app-ink-secondary)' }}>
+            {sessionQueue.allRevisedInSubject
+              ? `All ${subjectCode} topics marked revised — showing review items`
+              : `${sessionQueue.items.length} topic(s) queued`}
           </span>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 18 }}>
-          {sessionQueue.items.map(({ item, estMinutes }) => (
+          {sessionQueue.items.map(({ item, estMinutes, alreadyRevised }) => (
             <button
               key={item.id}
               type="button"
               onClick={() => onStartQuestion(item)}
+              className="folio-card-interactive"
               style={{
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 gap: 12,
-                padding: '13px 15px',
+                padding: '14px 16px',
                 borderRadius: 12,
                 border: '1px solid var(--app-border)',
-                background: 'var(--app-bg-elevated)',
+                background: 'var(--app-surface-raised)',
                 color: 'var(--app-ink)',
                 textAlign: 'left',
+                cursor: 'pointer',
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                 <span
                   style={{
-                    width: 34,
-                    height: 34,
+                    width: 36,
+                    height: 36,
                     borderRadius: 9,
                     background: 'var(--accent-soft)',
                     display: 'inline-flex',
@@ -149,13 +159,14 @@ export const StudyPlannerView: React.FC<Props> = ({
                   <Clock size={16} />
                 </span>
                 <div>
-                  <div style={{ fontWeight: 700, fontSize: '0.94rem' }}>{item.topicName}</div>
-                  <div style={{ fontSize: '0.78rem', color: 'var(--app-ink-secondary)', marginTop: 2 }}>
-                    {item.unit} · {item.marks}M · {item.predictionPct !== null ? `${item.predictionPct}% radar` : 'no repeat data'} · ~{estMinutes} min est.
+                  <div style={{ fontWeight: 700, fontSize: '0.96rem' }}>{item.topicName}</div>
+                  <div style={{ fontSize: '0.82rem', color: 'var(--app-ink-secondary)', marginTop: 3 }}>
+                    {item.unit} · {item.marks} marks · {item.verdictLabel} · ~{estMinutes} min
+                    {alreadyRevised ? ' · Review again' : ''}
                   </div>
                 </div>
               </div>
-              <ArrowRight size={16} style={{ opacity: 0.65, flexShrink: 0 }} />
+              <ArrowRight size={16} style={{ opacity: 0.72, flexShrink: 0 }} />
             </button>
           ))}
         </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, CheckCircle2, Flame } from 'lucide-react';
+import { ArrowRight, CheckCircle2, History } from 'lucide-react';
 import { buildTopicAnalysis } from '../data/mlEngine';
 import type { MlStudentState } from '../types/app';
 import type { UnifiedQuestionItem } from '../types/subjectBank';
@@ -19,7 +19,7 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
   const maxBar = Math.max(2, ...item.yearBreakdown.map((y) => y.totalCount));
 
   return (
-    <div className="q-history-drawer" aria-hidden={false}>
+    <div className="q-history-drawer">
       <div className="q-history-inner">
         <div
           style={{
@@ -36,7 +36,7 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
             style={{
               padding: '12px 14px',
               borderRadius: 12,
-              background: 'rgba(0,0,0,0.2)',
+              background: 'var(--app-surface-raised)',
               border: '1px solid var(--app-border)',
             }}
           >
@@ -52,21 +52,23 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
                 flexWrap: 'wrap',
               }}
             >
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700 }}>
-                <Flame size={13} />
-                {item.repeatCount} REPEAT HIT(S)
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700, color: 'var(--app-ink)' }}>
+                <History size={13} />
+                {item.verdictLabel}
               </span>
-              <span
-                style={{
-                  padding: '2px 8px',
-                  borderRadius: 999,
-                  background: item.predictionPct !== null ? 'var(--badge-high-bg)' : 'var(--badge-low-bg)',
-                  color: item.predictionPct !== null ? 'var(--badge-high-ink)' : 'var(--badge-low-ink)',
-                  fontWeight: 700,
-                }}
-              >
-                {item.predictionPct !== null ? `${item.predictionPct}% RADAR` : 'NO REPEAT DATA'}
-              </span>
+              {item.predictionPct !== null && (
+                <span
+                  style={{
+                    padding: '2px 8px',
+                    borderRadius: 999,
+                    background: 'var(--badge-high-bg)',
+                    color: 'var(--badge-high-ink)',
+                    fontWeight: 700,
+                  }}
+                >
+                  Index {item.predictionPct}/100
+                </span>
+              )}
             </div>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10, alignItems: 'end', height: 64 }}>
@@ -91,7 +93,7 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
                       height: '100%',
                     }}
                   >
-                    <div style={{ fontSize: '0.67rem', fontFamily: 'var(--font-mono)', opacity: 0.85, marginBottom: 3 }}>
+                    <div style={{ fontSize: '0.7rem', fontFamily: 'var(--font-mono)', color: 'var(--app-ink-secondary)', marginBottom: 3 }}>
                       {splitLabel || '—'}
                     </div>
                     <div
@@ -103,13 +105,13 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
                         animationDelay: `${i * 70}ms`,
                         background:
                           yb.totalCount === 0
-                            ? 'var(--app-border)'
+                            ? 'var(--app-border-strong)'
                             : yb.backlogCount > 0 && yb.mainCount === 0
-                              ? 'linear-gradient(180deg, #ffb84d 0%, #c9801d 100%)'
-                              : 'linear-gradient(180deg, #00e08b 0%, #1c5b3e 100%)',
+                              ? 'var(--badge-med-ink)'
+                              : 'var(--accent)',
                       }}
                     />
-                    <div style={{ fontSize: '0.72rem', fontFamily: 'var(--font-mono)', marginTop: 4 }}>
+                    <div style={{ fontSize: '0.74rem', fontFamily: 'var(--font-mono)', marginTop: 4, color: 'var(--app-ink)' }}>
                       {yb.year}
                     </div>
                   </div>
@@ -117,20 +119,20 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
               })}
             </div>
 
-            <div style={{ marginTop: 8, fontSize: '0.72rem', color: 'var(--app-ink-muted)' }}>
+            <div style={{ marginTop: 8, fontSize: '0.75rem', color: 'var(--app-ink-muted)', lineHeight: 1.4 }}>
               {item.citations.length > 0
                 ? `Citations: ${item.citations.join(', ')}`
-                : `Sources: ${item.sources.join(', ')} (no past-paper repeat extracted)`}
+                : `Sources: ${item.sources.join(', ')}`}
             </div>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <div style={{ fontSize: '0.82rem', color: 'var(--app-ink-secondary)', lineHeight: 1.45 }}>
-              <strong style={{ color: 'var(--app-ink)' }}>Pattern note:</strong>{' '}
+            <div style={{ fontSize: '0.85rem', color: 'var(--app-ink-secondary)', lineHeight: 1.5 }}>
+              <strong style={{ color: 'var(--app-ink)' }}>Archive notes:</strong>{' '}
               {item.hasRepeatEvidence ? analysis.repeatPattern : item.verdictLabel}
             </div>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
-              <span style={{ fontSize: '0.75rem', color: 'var(--app-ink-muted)', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
+              <span style={{ fontSize: '0.76rem', color: 'var(--app-ink-muted)', display: 'inline-flex', alignItems: 'center', gap: 5 }}>
                 <CheckCircle2 size={13} />
                 {item.sources.join(' · ')}
               </span>
@@ -138,12 +140,9 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
               <button
                 type="button"
                 className="btn-answer-green"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  onViewAnswer(item);
-                }}
+                onClick={() => onViewAnswer(item)}
               >
-                <span>View Answer</span>
+                <span>View answer</span>
                 <ArrowRight size={15} />
               </button>
             </div>
