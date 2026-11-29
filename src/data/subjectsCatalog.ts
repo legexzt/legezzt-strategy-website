@@ -167,8 +167,8 @@ function buildCatalogEntry(
 export const SUBJECTS_CATALOG: SubjectCatalogEntry[] = [
   buildCatalogEntry('BEFA', befaJson as RawSubjectJson, summaryJson.subjects.BEFA, true),
   buildCatalogEntry('OS', osJson as RawSubjectJson, summaryJson.subjects.OS, false),
-  buildCatalogEntry('AI', aiJson as RawSubjectJson, summaryJson.subjects.AI, false),
-  buildCatalogEntry('BDS', bdsJson as RawSubjectJson, summaryJson.subjects.BDS, false),
+  buildCatalogEntry('AI', aiJson as RawSubjectJson, summaryJson.subjects.AI, true),
+  buildCatalogEntry('BDS', bdsJson as RawSubjectJson, summaryJson.subjects.BDS, true),
   buildCatalogEntry('CN', cnJson as RawSubjectJson, summaryJson.subjects.CN, false),
 ];
 

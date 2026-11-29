@@ -9,12 +9,12 @@ import {
   Play,
   Sparkles,
 } from 'lucide-react';
-import { UNITS, befaMeta, befaTopics } from '../data/befaData';
 import {
   type StudyPreset,
-  computeBefaEstimator,
-  getTopicIdsForPreset,
 } from '../data/estimator';
+import { getQuestionsForSubject } from '../data/subjectBankRegistry';
+import { computeGenericSubjectEstimator } from '../data/subjectEstimator';
+import { getDiagramsForSubject, getFormulasForSubject } from '../data/subjectFormulas';
 import { SUBJECT_BY_CODE } from '../data/subjectsCatalog';
 import type { UnitName } from '../types/befa';
 import type { MlStudentState, OwnerConfig, ScreenId, SubjectCode } from '../types/app';
@@ -39,26 +39,50 @@ export const SubjectDashboardView: React.FC<Props> = ({
   const subject = SUBJECT_BY_CODE.get(subjectCode)!;
   const [preset, setPreset] = useState<Exclude<StudyPreset, 'CUSTOM'>>('HIGH');
 
-  const presetSelectedIds = useMemo(() => getTopicIdsForPreset(preset), [preset]);
-  const befaEstimate = useMemo(
-    () => computeBefaEstimator(presetSelectedIds),
-    [presetSelectedIds]
+  const subjectQuestions = useMemo(
+    () => getQuestionsForSubject(subjectCode),
+    [subjectCode]
+  );
+  const formulaCount = useMemo(
+    () => getFormulasForSubject(subjectCode).length,
+    [subjectCode]
+  );
+  const diagramCount = useMemo(
+    () => getDiagramsForSubject(subjectCode).length,
+    [subjectCode]
   );
 
-  // Unit-wise counts & user mastery for BEFA
-  const befaUnitStats = useMemo(() => {
+  const subjectEstimate = useMemo(
+    () => computeGenericSubjectEstimator(subjectCode, preset),
+    [subjectCode, preset]
+  );
+
+  // Unit-wise counts & user mastery for the active subject
+  const { unitStats, revisedInSubject, totalSubjectTopicKeys } = useMemo(() => {
     const revisedSet = new Set(mlState.revisedTopicIds);
-    return UNITS.map((u) => {
-      const unitTopics = befaTopics.filter((t) => t.unit === u);
-      const revised = unitTopics.filter((t) => revisedSet.has(t.topicId)).length;
+    const uniqueAll = new Set<string>();
+    const stats = subject.units.map((u) => {
+      const unitQuestions = subjectQuestions.filter((q) => q.unit === u.unit);
+      const unitTopicIds = Array.from(new Set(unitQuestions.map((q) => q.topicId)));
+      unitTopicIds.forEach((tid) => uniqueAll.add(tid));
+      const revised = unitTopicIds.filter((tid) => revisedSet.has(tid)).length;
       return {
-        unit: u,
-        total: unitTopics.length,
-        high: unitTopics.filter((t) => t.tier === 'HIGH').length,
+        unit: u.unit,
+        title: u.title,
+        totalTopics: u.topicCount,
+        totalQuestions: unitQuestions.length,
+        high: u.highCount,
         revised,
+        unitTopicCount: Math.max(unitTopicIds.length, 1),
       };
     });
-  }, [mlState.revisedTopicIds]);
+    const revisedAll = Array.from(uniqueAll).filter((tid) => revisedSet.has(tid)).length;
+    return {
+      unitStats: stats,
+      revisedInSubject: revisedAll,
+      totalSubjectTopicKeys: uniqueAll.size || subject.topicCount,
+    };
+  }, [subject, subjectQuestions, mlState.revisedTopicIds]);
 
   const resumeUnit = mlState.lastActiveUnit || 'Unit II';
 
@@ -134,7 +158,7 @@ export const SubjectDashboardView: React.FC<Props> = ({
                 className="folio-btn-primary"
                 onClick={onBackToSubjects}
               >
-                Back to Subjects (BEFA Active)
+                Back to All Subjects
               </button>
               <button
                 type="button"
@@ -250,7 +274,7 @@ export const SubjectDashboardView: React.FC<Props> = ({
           }}
         >
           <div style={{ width: '100%', maxWidth: 260, height: 155 }}>
-            <SubjectArtwork code="BEFA" customBefaUrl={ownerConfig.customBefaCoverUrl} />
+            <SubjectArtwork code={subject.code} customBefaUrl={ownerConfig.customBefaCoverUrl} />
           </div>
         </div>
 
@@ -280,8 +304,8 @@ export const SubjectDashboardView: React.FC<Props> = ({
             {subject.name}
           </h1>
           <p style={{ margin: '8px 0 16px', color: 'var(--app-ink-secondary)', fontSize: '0.92rem', lineHeight: 1.5 }}>
-            {subject.unitCount} Units · {subject.topicCount} Topics ({befaMeta.tierCounts.HIGH} HIGH ·{' '}
-            {befaMeta.tierCounts.MEDIUM} MEDIUM · {befaMeta.tierCounts.LOW} LOW) · {subject.questionsExtracted} extracted LR21 paper questions.
+            {subject.unitCount} Units · {subject.topicCount} Topics ({subject.tierCounts.HIGH} HIGH ·{' '}
+            {subject.tierCounts.MEDIUM} MEDIUM · {subject.tierCounts.LOW} LOW) · {subjectQuestions.length} total bank &amp; paper questions.
           </p>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
@@ -317,19 +341,19 @@ export const SubjectDashboardView: React.FC<Props> = ({
         {[
           {
             label: 'Important Questions',
-            sub: 'Unit I–V · SAQ & LAQ separate',
+            sub: `${subject.unitCount} Units · ${subjectQuestions.length} Qs (HIGH first)`,
             icon: <BookOpen size={18} />,
             screen: 'question-bank' as ScreenId,
           },
           {
             label: 'Model Papers',
-            sub: `${subject.papersUsed} real LR21 papers (P1–P6)`,
+            sub: `${subject.papersUsed} extracted past paper(s)`,
             icon: <FileText size={18} />,
             screen: 'model-papers' as ScreenId,
           },
           {
             label: 'Revision Desk',
-            sub: 'Keywords · Keynotes · 14 Formulas · 9 Diagrams',
+            sub: `Keywords · Keynotes · ${formulaCount} Formulas · ${diagramCount} Diagrams`,
             icon: <Sparkles size={18} />,
             screen: 'revision-desk' as ScreenId,
           },
@@ -370,16 +394,16 @@ export const SubjectDashboardView: React.FC<Props> = ({
       <div style={{ marginBottom: 24 }}>
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 12, flexWrap: 'wrap', gap: 8 }}>
           <h2 className="serif-heading" style={{ fontSize: '1.38rem', margin: 0 }}>
-            Units (5 Units · Syllabus &amp; Mastery)
+            Units ({subject.unitCount} Units · Syllabus &amp; Mastery)
           </h2>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: '0.76rem', color: 'var(--app-ink-muted)' }}>
-            {mlState.revisedTopicIds.length} / {befaTopics.length} topics revised
+            {revisedInSubject} / {totalSubjectTopicKeys} topics revised
           </span>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 9 }}>
-          {befaUnitStats.map((uStat, idx) => {
-            const pct = uStat.total > 0 ? Math.round((uStat.revised / uStat.total) * 100) : 0;
+          {unitStats.map((uStat) => {
+            const pct = uStat.unitTopicCount > 0 ? Math.round((uStat.revised / uStat.unitTopicCount) * 100) : 0;
             return (
               <button
                 key={uStat.unit}
@@ -412,10 +436,10 @@ export const SubjectDashboardView: React.FC<Props> = ({
                   </span>
                   <div>
                     <div style={{ fontWeight: 600, fontSize: '0.94rem' }}>
-                      {subject.units[idx]?.title}
+                      {uStat.title}
                     </div>
                     <div style={{ fontSize: '0.77rem', color: 'var(--app-ink-secondary)', marginTop: 2 }}>
-                      {uStat.total} topics · {uStat.high} HIGH tier · {uStat.revised} revised
+                      {uStat.totalQuestions} questions · {uStat.high} HIGH topics · {uStat.revised} revised
                     </div>
                   </div>
                 </div>
@@ -424,7 +448,7 @@ export const SubjectDashboardView: React.FC<Props> = ({
                   <div style={{ width: 96, height: 6, borderRadius: 999, background: 'var(--app-border)', overflow: 'hidden' }}>
                     <div
                       style={{
-                        width: `${pct}%`,
+                        width: `${Math.min(100, pct)}%`,
                         height: '100%',
                         background: 'var(--action-primary)',
                         borderRadius: 999,
@@ -439,27 +463,27 @@ export const SubjectDashboardView: React.FC<Props> = ({
         </div>
       </div>
 
-      {/* BEFA Rank & Confirmed Marks Estimator (from src/data/estimator.ts) */}
+      {/* Rank & Confirmed Marks Estimator */}
       <div className="folio-card" style={{ padding: 20 }}>
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 12, marginBottom: 14 }}>
           <div>
             <h2 className="serif-heading" style={{ fontSize: '1.35rem', margin: 0 }}>
-              BEFA Rank &amp; Confirmed Marks Estimator
+              {subject.code} Rank &amp; Confirmed Marks Estimator
             </h2>
             <p style={{ margin: '4px 0 0', fontSize: '0.84rem', color: 'var(--app-ink-secondary)' }}>
-              Computed by backtesting against all 6 LR21 papers (6×2M SAQ + best 4 of 6 LAQs = 60M).
+              Computed by backtesting against {subject.papersUsed} extracted past paper(s) (Part A SAQ + Part B LAQ = 60M).
             </p>
           </div>
 
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
             {(
               [
-                { key: 'HIGH', label: `HIGH Only (${befaMeta.tierCounts.HIGH})` },
+                { key: 'HIGH', label: `HIGH Only (${subject.tierCounts.HIGH})` },
                 {
                   key: 'HIGH_MEDIUM',
-                  label: `HIGH + MED (${befaMeta.tierCounts.HIGH + befaMeta.tierCounts.MEDIUM})`,
+                  label: `HIGH + MED (${subject.tierCounts.HIGH + subject.tierCounts.MEDIUM})`,
                 },
-                { key: 'ALL', label: `All Topics (${befaTopics.length})` },
+                { key: 'ALL', label: `All Topics (${subject.topicCount})` },
               ] as Array<{ key: Exclude<StudyPreset, 'CUSTOM'>; label: string }>
             ).map((opt) => (
               <button
@@ -509,33 +533,33 @@ export const SubjectDashboardView: React.FC<Props> = ({
                 fontWeight: 600,
               }}
             >
-              {befaEstimate.rank}
+              {subjectEstimate.rank}
             </div>
             <div>
               <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.74rem', opacity: 0.8 }}>
                 CONFIRMED ESTIMATE
               </div>
               <div style={{ fontSize: '1.35rem', fontWeight: 800 }}>
-                {befaEstimate.confirmedMarks} / 60 Marks
+                {subjectEstimate.confirmedMarks} / 60 Marks
               </div>
               <div style={{ fontSize: '0.79rem', color: 'var(--app-ink-secondary)' }}>
-                {befaEstimate.rankTitle}
+                {subjectEstimate.rankTitle}
               </div>
             </div>
           </div>
 
           <div style={{ padding: 16, borderRadius: 12, border: '1px solid var(--app-border)' }}>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: '0.74rem', color: 'var(--app-ink-muted)' }}>
-              LR21 PAPER BACKTEST RANGE
+              PAST PAPER BACKTEST RANGE
             </div>
             <div style={{ fontSize: '1.2rem', fontWeight: 700, marginTop: 4 }}>
-              {befaEstimate.minBacktest} – {befaEstimate.maxBacktest} / 60{' '}
+              {subjectEstimate.minBacktest} – {subjectEstimate.maxBacktest} / 60{' '}
               <span style={{ fontSize: '0.85rem', fontWeight: 500, color: 'var(--app-ink-secondary)' }}>
-                (avg {befaEstimate.avgBacktest})
+                (avg {subjectEstimate.avgBacktest})
               </span>
             </div>
             <div style={{ fontSize: '0.8rem', color: 'var(--app-ink-secondary)', marginTop: 4 }}>
-              Part A avg: {befaEstimate.saqAvgBacktest}/12 · Part B avg: {befaEstimate.laqAvgBacktest}/48
+              Part A avg: {subjectEstimate.saqAvgBacktest}/12 · Part B avg: {subjectEstimate.laqAvgBacktest}/48
             </div>
           </div>
 
@@ -544,7 +568,7 @@ export const SubjectDashboardView: React.FC<Props> = ({
               STRATEGIC VERDICT
             </div>
             <p style={{ margin: '5px 0 0', fontSize: '0.83rem', color: 'var(--app-ink-secondary)', lineHeight: 1.45 }}>
-              {befaEstimate.rankVerdict}
+              {subjectEstimate.rankVerdict}
             </p>
           </div>
         </div>
@@ -561,7 +585,7 @@ export const SubjectDashboardView: React.FC<Props> = ({
           }}
         >
           <CheckCircle2 size={14} />
-          <span>{befaMeta.honestLimits.join(' · ')}</span>
+          <span>{subject.honestLimits.join(' · ')}</span>
         </div>
       </div>
     </section>

@@ -1,32 +1,39 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowRight, Check, Clock, Play } from 'lucide-react';
-import {
-  allBefaFullQuestions,
-  type BefaFullQuestionItem,
-} from '../data/befaFullBank';
-import type { MlStudentState } from '../types/app';
+import { getQuestionsForSubject } from '../data/subjectBankRegistry';
+import type { MlStudentState, SubjectCode } from '../types/app';
+import type { UnifiedQuestionItem } from '../types/subjectBank';
 
 interface Props {
+  subjectCode: SubjectCode;
   mlState: MlStudentState;
-  onStartQuestion: (item: BefaFullQuestionItem) => void;
+  onStartQuestion: (item: UnifiedQuestionItem) => void;
 }
 
 type BudgetMinutes = 30 | 60 | 120;
 
-export const StudyPlannerView: React.FC<Props> = ({ mlState, onStartQuestion }) => {
+export const StudyPlannerView: React.FC<Props> = ({
+  subjectCode,
+  mlState,
+  onStartQuestion,
+}) => {
   const [budget, setBudget] = useState<BudgetMinutes>(60);
+  const subjectQuestions = useMemo(
+    () => getQuestionsForSubject(subjectCode),
+    [subjectCode]
+  );
 
   // Transparent pace estimates per Visual Brief §9 (1 LAQ ≈ 30–35m, 1 SAQ ≈ 10–15m)
   const sessionQueue = useMemo(() => {
     const revisedSet = new Set(mlState.revisedTopicIds);
-    const ranked = [...allBefaFullQuestions].sort((a, b) => {
+    const ranked = [...subjectQuestions].sort((a, b) => {
       const aRev = revisedSet.has(a.topicId) ? 1 : 0;
       const bRev = revisedSet.has(b.topicId) ? 1 : 0;
       if (aRev !== bRev) return aRev - bRev;
       return (b.predictionPct ?? -1) - (a.predictionPct ?? -1);
     });
 
-    const items: Array<{ item: BefaFullQuestionItem; estMinutes: number }> = [];
+    const items: Array<{ item: UnifiedQuestionItem; estMinutes: number }> = [];
     let used = 0;
     const seenTopics = new Set<string>();
 
@@ -41,7 +48,7 @@ export const StudyPlannerView: React.FC<Props> = ({ mlState, onStartQuestion }) 
       if (used >= budget) break;
     }
     return { items, totalEst: used };
-  }, [budget, mlState.revisedTopicIds]);
+  }, [subjectQuestions, budget, mlState.revisedTopicIds]);
 
   return (
     <section aria-labelledby="study-planner-heading">
@@ -54,7 +61,7 @@ export const StudyPlannerView: React.FC<Props> = ({ mlState, onStartQuestion }) 
           How much time do you have?
         </h1>
         <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.92rem' }}>
-          Pick a study window — builds a prioritized BEFA queue from unrevised high-radar topics (estimated pace: ~30 min/LAQ, ~15 min/SAQ).
+          Pick a study window — builds a prioritized {subjectCode} queue from unrevised high-radar topics (estimated pace: ~30 min/LAQ, ~15 min/SAQ).
         </p>
       </div>
 
@@ -144,7 +151,7 @@ export const StudyPlannerView: React.FC<Props> = ({ mlState, onStartQuestion }) 
                 <div>
                   <div style={{ fontWeight: 700, fontSize: '0.94rem' }}>{item.topicName}</div>
                   <div style={{ fontSize: '0.78rem', color: 'var(--app-ink-secondary)', marginTop: 2 }}>
-                    {item.unit} · {item.marks}M · {item.predictionPct}% radar · ~{estMinutes} min est.
+                    {item.unit} · {item.marks}M · {item.predictionPct !== null ? `${item.predictionPct}% radar` : 'no repeat data'} · ~{estMinutes} min est.
                   </div>
                 </div>
               </div>

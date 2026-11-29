@@ -1,11 +1,14 @@
 import React, { useMemo } from 'react';
 import { Check, Play } from 'lucide-react';
-import { UNITS, befaTopics } from '../data/befaData';
-import { computeBefaEstimator } from '../data/estimator';
+import { UNITS } from '../data/befaData';
+import { getQuestionsForSubject } from '../data/subjectBankRegistry';
+import { computeGenericSubjectEstimator } from '../data/subjectEstimator';
+import { SUBJECT_BY_CODE } from '../data/subjectsCatalog';
 import type { RankLetter, UnitName } from '../types/befa';
-import type { MlStudentState } from '../types/app';
+import type { MlStudentState, SubjectCode } from '../types/app';
 
 interface Props {
+  subjectCode: SubjectCode;
   mlState: MlStudentState;
   onSelectTargetGrade: (grade: RankLetter) => void;
   onResumeUnit: (unit: UnitName) => void;
@@ -13,7 +16,7 @@ interface Props {
 
 const TARGET_THRESHOLDS: Array<{ grade: RankLetter; marks: string; note: string }> = [
   { grade: 'S', marks: '54–60 / 60', note: 'All HIGH + MEDIUM + buffer topics' },
-  { grade: 'A', marks: '46–53 / 60', note: 'All 24 HIGH-tier anchor topics' },
+  { grade: 'A', marks: '46–53 / 60', note: 'All HIGH-tier anchor topics' },
   { grade: 'B', marks: '38–45 / 60', note: 'Strong multi-unit HIGH coverage' },
   { grade: 'C', marks: '30–37 / 60', note: 'Solid mid-band pass cushion' },
   { grade: 'D', marks: '24–29 / 60', note: '40% SEE pass mark zone' },
@@ -21,29 +24,49 @@ const TARGET_THRESHOLDS: Array<{ grade: RankLetter; marks: string; note: string 
 ];
 
 export const MyPreparationView: React.FC<Props> = ({
+  subjectCode,
   mlState,
   onSelectTargetGrade,
   onResumeUnit,
 }) => {
-  const revisedSet = useMemo(() => new Set(mlState.revisedTopicIds), [mlState.revisedTopicIds]);
-  const currentEstimate = useMemo(() => computeBefaEstimator(revisedSet), [revisedSet]);
+  const subject = SUBJECT_BY_CODE.get(subjectCode)!;
+  const subjectQuestions = useMemo(
+    () => getQuestionsForSubject(subjectCode),
+    [subjectCode]
+  );
 
-  const unitChecklist = useMemo(() => {
-    return UNITS.map((u) => {
-      const list = befaTopics.filter((t) => t.unit === u);
-      const rev = list.filter((t) => revisedSet.has(t.topicId)).length;
+  const revisedSet = useMemo(() => new Set(mlState.revisedTopicIds), [mlState.revisedTopicIds]);
+  const currentEstimate = useMemo(
+    () => computeGenericSubjectEstimator(subjectCode, 'HIGH', revisedSet),
+    [subjectCode, revisedSet]
+  );
+
+  const { unitChecklist, revisedTotal, totalTopicsCount } = useMemo(() => {
+    const allTopicIds = new Set<string>();
+    const list = UNITS.map((u) => {
+      const ids = Array.from(
+        new Set(subjectQuestions.filter((q) => q.unit === u).map((q) => q.topicId))
+      );
+      ids.forEach((id) => allTopicIds.add(id));
+      const rev = ids.filter((id) => revisedSet.has(id)).length;
       return {
         unit: u,
         revised: rev,
-        total: list.length,
-        isComplete: list.length > 0 && rev >= Math.ceil(list.length * 0.6),
+        total: ids.length,
+        isComplete: ids.length > 0 && rev >= Math.ceil(ids.length * 0.6),
       };
     });
-  }, [revisedSet]);
+    const revAll = Array.from(allTopicIds).filter((id) => revisedSet.has(id)).length;
+    return {
+      unitChecklist: list,
+      revisedTotal: revAll,
+      totalTopicsCount: Math.max(1, allTopicIds.size),
+    };
+  }, [subjectQuestions, revisedSet]);
 
   const unitsRevisedCount = unitChecklist.filter((u) => u.isComplete).length;
   const nextPendingUnit = unitChecklist.find((u) => !u.isComplete)?.unit ?? mlState.lastActiveUnit;
-  const ringPct = Math.round((mlState.revisedTopicIds.length / Math.max(1, befaTopics.length)) * 100);
+  const ringPct = Math.round((revisedTotal / totalTopicsCount) * 100);
 
   return (
     <section aria-labelledby="prep-heading">
@@ -53,10 +76,10 @@ export const MyPreparationView: React.FC<Props> = ({
           className="serif-heading"
           style={{ fontSize: 'clamp(1.7rem, 3vw, 2.35rem)', margin: 0 }}
         >
-          My preparation
+          {subjectCode} · My preparation
         </h1>
         <p style={{ margin: '5px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.94rem' }}>
-          Hello{mlState.studentName ? `, ${mlState.studentName}` : ''}. Track revised topics against real LR21 paper backtests.
+          Hello{mlState.studentName ? `, ${mlState.studentName}` : ''}. Track {subject.name} revised topics against extracted past-paper backtests.
         </p>
       </div>
 
@@ -115,7 +138,7 @@ export const MyPreparationView: React.FC<Props> = ({
 
             <div>
               <div style={{ fontSize: '1.15rem', fontWeight: 700 }}>
-                {mlState.revisedTopicIds.length} of {befaTopics.length} topics revised
+                {revisedTotal} of {totalTopicsCount} question clusters revised
               </div>
               <div style={{ fontSize: '0.84rem', color: 'var(--app-ink-secondary)', marginTop: 4 }}>
                 Current projected score: <strong>{currentEstimate.confirmedMarks} / 60</strong> (Rank{' '}

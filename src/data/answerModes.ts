@@ -1,5 +1,14 @@
-import type { AnswerSection, AnswerSpec, BefaQuestionItem } from '../types/befa';
+import type { AnswerSection, AnswerSpec, QuestionKind } from '../types/befa';
 import type { AnswerDifficulty, AnswerLength } from '../types/app';
+
+export interface ModeRenderableQuestion {
+  kind: QuestionKind;
+  co: string;
+  btl: string;
+  marks: number;
+  citations: string[];
+  repeatCount: number;
+}
 
 export interface RenderedAnswerView {
   badgeLabel: string;
@@ -16,14 +25,14 @@ function toEasySentence(text: string): string {
   return sentences.slice(0, 2).join(' ');
 }
 
-function buildExaminerAdditions(item: BefaQuestionItem): string[] {
+function buildExaminerAdditions(item: ModeRenderableQuestion): string[] {
   const notes: string[] = [];
   notes.push(
     `CO/BTL Alignment: Targets ${item.co} at ${item.btl} level (${item.marks} marks). Frame definitions precisely before moving to classifications or formulas.`
   );
   if (item.kind === 'LAQ') {
     notes.push(
-      `Examiner Differentiation (${item.marks}M): Pair your headings with either a neatly labelled diagram or a 4–5 row comparison table and underline key economic/accounting terms.`
+      `Examiner Differentiation (${item.marks}M): Pair your headings with either a neatly labelled diagram or a 4–5 row comparison table and underline key technical terms.`
     );
   }
   if (item.citations.length > 0) {
@@ -40,7 +49,7 @@ function buildExaminerAdditions(item: BefaQuestionItem): string[] {
  */
 export function renderAnswerForModes(
   spec: AnswerSpec,
-  item: BefaQuestionItem,
+  item: ModeRenderableQuestion,
   difficulty: AnswerDifficulty,
   length: AnswerLength
 ): RenderedAnswerView {

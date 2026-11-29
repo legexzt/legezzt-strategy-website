@@ -12,6 +12,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { befaMeta } from '../data/befaData';
+import { SUBJECT_BY_CODE } from '../data/subjectsCatalog';
 import type { OwnerConfig, ScreenId, SubjectCode } from '../types/app';
 
 interface Props {
@@ -146,37 +147,40 @@ export const AppShell: React.FC<Props> = ({
         </header>
 
         {/* Times-Now-style Top Prediction Ticker */}
-        {ownerConfig.effects.tickerEnabled && (
-          <div className="shell-ticker-bar ticker-wrap" aria-label="Top High-Yield Predictions">
-            <div className="shell-ticker-tag">
-              <span className="live-dot" />
-              RADAR LIVE
-            </div>
-            <div style={{ overflow: 'hidden', flex: 1 }}>
-              <div className="ticker-track">
-                {[...befaMeta.top5High, ...befaMeta.top5High].map((t, idx) => (
-                  <span
-                    key={`${t.topic}-${idx}`}
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: 10,
-                      padding: '0 22px',
-                      whiteSpace: 'nowrap',
-                      color: 'rgba(235, 240, 236, 0.86)',
-                    }}
-                  >
-                    <strong style={{ color: '#7ee8b4', fontFamily: 'var(--font-mono)' }}>
-                      {t.unit} · {t.marks}M
-                    </strong>
-                    <span>{t.topic}</span>
-                    <span style={{ opacity: 0.45 }}>|</span>
-                  </span>
-                ))}
+        {ownerConfig.effects.tickerEnabled && (() => {
+          const tickerItems = SUBJECT_BY_CODE.get(activeSubject)?.top5High ?? befaMeta.top5High;
+          return (
+            <div className="shell-ticker-bar ticker-wrap" aria-label="Top High-Yield Predictions">
+              <div className="shell-ticker-tag">
+                <span className="live-dot" />
+                {activeSubject} LIVE
+              </div>
+              <div style={{ overflow: 'hidden', flex: 1 }}>
+                <div className="ticker-track">
+                  {[...tickerItems, ...tickerItems].map((t, idx) => (
+                    <span
+                      key={`${t.topic}-${idx}`}
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: 10,
+                        padding: '0 22px',
+                        whiteSpace: 'nowrap',
+                        color: 'rgba(235, 240, 236, 0.86)',
+                      }}
+                    >
+                      <strong style={{ color: '#7ee8b4', fontFamily: 'var(--font-mono)' }}>
+                        {t.unit}{t.marks !== null ? ` · ${t.marks}M` : ''}
+                      </strong>
+                      <span>{t.topic}</span>
+                      <span style={{ opacity: 0.45 }}>|</span>
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
-          </div>
-        )}
+          );
+        })()}
 
         {/* Breadcrumb Strip */}
         <div className="shell-topbar">

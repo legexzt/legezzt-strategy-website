@@ -1,24 +1,30 @@
 import React, { useMemo, useState } from 'react';
 import { BookOpen, ChevronLeft, ChevronRight, FileText, GitBranch, Sigma } from 'lucide-react';
-import { BEFA_DIAGRAMS, BEFA_FORMULAS } from '../data/formulas';
-import { BEFA_UNIT_STUDY_STRIP } from '../data/keywordsAndNotes';
+import { getDiagramsForSubject, getFormulasForSubject } from '../data/subjectFormulas';
+import { getUnitStudyStripForSubject } from '../data/subjectKeywordsAndTricks';
+import type { SubjectCode } from '../types/app';
 import type { ReferenceCardPayload } from './ReferenceCardView';
-import { BefaDiagramSvg } from './BefaDiagramSvg';
+import { SubjectDiagramSvg } from './SubjectDiagramSvg';
 
 export type RevisionTab = 'keywords' | 'keynotes' | 'formulas' | 'diagrams';
 
 interface Props {
+  subjectCode: SubjectCode;
   onOpenCard: (cardList: ReferenceCardPayload[], index: number) => void;
 }
 
-export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
-  const [activeTab, setActiveTab] = useState<RevisionTab>('formulas');
+export const RevisionDeskView: React.FC<Props> = ({ subjectCode, onOpenCard }) => {
+  const [activeTab, setActiveTab] = useState<RevisionTab>('keywords');
   const [carouselIdx, setCarouselIdx] = useState(0);
+
+  const unitStrip = useMemo(() => getUnitStudyStripForSubject(subjectCode), [subjectCode]);
+  const subjectFormulas = useMemo(() => getFormulasForSubject(subjectCode), [subjectCode]);
+  const subjectDiagrams = useMemo(() => getDiagramsForSubject(subjectCode), [subjectCode]);
 
   const cards = useMemo<ReferenceCardPayload[]>(() => {
     if (activeTab === 'keywords') {
-      return BEFA_UNIT_STUDY_STRIP.map((u) => ({
-        id: `kw-${u.unit}`,
+      return unitStrip.map((u) => ({
+        id: `kw-${subjectCode}-${u.unit}`,
         category: 'Keywords',
         unit: u.unit,
         title: `${u.unit} — Essential Exam Keywords`,
@@ -27,8 +33,8 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
       }));
     }
     if (activeTab === 'keynotes') {
-      return BEFA_UNIT_STUDY_STRIP.map((u) => ({
-        id: `kn-${u.unit}`,
+      return unitStrip.map((u) => ({
+        id: `kn-${subjectCode}-${u.unit}`,
         category: 'Key Notes',
         unit: u.unit,
         title: `${u.unit} — High-Yield Keynotes`,
@@ -37,7 +43,7 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
       }));
     }
     if (activeTab === 'formulas') {
-      return BEFA_FORMULAS.map((f) => ({
+      return subjectFormulas.map((f) => ({
         id: f.id,
         category: 'Formulas',
         unit: f.unit,
@@ -46,7 +52,7 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
         formulaSrc: f.src,
       }));
     }
-    return BEFA_DIAGRAMS.map((d) => ({
+    return subjectDiagrams.map((d) => ({
       id: d.id,
       category: 'Diagrams',
       unit: d.unit,
@@ -54,7 +60,7 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
       subtitle: d.caption,
       diagramId: d.id,
     }));
-  }, [activeTab]);
+  }, [activeTab, subjectCode, unitStrip, subjectFormulas, subjectDiagrams]);
 
   const safeIdx = Math.min(carouselIdx, Math.max(0, cards.length - 1));
   const currentCard = cards[safeIdx];
@@ -72,10 +78,10 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
           className="serif-heading"
           style={{ fontSize: 'clamp(1.65rem, 3vw, 2.3rem)', margin: 0 }}
         >
-          BEFA Revision Desk
+          {subjectCode} Revision Desk
         </h1>
         <p style={{ margin: '6px 0 0', color: 'var(--app-ink-secondary)', fontSize: '0.92rem' }}>
-          Keywords, Key Notes, 14 SVG Formulas and 9 Exam Diagrams — tap any card to open the full Reference Card viewer.
+          Keywords, Key Notes, {subjectFormulas.length} SVG Formulas and {subjectDiagrams.length} Exam Diagrams — tap any card to open the full Reference Card viewer.
         </p>
       </div>
 
@@ -89,10 +95,10 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
         }}
       >
         {[
-          { id: 'keywords' as RevisionTab, label: 'Keywords', sub: '5 Unit Decks', icon: <BookOpen size={17} /> },
-          { id: 'keynotes' as RevisionTab, label: 'Key Notes', sub: '5 Unit Briefs', icon: <FileText size={17} /> },
-          { id: 'formulas' as RevisionTab, label: 'Formulas', sub: `${BEFA_FORMULAS.length} SVG Images`, icon: <Sigma size={17} /> },
-          { id: 'diagrams' as RevisionTab, label: 'Diagrams', sub: `${BEFA_DIAGRAMS.length} Charts`, icon: <GitBranch size={17} /> },
+          { id: 'keywords' as RevisionTab, label: 'Keywords', sub: `${unitStrip.length} Unit Decks`, icon: <BookOpen size={17} /> },
+          { id: 'keynotes' as RevisionTab, label: 'Key Notes', sub: `${unitStrip.length} Unit Briefs`, icon: <FileText size={17} /> },
+          { id: 'formulas' as RevisionTab, label: 'Formulas', sub: `${subjectFormulas.length} SVG Images`, icon: <Sigma size={17} /> },
+          { id: 'diagrams' as RevisionTab, label: 'Diagrams', sub: `${subjectDiagrams.length} Charts`, icon: <GitBranch size={17} /> },
         ].map((tab) => {
           const active = activeTab === tab.id;
           return (
@@ -194,7 +200,7 @@ export const RevisionDeskView: React.FC<Props> = ({ onOpenCard }) => {
 
             {currentCard.diagramId && (
               <div style={{ maxWidth: 680, margin: '0 auto' }}>
-                <BefaDiagramSvg diagramId={currentCard.diagramId} />
+                <SubjectDiagramSvg diagramId={currentCard.diagramId} />
               </div>
             )}
 

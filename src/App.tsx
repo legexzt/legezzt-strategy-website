@@ -1,8 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import {
-  allBefaFullQuestions,
-  type BefaFullQuestionItem,
-} from './data/befaFullBank';
+import { getProofPdfsForSubject } from './data/proofCatalog';
+import { getQuestionsForSubject } from './data/subjectBankRegistry';
+import { SUBJECT_BY_CODE } from './data/subjectsCatalog';
 import {
   DEFAULT_OWNER_CONFIG,
   appendMlEvent,
@@ -28,6 +27,7 @@ import type {
   SubjectCode,
   ThemeName,
 } from './types/app';
+import type { UnifiedQuestionItem } from './types/subjectBank';
 import { AppShell } from './components/AppShell';
 import { EntranceView } from './components/EntranceView';
 import { ExamAnswerView } from './components/ExamAnswerView';
@@ -63,7 +63,7 @@ export const App: React.FC = () => {
   const [selectedUnit, setSelectedUnit] = useState<UnitName>(mlState.lastActiveUnit || 'Unit II');
   const [selectedKind, setSelectedKind] = useState<QuestionKind>('LAQ');
   const [activeQuestionId, setActiveQuestionId] = useState<string | null>(null);
-  const [answerItem, setAnswerItem] = useState<BefaFullQuestionItem | null>(null);
+  const [answerItem, setAnswerItem] = useState<UnifiedQuestionItem | null>(null);
   const [returnScreen, setReturnScreen] = useState<ScreenId>('question-bank');
   const [savedScrollY, setSavedScrollY] = useState<number>(0);
 
@@ -106,6 +106,10 @@ export const App: React.FC = () => {
 
   const handleSelectSubject = (code: SubjectCode) => {
     setActiveSubject(code);
+    setActiveQuestionId(null);
+    setAnswerItem(null);
+    const docs = getProofPdfsForSubject(code);
+    if (docs[0]) setProofPaperId(docs[0].id);
     setScreen('dashboard');
     window.scrollTo(0, 0);
   };
@@ -121,11 +125,24 @@ export const App: React.FC = () => {
     if (opts?.kind) {
       setSelectedKind(opts.kind);
     }
+    const isBuilt = SUBJECT_BY_CODE.get(activeSubject)?.isFullyBuilt ?? false;
+    const studyScreens: ScreenId[] = [
+      'question-bank',
+      'model-papers',
+      'revision-desk',
+      'study-planner',
+      'my-preparation',
+    ];
+    if (!isBuilt && studyScreens.includes(nextScreen)) {
+      setScreen('dashboard');
+      window.scrollTo(0, 0);
+      return;
+    }
     setScreen(nextScreen);
     window.scrollTo(0, 0);
   };
 
-  const handleInspectQuestion = (item: BefaFullQuestionItem) => {
+  const handleInspectQuestion = (item: UnifiedQuestionItem) => {
     setActiveQuestionId(item.id);
     setMlState((prev) => {
       const nextCount = (prev.topicOpenCounts[item.topicId] ?? 0) + 1;
@@ -136,14 +153,14 @@ export const App: React.FC = () => {
         },
         {
           type: 'topic_open',
-          subject: 'BEFA',
+          subject: item.subject,
           topicId: item.topicId,
         }
       );
     });
   };
 
-  const handleViewAnswer = (item: BefaFullQuestionItem, origin: ScreenId) => {
+  const handleViewAnswer = (item: UnifiedQuestionItem, origin: ScreenId) => {
     setSavedScrollY(window.scrollY);
     setReturnScreen(origin);
     setAnswerItem(item);
@@ -160,7 +177,7 @@ export const App: React.FC = () => {
         },
         {
           type: 'answer_view',
-          subject: 'BEFA',
+          subject: item.subject,
           topicId: item.topicId,
         }
       );
@@ -191,7 +208,7 @@ export const App: React.FC = () => {
         : [...prev.revisedTopicIds, topicId];
       return appendMlEvent(
         { ...prev, revisedTopicIds: nextList },
-        { type: 'mark_revised', subject: 'BEFA', topicId, detail: exists ? 'unmarked' : 'revised' }
+        { type: 'mark_revised', subject: activeSubject, topicId, detail: exists ? 'unmarked' : 'revised' }
       );
     });
   };
@@ -294,6 +311,7 @@ export const App: React.FC = () => {
 
         {screen === 'question-bank' && (
           <QuestionBankView
+            subjectCode={activeSubject}
             selectedUnit={selectedUnit}
             selectedKind={selectedKind}
             activeQuestionId={activeQuestionId}
@@ -310,6 +328,7 @@ export const App: React.FC = () => {
 
         {screen === 'model-papers' && (
           <ModelPapersView
+            subjectCode={activeSubject}
             mlState={mlState}
             onViewAnswer={(item) => handleViewAnswer(item, 'model-papers')}
           />
@@ -317,7 +336,7 @@ export const App: React.FC = () => {
 
         {screen === 'answer' && (
           <ExamAnswerView
-            item={answerItem ?? allBefaFullQuestions[0]}
+            item={answerItem ?? getQuestionsForSubject(activeSubject)[0]}
             mlState={mlState}
             ownerConfig={activeOwnerConfig}
             onBack={handleBackFromAnswer}
@@ -329,6 +348,7 @@ export const App: React.FC = () => {
 
         {screen === 'revision-desk' && (
           <RevisionDeskView
+            subjectCode={activeSubject}
             onOpenCard={(list, idx) => {
               setRefCards(list);
               setRefIndex(idx);
@@ -348,12 +368,13 @@ export const App: React.FC = () => {
 
         {screen === 'study-planner' && (
           <StudyPlannerView
+            subjectCode={activeSubject}
             mlState={mlState}
             onStartQuestion={(item) => {
               setMlState((prev) =>
                 appendMlEvent(
                   { ...prev, completedSessions: prev.completedSessions + 1 },
-                  { type: 'session_start', subject: 'BEFA', topicId: item.topicId }
+                  { type: 'session_start', subject: item.subject, topicId: item.topicId }
                 )
               );
               handleViewAnswer(item, 'question-bank');
@@ -363,6 +384,7 @@ export const App: React.FC = () => {
 
         {screen === 'my-preparation' && (
           <MyPreparationView
+            subjectCode={activeSubject}
             mlState={mlState}
             onSelectTargetGrade={(g: RankLetter) => setMlState((prev) => updateTargetGrade(prev, g))}
             onResumeUnit={(u) => handleNavigate('question-bank', { unit: u })}

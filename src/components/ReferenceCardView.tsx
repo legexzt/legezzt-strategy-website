@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowLeft, ArrowRight, Bookmark, ZoomIn, ZoomOut } from 'lucide-react';
 import type { UnitName } from '../types/befa';
-import { BefaDiagramSvg } from './BefaDiagramSvg';
+import { SubjectDiagramSvg } from './SubjectDiagramSvg';
 
 export interface ReferenceCardPayload {
   id: string;
@@ -134,7 +134,7 @@ export const ReferenceCardView: React.FC<Props> = ({
                 style={{ width: '100%', height: 'auto', display: 'block' }}
               />
             )}
-            {card.diagramId && <BefaDiagramSvg diagramId={card.diagramId} />}
+            {card.diagramId && <SubjectDiagramSvg diagramId={card.diagramId} />}
             {card.keywords && (
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 9, padding: 8 }}>
                 {card.keywords.map((kw) => (

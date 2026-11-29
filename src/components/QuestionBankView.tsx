@@ -1,29 +1,28 @@
 import React, { useMemo, useState } from 'react';
 import { Award, Check, Flame, Search, Shuffle } from 'lucide-react';
 import { UNITS } from '../data/befaData';
-import {
-  befaFullLaqs,
-  befaFullSaqs,
-  type BefaFullQuestionItem,
-} from '../data/befaFullBank';
-import { computeBefaUnitProjection } from '../data/estimator';
+import { getQuestionsForSubject } from '../data/subjectBankRegistry';
+import { computeSubjectUnitProjection } from '../data/subjectEstimator';
 import type { QuestionKind, UnitName } from '../types/befa';
-import type { MlStudentState } from '../types/app';
+import type { MlStudentState, SubjectCode } from '../types/app';
+import type { UnifiedQuestionItem } from '../types/subjectBank';
 import { LaurelZCrest } from './MarksCrest';
 import { RepeatHistoryDrawer } from './RepeatHistoryDrawer';
 
 interface Props {
+  subjectCode: SubjectCode;
   selectedUnit: UnitName;
   selectedKind: QuestionKind;
   activeQuestionId: string | null;
   mlState: MlStudentState;
   onChangeUnit: (unit: UnitName) => void;
   onChangeKind: (kind: QuestionKind) => void;
-  onInspectQuestion: (item: BefaFullQuestionItem) => void;
-  onViewAnswer: (item: BefaFullQuestionItem) => void;
+  onInspectQuestion: (item: UnifiedQuestionItem) => void;
+  onViewAnswer: (item: UnifiedQuestionItem) => void;
 }
 
 export const QuestionBankView: React.FC<Props> = ({
+  subjectCode,
   selectedUnit,
   selectedKind,
   activeQuestionId,
@@ -36,14 +35,31 @@ export const QuestionBankView: React.FC<Props> = ({
   const [searchQuery, setSearchQuery] = useState('');
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
+  const subjectQuestions = useMemo(
+    () => getQuestionsForSubject(subjectCode),
+    [subjectCode]
+  );
+  const subjectSaqs = useMemo(
+    () => subjectQuestions.filter((q) => q.kind === 'SAQ'),
+    [subjectQuestions]
+  );
+  const subjectLaqs = useMemo(
+    () => subjectQuestions.filter((q) => q.kind === 'LAQ'),
+    [subjectQuestions]
+  );
+  const laqMarksLabel = useMemo(() => {
+    const uniq = Array.from(new Set(subjectLaqs.map((q) => q.marks))).sort((a, b) => a - b);
+    return uniq.length > 0 ? uniq.map((m) => `${m}M`).join(' / ') : 'Essay';
+  }, [subjectLaqs]);
+
   const revisedSet = useMemo(() => new Set(mlState.revisedTopicIds), [mlState.revisedTopicIds]);
   const unitProjection = useMemo(
-    () => computeBefaUnitProjection(selectedUnit),
-    [selectedUnit]
+    () => computeSubjectUnitProjection(subjectCode, selectedUnit),
+    [subjectCode, selectedUnit]
   );
 
   const { highItems, randomItems } = useMemo(() => {
-    const source = selectedKind === 'SAQ' ? befaFullSaqs : befaFullLaqs;
+    const source = selectedKind === 'SAQ' ? subjectSaqs : subjectLaqs;
     const qLower = searchQuery.trim().toLowerCase();
     const unitFiltered = source.filter((item) => {
       if (item.unit !== selectedUnit) return false;
@@ -61,18 +77,18 @@ export const QuestionBankView: React.FC<Props> = ({
       highItems: unitFiltered.filter((i) => i.bucket === 'HIGH'),
       randomItems: unitFiltered.filter((i) => i.bucket === 'RANDOM'),
     };
-  }, [selectedUnit, selectedKind, searchQuery]);
+  }, [subjectSaqs, subjectLaqs, selectedUnit, selectedKind, searchQuery]);
 
   const saqCount = useMemo(
-    () => befaFullSaqs.filter((q) => q.unit === selectedUnit).length,
-    [selectedUnit]
+    () => subjectSaqs.filter((q) => q.unit === selectedUnit).length,
+    [subjectSaqs, selectedUnit]
   );
   const laqCount = useMemo(
-    () => befaFullLaqs.filter((q) => q.unit === selectedUnit).length,
-    [selectedUnit]
+    () => subjectLaqs.filter((q) => q.unit === selectedUnit).length,
+    [subjectLaqs, selectedUnit]
   );
 
-  const renderQuestionRow = (item: BefaFullQuestionItem, index: number) => {
+  const renderQuestionRow = (item: UnifiedQuestionItem, index: number) => {
     const isActive = activeQuestionId === item.id || hoveredId === item.id;
     const isRevised = revisedSet.has(item.topicId);
 
@@ -213,10 +229,10 @@ export const QuestionBankView: React.FC<Props> = ({
           className="serif-heading"
           style={{ fontSize: 'clamp(1.65rem, 3vw, 2.2rem)', margin: 0 }}
         >
-          BEFA Full Bank · {selectedUnit}
+          {subjectCode} Full Bank · {selectedUnit}
         </h1>
         <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--app-ink-secondary)' }}>
-          Complete merged Question Bank + LR21 past papers ({saqCount + laqCount} questions in {selectedUnit}). Questions only until View Answer is clicked.
+          Complete merged Question Bank + past papers ({saqCount + laqCount} questions in {selectedUnit}). Questions only until View Answer is clicked.
         </p>
 
         <div
@@ -281,7 +297,7 @@ export const QuestionBankView: React.FC<Props> = ({
               color: selectedKind === 'LAQ' ? 'var(--action-primary-ink)' : 'var(--app-ink-secondary)',
             }}
           >
-            LAQ (6M / 12M) · {laqCount}
+            LAQ ({laqMarksLabel}) · {laqCount}
           </button>
         </div>
       </div>

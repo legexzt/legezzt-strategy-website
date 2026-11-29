@@ -1,47 +1,102 @@
 import React, { useMemo, useState } from 'react';
+import { befaMeta, getTopicIdForCitation } from '../data/befaData';
 import {
-  befaMeta,
-  befaPapers,
-  befaRawQuestions,
-  getTopicIdForCitation,
-} from '../data/befaData';
-import {
-  allBefaFullQuestions,
-  type BefaFullQuestionItem,
-} from '../data/befaFullBank';
-import type { MlStudentState } from '../types/app';
+  getPapersAndRawQuestions,
+  getQuestionsForSubject,
+} from '../data/subjectBankRegistry';
+import { SUBJECT_BY_CODE } from '../data/subjectsCatalog';
+import type { MlStudentState, SubjectCode } from '../types/app';
+import type { UnifiedQuestionItem } from '../types/subjectBank';
 import { LaurelZCrest } from './MarksCrest';
 import { RepeatHistoryDrawer } from './RepeatHistoryDrawer';
 
 interface Props {
+  subjectCode: SubjectCode;
   mlState: MlStudentState;
-  onViewAnswer: (item: BefaFullQuestionItem) => void;
+  onViewAnswer: (item: UnifiedQuestionItem) => void;
 }
 
-export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
-  const [selectedPaperId, setSelectedPaperId] = useState<string>(befaPapers[0]?.id ?? 'P1');
+export const ModelPapersView: React.FC<Props> = ({
+  subjectCode,
+  mlState,
+  onViewAnswer,
+}) => {
+  const subject = SUBJECT_BY_CODE.get(subjectCode)!;
+  const { papers, rawQuestions } = useMemo(
+    () => getPapersAndRawQuestions(subjectCode),
+    [subjectCode]
+  );
+  const subjectQuestions = useMemo(
+    () => getQuestionsForSubject(subjectCode),
+    [subjectCode]
+  );
+
+  const [selectedPaperId, setSelectedPaperId] = useState<string>(papers[0]?.id ?? '');
   const [activeRawKey, setActiveRawKey] = useState<string | null>(null);
 
   const activePaper = useMemo(
-    () => befaPapers.find((p) => p.id === selectedPaperId) ?? befaPapers[0],
-    [selectedPaperId]
+    () => papers.find((p) => p.id === selectedPaperId) ?? papers[0],
+    [papers, selectedPaperId]
   );
 
-  // Preserve exact original question order from BEFA_analysis.json
   const paperQuestions = useMemo(
-    () => befaRawQuestions.filter((q) => q.paper === selectedPaperId),
-    [selectedPaperId]
+    () => (activePaper ? rawQuestions.filter((q) => q.paper === activePaper.id) : []),
+    [rawQuestions, activePaper]
   );
 
-  const resolveLinkedQuestion = (citation: string, marks: number): BefaFullQuestionItem | null => {
-    const topicId = getTopicIdForCitation(citation);
-    if (!topicId) return null;
-    const preferredKind = marks === 2 ? 'SAQ' : 'LAQ';
-    return (
-      allBefaFullQuestions.find((q) => q.topicId === topicId && q.kind === preferredKind) ??
-      allBefaFullQuestions.find((q) => q.topicId === topicId) ??
-      null
+  const resolveLinkedQuestion = (
+    paperId: string,
+    qno: string,
+    rawText: string,
+    marks: number
+  ): UnifiedQuestionItem | null => {
+    const preferredKind = marks <= 3 ? 'SAQ' : 'LAQ';
+
+    if (subjectCode === 'BEFA') {
+      const citKey = `${paperId}-Q${qno}`;
+      const topicId = getTopicIdForCitation(citKey);
+      if (topicId) {
+        const hit =
+          subjectQuestions.find((q) => q.topicId === topicId && q.kind === preferredKind) ??
+          subjectQuestions.find((q) => q.topicId === topicId);
+        if (hit) return hit;
+      }
+    }
+
+    const normPaperQ = `${paperId} ${qno}`.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const byCitation = subjectQuestions.find(
+      (q) =>
+        q.kind === preferredKind &&
+        q.citations.some((c) => c.toLowerCase().replace(/[^a-z0-9]+/g, ' ').includes(normPaperQ))
     );
+    if (byCitation) return byCitation;
+
+    const cleanRaw = rawText.toLowerCase().replace(/[^a-z0-9\s]+/g, ' ').trim();
+    const prefix = cleanRaw.slice(0, 36);
+    if (prefix.length >= 10) {
+      const byPrefix =
+        subjectQuestions.find((q) => q.kind === preferredKind && q.question.toLowerCase().replace(/[^a-z0-9\s]+/g, ' ').includes(prefix)) ??
+        subjectQuestions.find((q) => q.question.toLowerCase().replace(/[^a-z0-9\s]+/g, ' ').includes(prefix));
+      if (byPrefix) return byPrefix;
+    }
+
+    // Fallback: overlap of meaningful words
+    const tokens = cleanRaw.split(/\s+/).filter((w) => w.length > 3).slice(0, 6);
+    if (tokens.length > 0) {
+      let best: UnifiedQuestionItem | null = null;
+      let bestScore = 0;
+      for (const q of subjectQuestions) {
+        if (q.kind !== preferredKind) continue;
+        const ql = q.question.toLowerCase();
+        const score = tokens.reduce((acc, t) => acc + (ql.includes(t) ? 1 : 0), 0);
+        if (score > bestScore && score >= Math.min(2, tokens.length)) {
+          bestScore = score;
+          best = q;
+        }
+      }
+      if (best) return best;
+    }
+    return null;
   };
 
   return (
@@ -66,10 +121,10 @@ export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
           className="serif-heading"
           style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', margin: 0 }}
         >
-          BEFA · Real Papers ({activePaper?.id})
+          {subjectCode} · Real Papers ({activePaper?.id ?? '—'})
         </h1>
         <p style={{ margin: 0, fontSize: '0.84rem', color: 'var(--app-ink-secondary)' }}>
-          Original LR21 question sequence preserved verbatim. Select any question to inspect cross-year Main &amp; Backlog repeats.
+          Original past-paper question sequence preserved verbatim. Select any question to inspect repeats and open its answer.
         </p>
 
         {/* Paper Selector */}
@@ -82,7 +137,7 @@ export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
             marginTop: 8,
           }}
         >
-          {befaPapers.map((p) => (
+          {papers.map((p) => (
             <button
               key={p.id}
               type="button"
@@ -90,7 +145,7 @@ export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
                 setSelectedPaperId(p.id);
                 setActiveRawKey(null);
               }}
-              className={selectedPaperId === p.id ? 'folio-btn-primary' : 'folio-btn-secondary'}
+              className={activePaper?.id === p.id ? 'folio-btn-primary' : 'folio-btn-secondary'}
               style={{ padding: '7px 12px', fontSize: '0.8rem' }}
             >
               {p.id} · {p.year} ({p.category})
@@ -126,7 +181,7 @@ export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
       <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 18 }}>
         {paperQuestions.map((rq) => {
           const rawKey = `${rq.paper}-Q${rq.qno}`;
-          const linked = resolveLinkedQuestion(rawKey, rq.marks);
+          const linked = resolveLinkedQuestion(rq.paper, rq.qno, rq.text, rq.marks);
           const isOpen = activeRawKey === rawKey;
 
           return (
@@ -193,12 +248,12 @@ export const ModelPapersView: React.FC<Props> = ({ mlState, onViewAnswer }) => {
         })}
       </div>
 
-      {/* Provenance Note on Model Papers 1-7 & Blocked Scanned Paper */}
+      {/* Provenance Note on Faculty Banks & Scanned Papers */}
       <div className="folio-card" style={{ padding: '14px 18px', fontSize: '0.82rem', color: 'var(--app-ink-secondary)' }}>
         <div>
-          <strong>Match-check sources:</strong> {befaMeta.impSources.join(' · ')}
+          <strong>Match-check sources:</strong> {subject.impSources.join(' · ')}
         </div>
-        {befaMeta.blocked.length > 0 && (
+        {subjectCode === 'BEFA' && befaMeta.blocked.length > 0 && (
           <div style={{ marginTop: 6, color: 'var(--app-ink-muted)' }}>
             <strong>Excluded scanned file:</strong> {befaMeta.blocked[0].file} — {befaMeta.blocked[0].reason}
           </div>

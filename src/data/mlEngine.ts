@@ -1,4 +1,4 @@
-import type { BefaQuestionItem, RankLetter, UnitName } from '../types/befa';
+import type { QuestionKind, RankLetter, Tier, UnitName, YearBreakdown } from '../types/befa';
 import type {
   AnswerDifficulty,
   AnswerLength,
@@ -9,6 +9,23 @@ import type {
   ThemeName,
   TopicStrategicAnalysis,
 } from '../types/app';
+
+export interface AnalyzableQuestionItem {
+  subject?: SubjectCode;
+  topicId: string;
+  kind: QuestionKind;
+  unit: UnitName;
+  marks: number;
+  co: string;
+  btl: string;
+  tier: Tier;
+  inImp: boolean;
+  inModelPaper: boolean;
+  citations: string[];
+  yearBreakdown: YearBreakdown[];
+  repeatCount: number;
+  predictionPct: number | null;
+}
 
 const STUDENT_KEY = 'legezt.ml.student.v1';
 const THEME_KEY = 'legezt.ui.theme.v1';
@@ -184,13 +201,14 @@ export function updateLastUnit(state: MlStudentState, unit: UnitName): MlStudent
 }
 
 /**
- * Generates an honest, strictly evidence-grounded analysis for a BEFA question.
- * Never fabricates years, repeat counts, or paper statistics outside BEFA_analysis.json.
+ * Generates an honest, strictly evidence-grounded analysis for any subject question.
+ * Never fabricates years, repeat counts, or paper statistics outside extracted sources.
  */
 export function buildTopicAnalysis(
-  item: BefaQuestionItem,
+  item: AnalyzableQuestionItem,
   mlState: MlStudentState
 ): TopicStrategicAnalysis {
+  const subjectLabel = item.subject ?? 'BEFA';
   const activeYears = item.yearBreakdown.filter((y) => y.totalCount > 0);
   const yearList = activeYears.map((y) => String(y.year)).join(', ');
   const mainHits = item.yearBreakdown.reduce((acc, y) => acc + y.mainCount, 0);
@@ -201,36 +219,40 @@ export function buildTopicAnalysis(
   if (activeYears.length > 0) {
     signalParts.push(`appeared in ${activeYears.length} exam year(s) (${yearList})`);
   } else {
-    signalParts.push('appears in recent IMP / Model Paper banks without a 2023–2025 paper repeat');
+    signalParts.push('appears in Question Banks / Model Papers with no extracted past-paper repeat');
   }
   if (item.inImp) signalParts.push('flagged in Question Banks');
-  if (item.inModelPaper) signalParts.push('included in Model Papers 1–7');
+  if (item.inModelPaper) signalParts.push('included in Model Papers');
+
+  const radarLabel =
+    item.predictionPct !== null ? `${item.predictionPct}% radar score` : 'no repeat data';
 
   const whyItMatters =
-    `${item.tier} priority (${item.predictionPct}% radar score): ${signalParts.join(', ')}. ` +
-    `Note that Dec 2026 is the first LR24 V-sem SEE, so this priority reflects cross-semester LR21 patterns rather than a guarantee.`;
+    `${item.tier} priority (${radarLabel}): ${signalParts.join(', ')}. ` +
+    `Reflects historical paper & faculty bank signals rather than an exam guarantee.`;
 
   let repeatPattern = '';
   if (item.citations.length === 0) {
-    repeatPattern = 'No extracted 2023–2025 paper hit — surfaced from BEFA Question Banks & Model Papers (new/bank topic).';
+    repeatPattern = `No extracted past-paper hit — surfaced from ${subjectLabel} Question Banks & Model Papers (yaad kar liye to randomly aa sakta hai).`;
   } else {
     const splitParts: string[] = [];
     if (mainHits > 0) splitParts.push(`${mainHits} Main/Regular`);
     if (backlogHits > 0) splitParts.push(`${backlogHits} Backlog`);
     if (combinedHits > 0) splitParts.push(`${combinedHits} Main & Backlog`);
-    repeatPattern = `${item.repeatCount} total hit(s) across ${activeYears.length} year(s) [${splitParts.join(' · ')}]: ${item.citations.join(', ')}.`;
+    const breakdown = splitParts.length > 0 ? ` [${splitParts.join(' · ')}]` : '';
+    repeatPattern = `${item.repeatCount} total hit(s) across ${activeYears.length} year(s)${breakdown}: ${item.citations.join(', ')}.`;
   }
 
   const paperWeightInsight =
     item.kind === 'SAQ'
-      ? `2-mark Part A item (${item.co}, ${item.btl}). Part A contains 6 compulsory 2M questions (12/60 marks total).`
-      : `${item.marks}-mark Part B essay (${item.co}, ${item.btl}). Part B lets you pick 4 out of 6 LAQs (48/60 marks total), making ${item.unit} ${item.marks}M mastery high-leverage.`;
+      ? `2-mark Part A item (${item.co}, ${item.btl}). Part A contains compulsory short-answer questions — concise exact definitions lock quick marks.`
+      : `${item.marks}-mark Part B essay (${item.co}, ${item.btl}). Part B lets you choose one essay per unit block, making ${item.unit} ${item.marks}M mastery high-leverage.`;
 
   const opens = mlState.topicOpenCounts[item.topicId] ?? 0;
   const views = mlState.answerViewCounts[item.topicId] ?? 0;
   const isRevised = mlState.revisedTopicIds.includes(item.topicId);
   const studyConfidenceNote = isRevised
-    ? `Marked revised in your profile (${views} answer view(s), ${opens} inspection(s)). Revisit once before 1 Dec.`
+    ? `Marked revised in your profile (${views} answer view(s), ${opens} inspection(s)). Revisit once before exam day.`
     : views > 0
       ? `You opened this answer ${views} time(s). Mark it Revised once you can recall the core points without peeking.`
       : 'Not opened yet in this browser session. Inspect repeat history and read in your preferred difficulty mode.';

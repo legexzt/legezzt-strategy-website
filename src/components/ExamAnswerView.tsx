@@ -9,21 +9,21 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { renderAnswerForModes } from '../data/answerModes';
-import { resolveBefaFullAnswer } from '../data/befaExtraAnswers';
-import type { BefaFullQuestionItem } from '../data/befaFullBank';
-import { FORMULA_BY_ID } from '../data/formulas';
-import { getMemoryTrick } from '../data/memoryTricks';
 import { buildTopicAnalysis } from '../data/mlEngine';
+import { resolveUnifiedAnswer } from '../data/subjectBankRegistry';
+import { ALL_FORMULAS_MAP } from '../data/subjectFormulas';
+import { getSubjectMemoryTrick } from '../data/subjectKeywordsAndTricks';
 import type {
   AnswerDifficulty,
   AnswerLength,
   MlStudentState,
   OwnerConfig,
 } from '../types/app';
-import { BefaDiagramSvg } from './BefaDiagramSvg';
+import type { UnifiedQuestionItem } from '../types/subjectBank';
+import { SubjectDiagramSvg } from './SubjectDiagramSvg';
 
 interface Props {
-  item: BefaFullQuestionItem;
+  item: UnifiedQuestionItem;
   mlState: MlStudentState;
   ownerConfig: OwnerConfig;
   onBack: () => void;
@@ -43,18 +43,15 @@ export const ExamAnswerView: React.FC<Props> = ({
 }) => {
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const spec = resolveBefaFullAnswer(item);
+  const spec = resolveUnifiedAnswer(item);
   const rendered = renderAnswerForModes(
     spec,
-    { ...item, predictionPct: item.predictionPct ?? 0 },
+    item,
     mlState.preferredDifficulty,
     mlState.preferredLength
   );
-  const trick = getMemoryTrick(item.topicName);
-  const analysis = buildTopicAnalysis(
-    { ...item, predictionPct: item.predictionPct ?? 0 },
-    mlState
-  );
+  const trick = getSubjectMemoryTrick(item.subject, item.topicName);
+  const analysis = buildTopicAnalysis(item, mlState);
 
   const isRevised = mlState.revisedTopicIds.includes(item.topicId);
   const isBookmarked = mlState.bookmarkedTopicIds.includes(item.topicId);
@@ -325,7 +322,7 @@ export const ExamAnswerView: React.FC<Props> = ({
               {sec.formulaIds && sec.formulaIds.length > 0 && (
                 <div style={{ display: 'flex', flexDirection: 'column', gap: 10, margin: '12px 0' }}>
                   {sec.formulaIds.map((fid) => {
-                    const formula = FORMULA_BY_ID.get(fid);
+                    const formula = ALL_FORMULAS_MAP.get(fid);
                     if (!formula) return null;
                     return (
                       <figure
@@ -351,7 +348,7 @@ export const ExamAnswerView: React.FC<Props> = ({
 
               {sec.diagramId && (
                 <div style={{ margin: '12px 0', borderRadius: 12, overflow: 'hidden' }}>
-                  <BefaDiagramSvg diagramId={sec.diagramId} />
+                  <SubjectDiagramSvg diagramId={sec.diagramId} />
                 </div>
               )}
 

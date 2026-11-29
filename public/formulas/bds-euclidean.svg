@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-label="Euclidean Distance Metric">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="60%" stop-color="#0c0f15"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f59b" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#ffb84d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00f59b" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="676" height="216" rx="18" fill="url(#bg)" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <rect x="20" y="14" width="142" height="22" rx="11" fill="#00f59b" fill-opacity="0.12" stroke="#00f59b" stroke-opacity="0.4"/>
+  <text x="91" y="29" text-anchor="middle" fill="#00f59b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8">BDS · UNIT IV</text>
+  <text x="174" y="29" fill="#e6ecf2" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700">Euclidean Distance Metric</text>
+  <line x1="20" y1="45" x2="660" y2="45" stroke="url(#sheen)" stroke-width="1"/>
+  
+            <text x="34" y="98" fill="#00f59b" font-family="ui-monospace, monospace" font-size="17" font-weight="700">d(p, q)</text>
+            <text x="172" y="98" fill="#ffb84d" font-family="system-ui, sans-serif" font-size="19" font-weight="700">=</text>
+            <text x="200" y="98" fill="#f3f6fa" font-family="system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700">√ [ (p₁ − q₁)² + (p₂ − q₂)² + … + (pₙ − qₙ)² ]</text>
+            
+            <text x="34" y="138" fill="#00f59b" font-family="ui-monospace, monospace" font-size="17" font-weight="700">General</text>
+            <text x="172" y="138" fill="#ffb84d" font-family="system-ui, sans-serif" font-size="19" font-weight="700">=</text>
+            <text x="200" y="138" fill="#f3f6fa" font-family="system-ui, -apple-system, sans-serif" font-size="16.5" font-weight="700">√ Σᵢ₌₁ⁿ (pᵢ − qᵢ)²</text>
+            
+  <line x1="20" y1="182" x2="660" y2="182" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+  <text x="24" y="204" fill="#9aa6b4" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11.2">Best for continuous numeric vectors in the same scale; sensitive to magnitude differences</text>
+</svg>

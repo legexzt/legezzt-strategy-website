@@ -1,13 +1,13 @@
 import React from 'react';
 import { ArrowRight, CheckCircle2, Flame } from 'lucide-react';
-import type { BefaFullQuestionItem } from '../data/befaFullBank';
 import { buildTopicAnalysis } from '../data/mlEngine';
 import type { MlStudentState } from '../types/app';
+import type { UnifiedQuestionItem } from '../types/subjectBank';
 
 interface Props {
-  item: BefaFullQuestionItem;
+  item: UnifiedQuestionItem;
   mlState: MlStudentState;
-  onViewAnswer: (item: BefaFullQuestionItem) => void;
+  onViewAnswer: (item: UnifiedQuestionItem) => void;
 }
 
 export const RepeatHistoryDrawer: React.FC<Props> = ({
@@ -15,10 +15,7 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
   mlState,
   onViewAnswer,
 }) => {
-  const analysis = buildTopicAnalysis(
-    { ...item, predictionPct: item.predictionPct ?? 0 },
-    mlState
-  );
+  const analysis = buildTopicAnalysis(item, mlState);
   const maxBar = Math.max(2, ...item.yearBreakdown.map((y) => y.totalCount));
 
   return (
@@ -123,7 +120,7 @@ export const RepeatHistoryDrawer: React.FC<Props> = ({
             <div style={{ marginTop: 8, fontSize: '0.72rem', color: 'var(--app-ink-muted)' }}>
               {item.citations.length > 0
                 ? `Citations: ${item.citations.join(', ')}`
-                : `Sources: ${item.sources.join(', ')} (no 2023–2025 LR21 repeat)`}
+                : `Sources: ${item.sources.join(', ')} (no past-paper repeat extracted)`}
             </div>
           </div>
 
