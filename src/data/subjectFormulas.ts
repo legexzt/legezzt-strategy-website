@@ -137,18 +137,100 @@ export const BDS_DIAGRAMS: DiagramAsset[] = [
   },
 ];
 
+export const CN_FORMULAS: FormulaAsset[] = [
+  {
+    id: 'cn-crc',
+    unit: 'Unit II',
+    title: 'CRC Polynomial Encoding & Modulo-2 Remainder',
+    plainNote: 'Append r zeros to data D(x), divide mod-2 by G(x), transmit D(x)·xʳ ⊕ R(x)',
+    src: '/formulas/cn-crc.svg',
+  },
+  {
+    id: 'cn-aloha-eff',
+    unit: 'Unit II',
+    title: 'Pure vs Slotted ALOHA Channel Efficiency',
+    plainNote: 'Pure max = G·e^(−2G) = 18.4%; Slotted max = G·e^(−G) = 36.8%',
+    src: '/formulas/cn-aloha-eff.svg',
+  },
+  {
+    id: 'cn-subnet',
+    unit: 'Unit III',
+    title: 'IPv4 CIDR Subnetting & Usable Host Formulas',
+    plainNote: 'Usable hosts = 2^(32 − n) − 2; Subnets = 2^s; Block size = 256 − mask octet',
+    src: '/formulas/cn-subnet.svg',
+  },
+  {
+    id: 'cn-tcp-throughput',
+    unit: 'Unit IV',
+    title: 'TCP Window Throughput & Bandwidth-Delay Product',
+    plainNote: 'BDP = Bandwidth × RTT; Max Rate ≤ min(rwnd, cwnd) / RTT',
+    src: '/formulas/cn-tcp-throughput.svg',
+  },
+];
+
+export const CN_DIAGRAMS: DiagramAsset[] = [
+  {
+    id: 'cn-osi-tcpip',
+    unit: 'Unit I',
+    title: 'OSI 7-Layer vs TCP/IP Protocol Stack Mapping',
+    caption: 'OSI separates Session & Presentation above Transport; TCP/IP merges top 3 into Application.',
+  },
+  {
+    id: 'cn-csma-cd',
+    unit: 'Unit II',
+    title: 'CSMA/CD Collision Detection & Binary Exponential Backoff',
+    caption: 'Sense medium idle → transmit & listen for collision → send jam signal & wait random backoff.',
+  },
+  {
+    id: 'cn-ipv4-header',
+    unit: 'Unit III',
+    title: 'IPv4 20-Byte Datagram Header Format',
+    caption: 'Shows Version, HLEN, Total Length, Identification/Flags/Offset, TTL, Protocol, and Src/Dst IP.',
+  },
+  {
+    id: 'cn-dvr-routing',
+    unit: 'Unit III',
+    title: 'Distance Vector Routing (Bellman-Ford Neighbor Exchange)',
+    caption: 'Routers periodically share distance vectors with direct neighbors and pick lowest-cost next hop.',
+  },
+  {
+    id: 'cn-tcp-3way',
+    unit: 'Unit IV',
+    title: 'TCP 3-Way Handshake Connection Establishment',
+    caption: 'SYN (seq=x) → SYN+ACK (seq=y, ack=x+1) → ACK (ack=y+1) before data transfer.',
+  },
+];
+
 export const ALL_FORMULAS_MAP = new Map<string, FormulaAsset>(
-  [...BEFA_FORMULAS, ...AI_FORMULAS, ...BDS_FORMULAS].map((f) => [f.id, f])
+  [...BEFA_FORMULAS, ...AI_FORMULAS, ...BDS_FORMULAS, ...CN_FORMULAS].map((f) => [f.id, f])
 );
 
 export function getFormulasForSubject(subject: SubjectCode): FormulaAsset[] {
-  if (subject === 'AI') return AI_FORMULAS;
-  if (subject === 'BDS') return BDS_FORMULAS;
-  return BEFA_FORMULAS;
+  switch (subject) {
+    case 'BEFA':
+      return BEFA_FORMULAS;
+    case 'AI':
+      return AI_FORMULAS;
+    case 'BDS':
+      return BDS_FORMULAS;
+    case 'CN':
+      return CN_FORMULAS;
+    case 'OS':
+      return [];
+  }
 }
 
 export function getDiagramsForSubject(subject: SubjectCode): DiagramAsset[] {
-  if (subject === 'AI') return AI_DIAGRAMS;
-  if (subject === 'BDS') return BDS_DIAGRAMS;
-  return BEFA_DIAGRAMS;
+  switch (subject) {
+    case 'BEFA':
+      return BEFA_DIAGRAMS;
+    case 'AI':
+      return AI_DIAGRAMS;
+    case 'BDS':
+      return BDS_DIAGRAMS;
+    case 'CN':
+      return CN_DIAGRAMS;
+    case 'OS':
+      return [];
+  }
 }

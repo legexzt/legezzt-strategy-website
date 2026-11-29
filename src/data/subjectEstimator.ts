@@ -70,6 +70,18 @@ function getRawSubjectData(code: Exclude<SubjectCode, 'BEFA'>): {
   };
 }
 
+function paperTagForBdsOrGeneric(paper: GenericPaper): string[] {
+  const pid = paper.id;
+  const tags = [pid];
+  // Map BDS IDs like "P2023_IV_CSD", "P2024FEB_V_CSD", "P2024AUG_V_CSE", "P2025_IV_CSD", "P2025_V_CSE"
+  if (pid === 'P2023_IV_CSD') tags.push('2023');
+  if (pid === 'P2024FEB_V_CSD') tags.push('2024 Feb', '2024FEB');
+  if (pid === 'P2024AUG_V_CSE') tags.push('2024 Aug', '2024AUG');
+  if (pid === 'P2025_IV_CSD') tags.push('2025 IV');
+  if (pid === 'P2025_V_CSE') tags.push('2025 V');
+  return tags;
+}
+
 function buildTopicToPaperMap(code: Exclude<SubjectCode, 'BEFA'>, topics: GenericTopic[]) {
   const citMap = new Map<string, string>();
   topics.forEach((t, idx) => {
@@ -77,9 +89,22 @@ function buildTopicToPaperMap(code: Exclude<SubjectCode, 'BEFA'>, topics: Generi
     for (const rawCit of t.papers ?? []) {
       const cleaned = rawCit.trim();
       citMap.set(cleaned, tid);
-      // Normalize forms like "P1 3a" -> "P1-3a", "2023 Q1a" -> "2023-Q1a"
       citMap.set(cleaned.replace(/\s+/g, '-'), tid);
       citMap.set(cleaned.replace(/\s+Q/i, '-Q'), tid);
+
+      // Expand multi-part citations like "P4 1b, 7a" or "2024 Feb Q2a+Q2b"
+      const prefixMatch = cleaned.match(/^(.*?\b(?:202\d(?:\s+(?:Feb|Aug|IV|V))?|[A-Z]+_?\d*[A-Z_]*|P\d+))\s+(.+)$/i);
+      if (prefixMatch) {
+        const prefix = prefixMatch[1].trim();
+        const rest = prefixMatch[2];
+        for (const sub of rest.split(/[,+]/)) {
+          const s = sub.trim().replace(/^Q/i, '');
+          if (!s) continue;
+          citMap.set(`${prefix} ${s}`, tid);
+          citMap.set(`${prefix} Q${s}`, tid);
+          citMap.set(`${prefix}-Q${s}`, tid);
+        }
+      }
     }
   });
   return citMap;
@@ -137,17 +162,21 @@ export function computeGenericSubjectEstimator(
 
   const paperResults: PaperBacktestResult[] = papers.map((paper) => {
     const pQs = questions.filter((q) => q.paper === paper.id);
+    const pTags = paperTagForBdsOrGeneric(paper);
     let saqMatched = 0;
     const laqByBase = new Map<string, number>();
 
     for (const q of pQs) {
-      const candidates = [
-        `${paper.id} ${q.qno}`,
-        `${paper.id} Q${q.qno}`,
-        `${paper.id}-Q${q.qno}`,
-        `${paper.year} Q${q.qno}`,
-        paper.id,
-      ];
+      const candidates: string[] = [];
+      for (const tag of pTags) {
+        candidates.push(
+          `${tag} ${q.qno}`,
+          `${tag} Q${q.qno}`,
+          `${tag}-Q${q.qno}`,
+          tag
+        );
+      }
+      candidates.push(`${paper.year} Q${q.qno}`);
       let matchedId: string | undefined;
       for (const c of candidates) {
         if (citMap.has(c)) {

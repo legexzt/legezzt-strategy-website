@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ExternalLink, FileText, ShieldAlert } from 'lucide-react';
 import { befaMeta, befaPapers } from '../data/befaData';
 import { getProofPdfsForSubject } from '../data/proofCatalog';
@@ -15,6 +15,9 @@ export const ProofLibraryView: React.FC<Props> = ({
   onOpenPaper,
 }) => {
   const [selectedSubject, setSelectedSubject] = useState<SubjectCode>(initialSubject);
+  useEffect(() => {
+    setSelectedSubject(initialSubject);
+  }, [initialSubject]);
   const subjectInfo = SUBJECTS_CATALOG.find((s) => s.code === selectedSubject);
   const pdfDocs = getProofPdfsForSubject(selectedSubject);
 

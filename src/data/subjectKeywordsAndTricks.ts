@@ -217,12 +217,110 @@ const EXTRA_TRICKS: Record<string, MemoryTrickEntry> = {
       'R Vector `c(1,2,3)` mein sab elements SAME type ke hote hain (ek string daali toh sab string ban jayenge). `list()` mein number, string, vector sab ek saath rakh sakte ho!',
     keywordHook: ['c() Homogeneous', 'list() Heterogeneous', '[] vs [[]]'],
   },
+  // CN Hinglish + English Memory Tricks
+  'OSI reference model': {
+    hasStandardTrick: true,
+    hookTitle: 'Please Do Not Throw Sausage Pizza Away (1 → 7)',
+    trickText:
+      'Bottom-to-top 7 layers: Physical → Data Link → Network → Transport → Session → Presentation → Application. PDU sequence: Bits → Frames → Packets → Segments!',
+    keywordHook: ['Bits→Frame→Packet→Seg', 'TCP/IP = 4 Layers', 'Encapsulation'],
+  },
+  'CRC — numerical': {
+    hasStandardTrick: true,
+    hookTitle: 'Zeros Append + XOR Bina Udhaar (No Borrow)',
+    trickText:
+      'Generator length G mein se 1 kam zero data ke aage chipkao (len(G)−1 zeros). XOR division mein carry/borrow nahi hota: same bit = 0, alag bit = 1. Last remainder wapas data ke peeche lagao!',
+    keywordHook: ['r = deg(G) Zeros', 'XOR Mod-2 Division', 'Remainder 0 at Rx'],
+  },
+  'Distance Vector Routing': {
+    hasStandardTrick: true,
+    hookTitle: 'Padosi Se Poochh Kar Table Update (Bellman-Ford)',
+    trickText:
+      'Har router sirf apne direct padosi (neighbor) ko apna vector bhejta hai: min_v [c(x,v) + D_v(y)]. Drawback: Count-to-Infinity ("bad news travels slowly"), fix: Split Horizon!',
+    keywordHook: ['Neighbor Vector Only', 'RIP (UDP 520)', 'Split Horizon Fix'],
+  },
+  'ARP / RARP / BOOTP / DHCP (NEW)': {
+    hasStandardTrick: true,
+    hookTitle: 'ARP = Chilla Kar Poochhna | DHCP = D-O-R-A',
+    trickText:
+      'ARP Request Broadcast hoti hai ("Who has this IP?"), Reply Unicast aati hai! Aur DHCP ke 4 steps yaad rakho **DORA**: Discover → Offer → Request → Acknowledge.',
+    keywordHook: ['ARP Broadcast→Unicast', 'DORA (DHCP)', 'UDP Ports 67/68'],
+  },
+  'Congestion control in TCP (NEW)': {
+    hasStandardTrick: true,
+    hookTitle: 'Lift Slow Start (×2) → Seedhi Linear (AIMD) → Timeout pe Drop to 1',
+    trickText:
+      'Slow Start mein cwnd har RTT pe Double hota hai (`1→2→4→8`) ssthresh tak. Phir linear (+1). 3 Dup ACK aaye toh aadha (`ssthresh/2`), Timeout hua toh seedha `cwnd = 1`!',
+    keywordHook: ['Slow Start (×2)', 'AIMD Linear', 'Fast Recovery (3 Dup ACK)'],
+  },
 };
 
+export const CN_UNIT_STUDY_STRIP: UnitDashboardStripData[] = [
+  {
+    unit: 'Unit I',
+    examFocus: 'OSI 7-Layer vs TCP/IP Suite + Mesh/Star/Ring/Bus link formulas + Guided/Unguided & Multiplexing.',
+    keywords: ['OSI (7 Layers)', 'TCP/IP (4 Layers)', 'PDU Flow', 'Mesh n(n−1)/2', 'FDM / WDM / TDM', 'Fiber Optic TIR'],
+    keynotes: [
+      'OSI merges Session+Presentation+Application inside TCP/IP Application layer.',
+      'Full Mesh needs n(n−1)/2 links; Star & Ring need n links.',
+      'Statistical TDM allocates time slots dynamically only to active transmitters.',
+    ],
+  },
+  {
+    unit: 'Unit II',
+    examFocus: 'CRC modulo-2 numericals, CSMA/CD collision detection, Pure vs Slotted ALOHA & Go-Back-N ARQ.',
+    keywords: ['CRC Modulo-2 XOR', 'CSMA/CD (2·Tprop)', 'Pure (18.4%) vs Slotted (36.8%)', 'Go-Back-N (2^m−1)', 'Bit Stuffing (5 Ones)', 'IEEE 802.3'],
+    keynotes: [
+      'CRC appends r = len(G)−1 zeros to data and divides by XOR; Rx accepts if remainder = 0.',
+      'CSMA/CD requires frame time ≥ RTT; Slotted ALOHA doubles Pure ALOHA efficiency to 36.8%.',
+      'Bit stuffing inserts a 0 after five consecutive 1s to protect the 01111110 frame flag.',
+    ],
+  },
+  {
+    unit: 'Unit III',
+    examFocus: 'Distance Vector Routing, IPv4 Header (20B), IPv4 vs IPv6, CIDR Subnetting, ARP/DHCP & ICMP.',
+    keywords: ['Bellman-Ford DVR', 'Count-to-Infinity', 'IPv4 20B Header', 'TTL & Fragment Offset', 'DORA (DHCP)', 'BGP (AS-PATH)'],
+    keynotes: [
+      'IPv4 Fragment Offset counts in 8-byte units; TTL prevents routing loops via ICMP Time Exceeded.',
+      'ARP uses Broadcast Request + Unicast Reply; DHCP uses 4-step DORA over UDP 67/68.',
+      'IPv6 uses 128-bit hex addresses with fixed 40-byte headers and no router fragmentation.',
+    ],
+  },
+  {
+    unit: 'Unit IV',
+    examFocus: 'TCP 3-Way Handshake, TCP vs UDP headers, Slow Start/AIMD Congestion Control, QoS & Sockets.',
+    keywords: ['SYN → SYN-ACK → ACK', 'UDP 8B Header', 'Sliding Window rwnd', 'Slow Start & AIMD', 'Leaky vs Token Bucket', 'socket()→bind()→listen()→accept()'],
+    keynotes: [
+      'TCP effective send window is min(rwnd, cwnd); Flow control uses rwnd, Congestion control uses cwnd.',
+      'TCP Slow Start doubles cwnd until ssthresh; 3 duplicate ACKs trigger Fast Recovery instead of Timeout reset.',
+      'Server sockets call socket→bind→listen→accept; setsockopt(SO_REUSEADDR) prevents TIME_WAIT bind errors.',
+    ],
+  },
+  {
+    unit: 'Unit V',
+    examFocus: 'Recursive vs Iterative DNS resolution, Email (SMTP/POP3/IMAP), HTTP vs FTP & WWW architecture.',
+    keywords: ['DNS UDP/TCP 53', 'Recursive vs Iterative', 'SMTP Push (25)', 'POP3 (110) vs IMAP (143)', 'FTP Dual (20/21)', 'P2P Self-Scaling'],
+    keynotes: [
+      'DNS hierarchy walks Client → Local Resolver → Root → TLD → Authoritative server.',
+      'SMTP pushes mail MTA-to-MTA; POP3 downloads for offline reading while IMAP syncs folders multi-device.',
+      'FTP opens separate out-of-band Control (port 21) and Data (port 20) TCP connections.',
+    ],
+  },
+];
+
 export function getUnitStudyStripForSubject(subject: SubjectCode): UnitDashboardStripData[] {
-  if (subject === 'AI') return AI_UNIT_STUDY_STRIP;
-  if (subject === 'BDS') return BDS_UNIT_STUDY_STRIP;
-  return BEFA_UNIT_STUDY_STRIP;
+  switch (subject) {
+    case 'BEFA':
+      return BEFA_UNIT_STUDY_STRIP;
+    case 'AI':
+      return AI_UNIT_STUDY_STRIP;
+    case 'BDS':
+      return BDS_UNIT_STUDY_STRIP;
+    case 'CN':
+      return CN_UNIT_STUDY_STRIP;
+    case 'OS':
+      return [];
+  }
 }
 
 export function getSubjectMemoryTrick(

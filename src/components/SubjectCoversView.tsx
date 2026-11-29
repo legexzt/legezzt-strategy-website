@@ -134,7 +134,7 @@ export const SubjectCoversView: React.FC<Props> = ({
                       : '1px solid rgba(255,255,255,0.14)',
                   }}
                 >
-                  {subj.isFullyBuilt ? 'PHASE 1 READY' : 'PHASE 2 PREVIEW'}
+                  {subj.isFullyBuilt ? 'FULL BANK READY' : 'PREVIEW ONLY'}
                 </span>
                 <span
                   style={{

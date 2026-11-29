@@ -1,9 +1,13 @@
 import aiJson from '@data/AI_analysis.json';
 import bdsJson from '@data/BDS_analysis.json';
+import cnJson from '@data/CN_analysis.json';
+import osJson from '@data/OS_analysis.json';
 import aiRawBank from './aiFullBankData.json';
 import bdsRawBank from './bdsFullBankData.json';
+import cnRawBank from './cnFullBankData.json';
 import { AI_ANSWERS } from './answers/aiAnswers';
 import { resolveBdsAnswer } from './answers/bdsAnswers';
+import { resolveCnAnswer } from './answers/cnAnswers';
 import { resolveBefaFullAnswer } from './befaExtraAnswers';
 import { allBefaFullQuestions } from './befaFullBank';
 import { befaPapers, befaRawQuestions } from './befaData';
@@ -184,10 +188,29 @@ const bdsUnified = buildUnifiedBank(
   bdsJson.papers as unknown as Array<{ id: string; year: number; exam: string; date?: string | null; semester?: string | null }>
 );
 
+const cnUnified = buildUnifiedBank(
+  'CN',
+  cnRawBank as RawSubjectMergedRow[],
+  cnJson.papers as unknown as Array<{ id: string; year: number; exam: string; date?: string | null; semester?: string | null }>
+);
+
+/**
+ * Exhaustive subject-isolated question bank getter.
+ * NEVER falls back to another subject's questions.
+ */
 export function getQuestionsForSubject(subject: SubjectCode): UnifiedQuestionItem[] {
-  if (subject === 'AI') return aiUnified;
-  if (subject === 'BDS') return bdsUnified;
-  return befaUnified;
+  switch (subject) {
+    case 'BEFA':
+      return befaUnified;
+    case 'AI':
+      return aiUnified;
+    case 'BDS':
+      return bdsUnified;
+    case 'CN':
+      return cnUnified;
+    case 'OS':
+      return [];
+  }
 }
 
 export function getPapersAndRawQuestions(subject: SubjectCode): {
@@ -197,8 +220,18 @@ export function getPapersAndRawQuestions(subject: SubjectCode): {
   if (subject === 'BEFA') {
     return { papers: befaPapers, rawQuestions: befaRawQuestions };
   }
-  const src = subject === 'AI' ? aiJson : bdsJson;
-  const papers: PaperMeta[] = (src.papers as Array<Record<string, unknown>>).map((p) => {
+  const src =
+    subject === 'AI'
+      ? aiJson
+      : subject === 'BDS'
+        ? bdsJson
+        : subject === 'CN'
+          ? cnJson
+          : osJson;
+  const rawPapers = (src.papers as Array<Record<string, unknown>>).filter(
+    (p) => !p.status || p.status === 'extracted'
+  );
+  const papers: PaperMeta[] = rawPapers.map((p) => {
     const exam = String(p.exam ?? '');
     return {
       id: String(p.id),
@@ -218,78 +251,88 @@ export function getPapersAndRawQuestions(subject: SubjectCode): {
 }
 
 export function resolveUnifiedAnswer(item: UnifiedQuestionItem): AnswerSpec {
-  if (item.subject === 'BEFA') {
-    return resolveBefaFullAnswer({
-      ...item,
-      marks: (item.marks <= 2 ? 2 : item.marks >= 10 ? 12 : 6) as 2 | 6 | 12,
-    });
-  }
+  switch (item.subject) {
+    case 'BEFA':
+      return resolveBefaFullAnswer({
+        ...item,
+        marks: (item.marks <= 2 ? 2 : item.marks >= 10 ? 12 : 6) as 2 | 6 | 12,
+      });
 
-  if (item.subject === 'BDS') {
-    return resolveBdsAnswer(item.question, item.matchedTopic, item.marks, item.unit);
-  }
+    case 'BDS':
+      return resolveBdsAnswer(item.question, item.matchedTopic, item.marks, item.unit);
 
-  if (item.subject === 'AI') {
-    if (item.matchedTopic && AI_ANSWERS[item.matchedTopic]) {
-      return AI_ANSWERS[item.matchedTopic];
-    }
-    const qLow = item.question.toLowerCase();
-    for (const [k, spec] of Object.entries(AI_ANSWERS)) {
-      const head = k.split('—')[0].split('/')[0].trim().toLowerCase();
-      if (head.length > 4 && qLow.includes(head)) {
-        return spec;
+    case 'CN':
+      return resolveCnAnswer(item.question, item.matchedTopic, item.unit, item.marks);
+
+    case 'AI': {
+      if (item.matchedTopic && AI_ANSWERS[item.matchedTopic]) {
+        return AI_ANSWERS[item.matchedTopic];
       }
-    }
-    // Smart keyword routing to canonical curated AI_ANSWERS
-    const aiRouting: Array<[string[], string]> = [
-      [['reflex agent', 'peas', 'self-driving car', 'utility-based', 'goal-based', 'learning agent'], 'Intelligent Agents — types, structure, architecture, PEAS, environments'],
-      [['a*'], 'A* Search algorithm — explain with an example / apply to a graph problem'],
-      [['bfs', 'dfs', 'breadth-first', 'depth-first'], 'BFS vs DFS — compare / differentiate; Uninformed vs Informed Search'],
-      [['ids', 'iterative deepening', 'depth limit', 'uniform cost', 'beam search'], 'Uniform Cost Search; Iterative Deepening Search; Beam Search; Greedy Best-First Search'],
-      [['alpha-beta', 'pruning'], 'Alpha-Beta Pruning — explain with an example / game tree'],
-      [['minimax'], 'Minimax Search algorithm — explain with a game-tree example'],
-      [['hill climbing', 'local maxima', 'plateau'], 'Hill Climbing algorithm — explain with example, limitations / drawbacks'],
-      [['bayes', 'bayesian', 'belief network', 'inference in ai', 'probability'], "Bayesian Network / Bayes' Theorem — belief network, inference, solve a problem"],
-      [['forward chaining', 'backward chaining', 'resolve', 'resolvent', 'modus ponens', 'modus tollens', 'cnf', 'clause', 'valid argument', 'natural', 'deduced', 'prove that'], 'Resolution and Inference Rules — Modus Ponens, Modus Tollens, resolution refutation'],
-      [['fol', 'predicate', 'quantifier'], 'First-Order Logic / Predicate Logic — convert sentences to FOL, quantifiers'],
-      [['expert system', 'inference engine'], 'Expert Systems — architecture, phases of building, applications, characteristics'],
-      [['question answering', 'nlp', 'natural language', 'parsing'], 'Natural Language Processing — language models, text classification, information extraction, speech recognition'],
-      [['coordination', 'multi-agent', 'negotiation', 'bargaining'], 'Multi-Agent Systems — negotiation vs bargaining, argumentation among agents'],
-      [['partial observation', 'reinforcement', 'mdp', 'q-learning'], 'Reinforcement Learning — explain with examples; passive reinforcement learning'],
-      [['wumpus'], "Wumpus World problem — agent's five sensors"],
-      [['semantic net', 'frame', 'events and processes'], 'Frames and Semantic Networks — representation with an example'],
-      [['knowledge-based', 'knowledge base'], 'Knowledge-based agent / architecture of Knowledge-Based Systems'],
-      [['water jug', 'production system'], 'Production System and Water Jug Problem — state and describe its solution'],
-      [['state space', 'puzzle', 'tic-tac-toe'], 'State-space representation / State Space Search — explain with an example'],
-      [['strips', 'pddl', 'planning'], 'STRIPS and PDDL planning languages; Forward and Backward State Space Planning'],
-    ];
-    for (const [kws, targetKey] of aiRouting) {
-      if (kws.some((kw) => qLow.includes(kw)) && AI_ANSWERS[targetKey]) {
-        return AI_ANSWERS[targetKey];
+      const qLow = item.question.toLowerCase();
+      for (const [k, spec] of Object.entries(AI_ANSWERS)) {
+        const head = k.split('—')[0].split('/')[0].trim().toLowerCase();
+        if (head.length > 4 && qLow.includes(head)) {
+          return spec;
+        }
       }
+      // Smart keyword routing to canonical curated AI_ANSWERS
+      const aiRouting: Array<[string[], string]> = [
+        [['reflex agent', 'peas', 'self-driving car', 'utility-based', 'goal-based', 'learning agent'], 'Intelligent Agents — types, structure, architecture, PEAS, environments'],
+        [['a*'], 'A* Search algorithm — explain with an example / apply to a graph problem'],
+        [['bfs', 'dfs', 'breadth-first', 'depth-first'], 'BFS vs DFS — compare / differentiate; Uninformed vs Informed Search'],
+        [['ids', 'iterative deepening', 'depth limit', 'uniform cost', 'beam search'], 'Uniform Cost Search; Iterative Deepening Search; Beam Search; Greedy Best-First Search'],
+        [['alpha-beta', 'pruning'], 'Alpha-Beta Pruning — explain with an example / game tree'],
+        [['minimax'], 'Minimax Search algorithm — explain with a game-tree example'],
+        [['hill climbing', 'local maxima', 'plateau'], 'Hill Climbing algorithm — explain with example, limitations / drawbacks'],
+        [['bayes', 'bayesian', 'belief network', 'inference in ai', 'probability'], "Bayesian Network / Bayes' Theorem — belief network, inference, solve a problem"],
+        [['forward chaining', 'backward chaining', 'resolve', 'resolvent', 'modus ponens', 'modus tollens', 'cnf', 'clause', 'valid argument', 'natural', 'deduced', 'prove that'], 'Resolution and Inference Rules — Modus Ponens, Modus Tollens, resolution refutation'],
+        [['fol', 'predicate', 'quantifier'], 'First-Order Logic / Predicate Logic — convert sentences to FOL, quantifiers'],
+        [['expert system', 'inference engine'], 'Expert Systems — architecture, phases of building, applications, characteristics'],
+        [['question answering', 'nlp', 'natural language', 'parsing'], 'Natural Language Processing — language models, text classification, information extraction, speech recognition'],
+        [['coordination', 'multi-agent', 'negotiation', 'bargaining'], 'Multi-Agent Systems — negotiation vs bargaining, argumentation among agents'],
+        [['partial observation', 'reinforcement', 'mdp', 'q-learning'], 'Reinforcement Learning — explain with examples; passive reinforcement learning'],
+        [['wumpus'], "Wumpus World problem — agent's five sensors"],
+        [['semantic net', 'frame', 'events and processes'], 'Frames and Semantic Networks — representation with an example'],
+        [['knowledge-based', 'knowledge base'], 'Knowledge-based agent / architecture of Knowledge-Based Systems'],
+        [['water jug', 'production system'], 'Production System and Water Jug Problem — state and describe its solution'],
+        [['state space', 'puzzle', 'tic-tac-toe'], 'State-space representation / State Space Search — explain with an example'],
+        [['strips', 'pddl', 'planning'], 'STRIPS and PDDL planning languages; Forward and Backward State Space Planning'],
+      ];
+      for (const [kws, targetKey] of aiRouting) {
+        if (kws.some((kw) => qLow.includes(kw)) && AI_ANSWERS[targetKey]) {
+          return AI_ANSWERS[targetKey];
+        }
+      }
+      return {
+        summary: `Structured exam answer for "${item.question}" (${item.unit}, ${item.marks} Marks) aligned with LR24 Artificial Intelligence syllabus.`,
+        sections: [
+          {
+            heading: '1. Core Concept & Definition',
+            paragraph: `This ${item.unit} question examines ${item.topicName}. Frame your exam response with a crisp 2-line definition first, then trace the reasoning steps clearly.`,
+          },
+          {
+            heading: '2. Key Exam Points',
+            points: [
+              `Principle: State how ${item.topicName} operates on states, predicates, or inputs to produce decisions.`,
+              'Example: Walk through a clean 3-step graph, truth table, or agent trace.',
+              'Trade-offs: State key advantages and where memory/time or edge cases constrain it.',
+            ],
+          },
+        ],
+        examTip: `Pair the definition with a clean 3-step trace or labelled diagram (${item.co}, ${item.btl}).`,
+      };
     }
-    return {
-      summary: `Structured exam answer for "${item.question}" (${item.unit}, ${item.marks} Marks) aligned with LR24 Artificial Intelligence syllabus.`,
-      sections: [
-        {
-          heading: '1. Core Concept & Definition',
-          paragraph: `This ${item.unit} question examines ${item.topicName}. Frame your exam response with a crisp 2-line definition first, then trace the reasoning steps clearly.`,
-        },
-        {
-          heading: '2. Key Exam Points',
-          points: [
-            `Principle: State how ${item.topicName} operates on states, predicates, or inputs to produce decisions.`,
-            'Example: Walk through a clean 3-step graph, truth table, or agent trace.',
-            'Trade-offs: State key advantages and where memory/time or edge cases constrain it.',
-          ],
-        },
-      ],
-      examTip: `Pair the definition with a clean 3-step trace or labelled diagram (${item.co}, ${item.btl}).`,
-    };
-  }
 
-  return resolveBefaFullAnswer({
-    ...item,
-    marks: (item.marks <= 2 ? 2 : item.marks >= 10 ? 12 : 6) as 2 | 6 | 12,
-  });
+    case 'OS':
+      return {
+        summary: `Operating Systems (${item.unit}, ${item.marks} Marks) — ${item.question}. Full curated answers are being added in the OS update.`,
+        sections: [
+          {
+            heading: '1. Core Concept',
+            paragraph: `Operating Systems answer placeholder for ${item.topicName}.`,
+          },
+        ],
+        examTip: `Focus on clean Gantt charts, state diagrams, or kernel mechanisms (${item.co}, ${item.btl}).`,
+      };
+  }
 }

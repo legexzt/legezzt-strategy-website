@@ -276,6 +276,144 @@ export const SubjectDiagramSvg: React.FC<Props> = ({ diagramId }) => {
         </svg>
       );
 
+    // ================= CN DIAGRAMS =================
+    case 'cn-osi-tcpip':
+      return (
+        <svg viewBox="0 0 640 265" className="diagram-svg" role="img" aria-label="OSI 7-Layer vs TCP/IP Reference Model">
+          <rect x="0" y="0" width="640" height="265" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="165" y="26" fill="#00f59b" fontSize="12" fontWeight="800" textAnchor="middle">OSI 7-LAYER MODEL</text>
+          <text x="475" y="26" fill="#ffb84d" fontSize="12" fontWeight="800" textAnchor="middle">TCP/IP PROTOCOL SUITE</text>
+          {[
+            { y: 38, t: '7. Application', c: '#00f59b' },
+            { y: 69, t: '6. Presentation', c: '#00f59b' },
+            { y: 100, t: '5. Session', c: '#00f59b' },
+            { y: 131, t: '4. Transport', c: '#7dd3fc' },
+            { y: 162, t: '3. Network', c: '#ffb84d' },
+            { y: 193, t: '2. Data Link', c: '#dce3ea' },
+            { y: 224, t: '1. Physical', c: '#dce3ea' },
+          ].map((l) => (
+            <g key={l.t}>
+              <rect x="40" y={l.y} width="250" height="26" rx="6" fill="rgba(255,255,255,0.04)" stroke={l.c} />
+              <text x="165" y={l.y + 17} fill="#f3f6fa" fontSize="11" fontWeight="700" textAnchor="middle">{l.t}</text>
+            </g>
+          ))}
+          <rect x="350" y="38" width="250" height="88" rx="8" fill="rgba(0,245,155,0.12)" stroke="#00f59b" />
+          <text x="475" y="76" fill="#00f59b" fontSize="12" fontWeight="800" textAnchor="middle">Application Layer</text>
+          <text x="475" y="96" fill="#9aa6b4" fontSize="10" textAnchor="middle">HTTP, DNS, SMTP, FTP, SSH</text>
+
+          <rect x="350" y="131" width="250" height="26" rx="6" fill="rgba(125,211,252,0.12)" stroke="#7dd3fc" />
+          <text x="475" y="148" fill="#f3f6fa" fontSize="11" fontWeight="700" textAnchor="middle">Transport (TCP / UDP)</text>
+
+          <rect x="350" y="162" width="250" height="26" rx="6" fill="rgba(255,184,77,0.12)" stroke="#ffb84d" />
+          <text x="475" y="179" fill="#f3f6fa" fontSize="11" fontWeight="700" textAnchor="middle">Internet (IP, ICMP, ARP)</text>
+
+          <rect x="350" y="193" width="250" height="57" rx="8" fill="rgba(255,255,255,0.04)" stroke="#dce3ea" />
+          <text x="475" y="218" fill="#f3f6fa" fontSize="11.5" fontWeight="700" textAnchor="middle">Network Access / Link</text>
+          <text x="475" y="236" fill="#9aa6b4" fontSize="10" textAnchor="middle">Ethernet (IEEE 802.3), Wi-Fi, PPP</text>
+        </svg>
+      );
+
+    case 'cn-csma-cd':
+      return (
+        <svg viewBox="0 0 640 215" className="diagram-svg" role="img" aria-label="CSMA/CD Operation Flow">
+          <rect x="0" y="0" width="640" height="215" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="30" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">CSMA/CD — LISTEN BEFORE TALK &amp; LISTEN WHILE TALKING</text>
+          {[
+            { x: 20, t: '1. Sense Channel', s: 'Idle? Wait if busy', c: '#7dd3fc' },
+            { x: 175, t: '2. Transmit &amp; Listen', s: 'Monitor voltage/signal', c: '#00f59b' },
+            { x: 330, t: '3. Collision?', s: 'No → Frame Done!', c: '#ffb84d' },
+            { x: 485, t: '4. Jam + Backoff', s: 'Wait random k·Tslot', c: '#ff5c7c' },
+          ].map((b, i) => (
+            <g key={b.t}>
+              <rect x={b.x} y="56" width="135" height="90" rx="10" fill="rgba(255,255,255,0.04)" stroke={b.c} />
+              <text x={b.x + 67} y="92" fill={b.c} fontSize="11" fontWeight="800" textAnchor="middle">{b.t}</text>
+              <text x={b.x + 67} y="114" fill="#dce3ea" fontSize="9.8" textAnchor="middle">{b.s}</text>
+              {i < 3 && <line x1={b.x + 137} y1="101" x2={b.x + 153} y2="101" stroke="#00f59b" strokeWidth="2.2" />}
+            </g>
+          ))}
+          <text x="320" y="182" fill="#9aa6b4" fontSize="10.2" textAnchor="middle">Binary Exponential Backoff: after c collisions (up to 10), choose k in [0, 2^c − 1]; abort at 16 retries.</text>
+        </svg>
+      );
+
+    case 'cn-ipv4-header':
+      return (
+        <svg viewBox="0 0 640 235" className="diagram-svg" role="img" aria-label="IPv4 Header Format 20 Bytes">
+          <rect x="0" y="0" width="640" height="235" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="25" fill="#00f59b" fontSize="12" fontWeight="800" textAnchor="middle">IPv4 DATAGRAM HEADER (32 BITS WIDE · MIN 20 BYTES)</text>
+          {[
+            { y: 38, cols: [['Ver (4)', 75, '#00f59b'], ['HLEN (4)', 75, '#00f59b'], ['Service Type (8)', 140, '#7dd3fc'], ['Total Length (16)', 270, '#ffb84d']] },
+            { y: 74, cols: [['Identification (16 bits)', 280, '#dce3ea'], ['Flags (3)', 80, '#ffb84d'], ['Fragmentation Offset (13)', 200, '#ffb84d']] },
+            { y: 110, cols: [['Time to Live · TTL (8)', 140, '#00f59b'], ['Protocol (8)', 140, '#7dd3fc'], ['Header Checksum (16)', 280, '#dce3ea']] },
+            { y: 146, cols: [['Source IP Address (32 bits)', 560, '#00f59b']] },
+            { y: 182, cols: [['Destination IP Address (32 bits)', 560, '#ffb84d']] },
+          ].map((row) => {
+            let curX = 40;
+            return (
+              <g key={row.y}>
+                {row.cols.map(([lbl, w, c]) => {
+                  const rx = curX;
+                  curX += Number(w);
+                  return (
+                    <g key={String(lbl)}>
+                      <rect x={rx} y={row.y} width={Number(w) - 2} height="30" rx="5" fill="rgba(255,255,255,0.04)" stroke={String(c)} />
+                      <text x={rx + Number(w) / 2 - 1} y={row.y + 19} fill="#f3f6fa" fontSize="10.5" fontWeight="700" textAnchor="middle">{lbl}</text>
+                    </g>
+                  );
+                })}
+              </g>
+            );
+          })}
+        </svg>
+      );
+
+    case 'cn-dvr-routing':
+      return (
+        <svg viewBox="0 0 640 220" className="diagram-svg" role="img" aria-label="Distance Vector Routing Bellman-Ford Graph">
+          <rect x="0" y="0" width="640" height="220" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="28" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">DISTANCE VECTOR ROUTING (BELLMAN-FORD UPDATE)</text>
+          <line x1="140" y1="115" x2="310" y2="68" stroke="#00f59b" strokeWidth="2.4" />
+          <line x1="310" y1="68" x2="495" y2="115" stroke="#00f59b" strokeWidth="2.4" />
+          <line x1="140" y1="115" x2="495" y2="115" stroke="#ff5c7c" strokeWidth="2" strokeDasharray="5 4" />
+          <text x="218" y="80" fill="#00f59b" fontSize="11" fontWeight="700">cost = 2</text>
+          <text x="410" y="80" fill="#00f59b" fontSize="11" fontWeight="700">cost = 3</text>
+          <text x="318" y="132" fill="#ff5c7c" fontSize="11" fontWeight="700" textAnchor="middle">direct = 9 (replaced by via B = 5)</text>
+          {[
+            { x: 140, y: 115, id: 'A' },
+            { x: 310, y: 68, id: 'B' },
+            { x: 495, y: 115, id: 'C' },
+          ].map((n) => (
+            <g key={n.id}>
+              <circle cx={n.x} cy={n.y} r="20" fill="#143c29" stroke="#00f59b" strokeWidth="2.2" />
+              <text x={n.x} y={n.y + 5} fill="#ffffff" fontSize="13" fontWeight="800" textAnchor="middle">{n.id}</text>
+            </g>
+          ))}
+          <text x="320" y="185" fill="#dce3ea" fontSize="10.8" textAnchor="middle">D_x(y) = min_v [ c(x, v) + D_v(y) ]  ·  Share tables with direct neighbors every 30s (RIP)</text>
+        </svg>
+      );
+
+    case 'cn-tcp-3way':
+      return (
+        <svg viewBox="0 0 640 230" className="diagram-svg" role="img" aria-label="TCP 3-Way Handshake Sequence Diagram">
+          <rect x="0" y="0" width="640" height="230" rx="14" fill="#0b0e14" stroke="rgba(255,255,255,0.12)" />
+          <text x="320" y="26" fill="#00f59b" fontSize="12.5" fontWeight="800" textAnchor="middle">TCP THREE-WAY HANDSHAKE (CONNECTION SETUP)</text>
+          <rect x="90" y="42" width="110" height="30" rx="7" fill="rgba(0,245,155,0.14)" stroke="#00f59b" />
+          <text x="145" y="61" fill="#f3f6fa" fontSize="11.5" fontWeight="800" textAnchor="middle">CLIENT</text>
+          <rect x="440" y="42" width="110" height="30" rx="7" fill="rgba(255,184,77,0.14)" stroke="#ffb84d" />
+          <text x="495" y="61" fill="#f3f6fa" fontSize="11.5" fontWeight="800" textAnchor="middle">SERVER</text>
+          <line x1="145" y1="74" x2="145" y2="210" stroke="#7d8999" strokeWidth="2" />
+          <line x1="495" y1="74" x2="495" y2="210" stroke="#7d8999" strokeWidth="2" />
+
+          <line x1="145" y1="96" x2="493" y2="124" stroke="#00f59b" strokeWidth="2.4" />
+          <text x="320" y="102" fill="#00f59b" fontSize="11" fontWeight="700" textAnchor="middle">1. SYN (seq = x)</text>
+
+          <line x1="495" y1="138" x2="147" y2="166" stroke="#ffb84d" strokeWidth="2.4" />
+          <text x="320" y="144" fill="#ffb84d" fontSize="11" fontWeight="700" textAnchor="middle">2. SYN + ACK (seq = y, ack = x + 1)</text>
+
+          <line x1="145" y1="180" x2="493" y2="204" stroke="#7dd3fc" strokeWidth="2.4" />
+          <text x="320" y="185" fill="#7dd3fc" fontSize="11" fontWeight="700" textAnchor="middle">3. ACK (ack = y + 1) → Connection ESTABLISHED</text>
+        </svg>
+      );
+
     default:
       return <BefaDiagramSvg diagramId={diagramId} />;
   }

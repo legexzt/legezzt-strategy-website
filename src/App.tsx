@@ -108,6 +108,8 @@ export const App: React.FC = () => {
     setActiveSubject(code);
     setActiveQuestionId(null);
     setAnswerItem(null);
+    setSelectedUnit('Unit I');
+    setMlState((prev) => updateLastUnit(prev, 'Unit I'));
     const docs = getProofPdfsForSubject(code);
     if (docs[0]) setProofPaperId(docs[0].id);
     setScreen('dashboard');
@@ -334,17 +336,34 @@ export const App: React.FC = () => {
           />
         )}
 
-        {screen === 'answer' && (
-          <ExamAnswerView
-            item={answerItem ?? getQuestionsForSubject(activeSubject)[0]}
-            mlState={mlState}
-            ownerConfig={activeOwnerConfig}
-            onBack={handleBackFromAnswer}
-            onChangeModes={handleChangeModes}
-            onToggleRevised={handleToggleRevised}
-            onToggleBookmark={handleToggleBookmark}
-          />
-        )}
+        {screen === 'answer' && (() => {
+          const validItem =
+            (answerItem && answerItem.subject === activeSubject ? answerItem : null) ??
+            getQuestionsForSubject(activeSubject).find((q) => q.subject === activeSubject) ??
+            null;
+          if (!validItem) {
+            return (
+              <SubjectDashboardView
+                subjectCode={activeSubject}
+                mlState={mlState}
+                ownerConfig={activeOwnerConfig}
+                onNavigate={handleNavigate}
+                onBackToSubjects={() => handleNavigate('subjects')}
+              />
+            );
+          }
+          return (
+            <ExamAnswerView
+              item={validItem}
+              mlState={mlState}
+              ownerConfig={activeOwnerConfig}
+              onBack={handleBackFromAnswer}
+              onChangeModes={handleChangeModes}
+              onToggleRevised={handleToggleRevised}
+              onToggleBookmark={handleToggleBookmark}
+            />
+          );
+        })()}
 
         {screen === 'revision-desk' && (
           <RevisionDeskView

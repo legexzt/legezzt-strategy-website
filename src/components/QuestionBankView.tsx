@@ -36,7 +36,7 @@ export const QuestionBankView: React.FC<Props> = ({
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   const subjectQuestions = useMemo(
-    () => getQuestionsForSubject(subjectCode),
+    () => getQuestionsForSubject(subjectCode).filter((q) => q.subject === subjectCode),
     [subjectCode]
   );
   const subjectSaqs = useMemo(

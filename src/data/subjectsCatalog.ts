@@ -169,7 +169,7 @@ export const SUBJECTS_CATALOG: SubjectCatalogEntry[] = [
   buildCatalogEntry('OS', osJson as RawSubjectJson, summaryJson.subjects.OS, false),
   buildCatalogEntry('AI', aiJson as RawSubjectJson, summaryJson.subjects.AI, true),
   buildCatalogEntry('BDS', bdsJson as RawSubjectJson, summaryJson.subjects.BDS, true),
-  buildCatalogEntry('CN', cnJson as RawSubjectJson, summaryJson.subjects.CN, false),
+  buildCatalogEntry('CN', cnJson as RawSubjectJson, summaryJson.subjects.CN, true),
 ];
 
 export const SUBJECT_BY_CODE = new Map<SubjectCode, SubjectCatalogEntry>(

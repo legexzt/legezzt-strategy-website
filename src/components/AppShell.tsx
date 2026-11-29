@@ -36,14 +36,16 @@ export const AppShell: React.FC<Props> = ({
 }) => {
   const zThumb = ownerConfig.customHeroZUrl || '/assets/hero-z-thumb.webp';
 
-  const navItems: Array<{ id: ScreenId; label: string; icon: React.ReactNode }> = [
+  const isBuilt = SUBJECT_BY_CODE.get(activeSubject)?.isFullyBuilt ?? false;
+
+  const navItems: Array<{ id: ScreenId; label: string; icon: React.ReactNode; disabled?: boolean }> = [
     { id: 'subjects', label: 'My Subjects', icon: <Home size={18} /> },
     { id: 'dashboard', label: `${activeSubject} Dashboard`, icon: <Layers size={18} /> },
-    { id: 'question-bank', label: 'Question Bank', icon: <BookOpen size={18} /> },
-    { id: 'model-papers', label: 'Model Papers', icon: <FileText size={18} /> },
-    { id: 'revision-desk', label: 'Revision Desk', icon: <Sparkles size={18} /> },
-    { id: 'study-planner', label: 'Study Plan', icon: <CalendarClock size={18} /> },
-    { id: 'my-preparation', label: 'My Preparation', icon: <BarChart3 size={18} /> },
+    { id: 'question-bank', label: 'Question Bank', icon: <BookOpen size={18} />, disabled: !isBuilt },
+    { id: 'model-papers', label: 'Model Papers', icon: <FileText size={18} />, disabled: !isBuilt },
+    { id: 'revision-desk', label: 'Revision Desk', icon: <Sparkles size={18} />, disabled: !isBuilt },
+    { id: 'study-planner', label: 'Study Plan', icon: <CalendarClock size={18} />, disabled: !isBuilt },
+    { id: 'my-preparation', label: 'My Preparation', icon: <BarChart3 size={18} />, disabled: !isBuilt },
     { id: 'proof-library', label: 'Proof Library', icon: <Library size={18} /> },
     { id: 'settings', label: 'Settings', icon: <Settings size={18} /> },
   ];
@@ -94,7 +96,10 @@ export const AppShell: React.FC<Props> = ({
             <button
               key={item.id}
               type="button"
+              disabled={item.disabled}
+              title={item.disabled ? `${activeSubject} full bank building next` : undefined}
               className={`shell-nav-item ${isNavActive(item.id) ? 'is-active' : ''}`}
+              style={item.disabled ? { opacity: 0.42, cursor: 'not-allowed' } : undefined}
               onClick={() => onNavigate(item.id)}
             >
               {item.icon}
@@ -219,6 +224,8 @@ export const AppShell: React.FC<Props> = ({
         </button>
         <button
           type="button"
+          disabled={!isBuilt}
+          style={!isBuilt ? { opacity: 0.42 } : undefined}
           className={`mobile-nav-btn ${
             activeScreen === 'question-bank' || activeScreen === 'answer' || activeScreen === 'model-papers'
               ? 'is-active'
@@ -231,6 +238,8 @@ export const AppShell: React.FC<Props> = ({
         </button>
         <button
           type="button"
+          disabled={!isBuilt}
+          style={!isBuilt ? { opacity: 0.42 } : undefined}
           className={`mobile-nav-btn ${
             activeScreen === 'revision-desk' || activeScreen === 'reference-card' ? 'is-active' : ''
           }`}
@@ -241,6 +250,8 @@ export const AppShell: React.FC<Props> = ({
         </button>
         <button
           type="button"
+          disabled={!isBuilt}
+          style={!isBuilt ? { opacity: 0.42 } : undefined}
           className={`mobile-nav-btn ${
             activeScreen === 'my-preparation' || activeScreen === 'study-planner' ? 'is-active' : ''
           }`}

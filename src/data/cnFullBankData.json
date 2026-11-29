@@ -1,0 +1,2968 @@
+[
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "For n devices in a network, what is the number of cable links required for a mesh, ring, bus, and star topology?",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1a"
+    ],
+    "matchedTopic": "Topologies \u2014 cable links for n devices",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q1a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What kind of arithmetic is used to add data items in checksum calculation? What kind of error is undetectable by the checksum?",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1b"
+    ],
+    "matchedTopic": "Checksum",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q1b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Distinguish between a Bridge and Router.",
+    "co": "CO3",
+    "btl": "BTL1",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1c"
+    ],
+    "matchedTopic": "Bridge vs Router",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q1c"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "List the transport layer services.",
+    "co": "CO4",
+    "btl": "BTL1",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1d"
+    ],
+    "matchedTopic": "Transport layer services / elements",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2024 Q1d",
+      "CN_2025 Q1d",
+      "DCN_2024 Q5a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write the importance of POP3 protocol.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1e"
+    ],
+    "matchedTopic": "POP3 \u2014 importance",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q1e"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Describe bit stuffing with a neat example.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1f"
+    ],
+    "matchedTopic": "Bit stuffing",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q1f"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Illustrate with a neat diagram TCP/IP reference model.",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q2a"
+    ],
+    "matchedTopic": "TCP/IP reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q2a",
+      "DCN_2024 Q2b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 5,
+    "question": "Differentiate guided and unguided transmission media.",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q2b"
+    ],
+    "matchedTopic": "Transmission media \u2014 guided vs unguided",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q2b",
+      "DCN_2025 Q7b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain Go-Back-N algorithm with a neat diagram.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q3a"
+    ],
+    "matchedTopic": "Go-Back-N ARQ",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q3a",
+      "DCN_2024 Q3a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Describe how random access is achieved using CSMA technique.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q3b"
+    ],
+    "matchedTopic": "CSMA / CSMA-CD",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2024 Q3b",
+      "CN_2025 Q7b",
+      "DCN_2024 Q1f",
+      "DCN_2024 Q3b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Draw a subnet graph and develop the routing table using the distance vector routing algorithm. State the drawbacks of distance vector algorithm.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q4a"
+    ],
+    "matchedTopic": "Distance Vector Routing",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2024 Q4a",
+      "CN_2025 Q4a"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "2024, 2025 \u00b7 CIE-2 QB",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss about Border Gateway Routing protocol (BGP).",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q4b"
+    ],
+    "matchedTopic": "Border Gateway Protocol (BGP)",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q4b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "List out the various advanced socket system calls and write their syntax.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5a"
+    ],
+    "matchedTopic": "Socket system calls and socket programming",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Illustrate connection-less concurrent server process with help of flow chart and write syntax for system calls.",
+    "co": "CO4",
+    "btl": "BTL4",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5b"
+    ],
+    "matchedTopic": "Connection-less concurrent server",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss about Peer-to-Peer networks. Differentiate between POP3 and IMAP.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q6a"
+    ],
+    "matchedTopic": "Peer-to-Peer networks; POP3 vs IMAP",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q6a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare and contrast HTTP with FTP.",
+    "co": "CO5",
+    "btl": "BTL4",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q6b"
+    ],
+    "matchedTopic": "HTTP vs FTP",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q6b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "State the advantages of IPv6 over IPv4 protocol.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q7a"
+    ],
+    "matchedTopic": "IPv6 vs IPv4",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q7a",
+      "DCN_2024 Q4a",
+      "DCN_2025 Q1c",
+      "DCN_2025 Q7a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Describe the TCP sliding window algorithm for flow control.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2024"
+    ],
+    "rawCitations": [
+      "CN_2024 Q7b"
+    ],
+    "matchedTopic": "TCP sliding window \u2014 flow control",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q7b",
+      "DCN_2024 Q1b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Mention the advantages of a multipoint connection over a point-to-point connection.",
+    "co": "CO1",
+    "btl": "BTL1",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1a"
+    ],
+    "matchedTopic": "Multipoint vs point-to-point connection",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Distinguish between forward error correction versus error correction by retransmission.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1b"
+    ],
+    "matchedTopic": "Error correction \u2014 FEC vs retransmission",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1b",
+      "DCN_2025 Q3"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is a mask in IPv4 addressing? What is a default mask in IPv4 addressing?",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1c"
+    ],
+    "matchedTopic": "IPv4 addressing and mask",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1c"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "List out the elements of Transport layer.",
+    "co": "CO4",
+    "btl": "BTL1",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1d"
+    ],
+    "matchedTopic": "Transport layer services / elements",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1d",
+      "CN_2024 Q1d",
+      "DCN_2024 Q5a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Justify how DNS and IP address are related.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1e"
+    ],
+    "matchedTopic": "DNS and IP address",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1e",
+      "DCN_2024 Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "2025 \u00b7 CIE-2 QB",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Give two example computer applications for which connection-oriented service is appropriate.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1f"
+    ],
+    "matchedTopic": "Connection-oriented vs connectionless service",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1f",
+      "DCN_2025 Q4a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "What are two reasons for using layered protocols? What are the possible advantages and disadvantages of using layered protocols?",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q2a"
+    ],
+    "matchedTopic": "Layered protocols \u2014 why use them",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q2a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Examine OSI architecture in details with a neat diagram.",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q2b"
+    ],
+    "matchedTopic": "OSI reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q2b",
+      "DCN_2024 Q2b",
+      "DCN_2025 Q2"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "How long does a station S have to wait in the worst case before it can start transmitting its frame over a LAN that uses the Stop-and-Wait protocol?",
+    "co": "CO2",
+    "btl": "BTL3",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q3a"
+    ],
+    "matchedTopic": "Stop-and-Wait protocol",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q3a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Draw IEEE 802.3 frame format and explain.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q3b"
+    ],
+    "matchedTopic": "IEEE 802.3 frame format",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q3b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Describe Distance Vector Routing algorithm with an example.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q4a"
+    ],
+    "matchedTopic": "Distance Vector Routing",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q4a",
+      "CN_2024 Q4a"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "2024, 2025 \u00b7 CIE-2 QB",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Draw the structures of IPv4 header format and explain.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q4b"
+    ],
+    "matchedTopic": "IPv4 header format",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q4b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 5,
+    "question": "Explain the User Datagram Protocol (UDP) used in the transport layer with an example.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q5a"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b",
+      "DCN_2024 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Compare the TCP header and the UDP header. List the fields in the TCP header that are missing from UDP header. Give the reason for their absence.",
+    "co": "CO4",
+    "btl": "BTL3",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q5b"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q5b",
+      "CN_2025 Q5a",
+      "DCN_2024 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 5,
+    "question": "Describe the addressing system used by Simple Mail Transfer Protocol (SMTP).",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q6a"
+    ],
+    "matchedTopic": "SMTP addressing",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q6a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 7,
+    "question": "Illustrate WWW architecture.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q6b"
+    ],
+    "matchedTopic": "WWW architecture",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q6b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "G=1001 and suppose that D has the value 101110000. Use CRC and compute remainder.",
+    "co": "CO2",
+    "btl": "BTL3",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q7a"
+    ],
+    "matchedTopic": "CRC \u2014 numerical",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q7a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Describe CSMA/CD technique.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "CN_2025"
+    ],
+    "rawCitations": [
+      "CN_2025 Q7b"
+    ],
+    "matchedTopic": "CSMA / CSMA-CD",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q7b",
+      "CN_2024 Q3b",
+      "DCN_2024 Q1f",
+      "DCN_2024 Q3b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the applications of computer networks?",
+    "co": "CO1",
+    "btl": "BTL1",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q1a"
+    ],
+    "matchedTopic": "Connection-oriented vs connectionless service",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q1a",
+      "CN_2025 Q1f",
+      "DCN_2025 Q4a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025 \u00b7 DCN_2024 Q1a",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain the working of Sliding Window Protocol.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q1b"
+    ],
+    "matchedTopic": "TCP sliding window \u2014 flow control",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2024 Q1b",
+      "CN_2024 Q7b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024 \u00b7 DCN_2024 Q1b",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Define types of errors.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q1c"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q1c"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2024 Q1c",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is UDP? Give the applications of UDP.",
+    "co": "CO4",
+    "btl": "BTL1",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q1d"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q1d",
+      "CN_2025 Q5a",
+      "CN_2025 Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 DCN_2024 Q1d \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write short notes on Digital Signatures.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q1e"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q1e"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2024 Q1e",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "State the functions of CSMA.",
+    "co": "CO3",
+    "btl": "BTL1",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q1f"
+    ],
+    "matchedTopic": "CSMA / CSMA-CD",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q1f",
+      "CN_2024 Q3b",
+      "CN_2025 Q7b",
+      "DCN_2024 Q3b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 DCN_2024 Q1f \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the functionality of physical layer.",
+    "co": "CO1",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q2a"
+    ],
+    "matchedTopic": "TCP/IP reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2024 Q2a",
+      "CN_2024 Q2a",
+      "DCN_2024 Q2b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 DCN_2024 Q2a \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss the ISO-OSI and TCP/IP architecture.",
+    "co": "CO1",
+    "btl": "BTL4",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q2b"
+    ],
+    "matchedTopic": "TCP/IP reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2024 Q2b",
+      "CN_2024 Q2a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 DCN_2024 Q2b \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain Go-Back-N ARQ protocol with an example.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q3a"
+    ],
+    "matchedTopic": "Go-Back-N ARQ",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2024 Q3a",
+      "CN_2024 Q3a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024 \u00b7 DCN_2024 Q3a",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss the Pure Aloha and Slotted Aloha CSMA protocols.",
+    "co": "CO2",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q3b"
+    ],
+    "matchedTopic": "CSMA / CSMA-CD",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q3b",
+      "CN_2024 Q3b",
+      "CN_2025 Q7b",
+      "DCN_2024 Q1f"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 DCN_2024 Q3b \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare the IPv4 and IPv6 protocols in detail.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q4a"
+    ],
+    "matchedTopic": "IPv6 vs IPv4",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2024 Q4a",
+      "CN_2024 Q7a",
+      "DCN_2025 Q1c",
+      "DCN_2025 Q7a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024 \u00b7 DCN_2024 Q4a",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss in detail about shortest path routing algorithm.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q4b"
+    ],
+    "matchedTopic": "Distance Vector Routing",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q4b",
+      "CN_2024 Q4a",
+      "CN_2025 Q4a"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "2024, 2025 \u00b7 DCN_2024 Q4b \u00b7 CIE-2 QB",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "State the services offered by TCP to application layer.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q5a"
+    ],
+    "matchedTopic": "Transport layer services / elements",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q5a",
+      "CN_2024 Q1d",
+      "CN_2025 Q1d"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 DCN_2024 Q5a \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "What is Quality of Service? Explain different techniques for achieving good Quality of Service.",
+    "co": "CO4",
+    "btl": "BTL1",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q5b"
+    ],
+    "matchedTopic": "QoS \u2014 parameters and improvement techniques (NEW)",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q5b",
+      "DCN_2024 Q7b"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "DCN_2024 Q5b \u00b7 CIE-2 QB",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Give the structure of DNS resource record.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q6a"
+    ],
+    "matchedTopic": "DNS and IP address",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2024 Q6a",
+      "CN_2025 Q1e"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "2025 \u00b7 DCN_2024 Q6a \u00b7 CIE-2 QB",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain about RSA algorithm.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q6b"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q6b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2024 Q6b",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 8,
+    "question": "Explain leaky bucket algorithm and how it differs from token bucket.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q7a"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q7a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2024 Q7a",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 4,
+    "question": "Discuss about the parameters used to measure QoS in network layer.",
+    "co": "CO5",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2024"
+    ],
+    "rawCitations": [
+      "DCN_2024 Q7b"
+    ],
+    "matchedTopic": "QoS \u2014 parameters and improvement techniques (NEW)",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q7b",
+      "DCN_2024 Q5b"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "DCN_2024 Q7b \u00b7 CIE-2 QB",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "State the goals of networks.",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q1a"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q1a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2025 Q1a",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "List the services / functions of data link layer.",
+    "co": "CO2",
+    "btl": "BTL1",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q1b"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q1b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2025 Q1b",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What are the advantages of IPv6 over IPv4?",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q1c"
+    ],
+    "matchedTopic": "IPv6 vs IPv4",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2025 Q1c",
+      "CN_2024 Q7a",
+      "DCN_2024 Q4a",
+      "DCN_2025 Q7a"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024 \u00b7 DCN_2025 Q1c",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain about congestion window.",
+    "co": "CO4",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q1d"
+    ],
+    "matchedTopic": "Congestion control in TCP (NEW)",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q1d",
+      "DCN_2025 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "DCN_2025 Q1d \u00b7 CIE-2 QB",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Discuss RSA public key encryption algorithm.",
+    "co": "CO5",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q1e"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q1e"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2025 Q1e",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is tunneling?",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2025",
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q1f"
+    ],
+    "matchedTopic": "Tunnelling (NEW)",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q1f"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "DCN_2025 Q1f \u00b7 SEE Model Paper",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain in detail about 7 layers of ISO-OSI reference model in detail.",
+    "co": "CO1",
+    "btl": "BTL4",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q2"
+    ],
+    "matchedTopic": "OSI reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2025 Q2",
+      "CN_2025 Q2b",
+      "DCN_2024 Q2b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 DCN_2025 Q2 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Briefly explain about the various Error detection and Error correction techniques.",
+    "co": "CO2",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q3"
+    ],
+    "matchedTopic": "Error correction \u2014 FEC vs retransmission",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2025 Q3",
+      "CN_2025 Q1b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025 \u00b7 DCN_2025 Q3",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 4,
+    "question": "Discuss the differences between connection oriented and connectionless services.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q4a"
+    ],
+    "matchedTopic": "Connection-oriented vs connectionless service",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2025 Q4a",
+      "CN_2025 Q1f"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2025 \u00b7 DCN_2025 Q4a",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 8,
+    "question": "Explain shortest path routing algorithm with a suitable example for calculating the route. Also give its merits and demerits.",
+    "co": "CO3",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q4b"
+    ],
+    "matchedTopic": "Distance Vector Routing",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "DCN_2025 Q4b",
+      "CN_2024 Q4a",
+      "CN_2025 Q4a"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "2024, 2025 \u00b7 DCN_2025 Q4b \u00b7 CIE-2 QB",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Give the details of a congestion control algorithm in TCP and explain its working. What is a threshold in the algorithm?",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q5a"
+    ],
+    "matchedTopic": "Congestion control in TCP (NEW)",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q5a",
+      "DCN_2025 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "DCN_2025 Q5a \u00b7 CIE-2 QB",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Draw and discuss about the header format of TCP segment.",
+    "co": "CO4",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q5b"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "DCN_2025 Q5b",
+      "CN_2025 Q5a",
+      "CN_2025 Q5b",
+      "DCN_2024 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 DCN_2025 Q5b \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Write short notes on leaky bucket and token bucket algorithm.",
+    "co": "CO5",
+    "btl": "BTL4",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q6"
+    ],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": false,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q6"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "DCN_2025 Q6",
+    "predictionPct": 38
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare IPv4 and IPv6 in detail.",
+    "co": "CO5",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q7a"
+    ],
+    "matchedTopic": "IPv6 vs IPv4",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2025 Q7a",
+      "CN_2024 Q7a",
+      "DCN_2024 Q4a",
+      "DCN_2025 Q1c"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024 \u00b7 DCN_2025 Q7a",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain about the different transmission media.",
+    "co": "CO1",
+    "btl": "BTL3",
+    "sources": [
+      "DCN_2025"
+    ],
+    "rawCitations": [
+      "DCN_2025 Q7b"
+    ],
+    "matchedTopic": "Transmission media \u2014 guided vs unguided",
+    "tier": "LOW",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "DCN_2025 Q7b",
+      "CN_2024 Q2b"
+    ],
+    "inImp": false,
+    "inModelPaper": false,
+    "evidence": "2024 \u00b7 DCN_2025 Q7b",
+    "predictionPct": 32
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain the purpose of ICMP in computer networks.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ICMP \u2014 purpose, error and query messages (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "A host with IP 192.168.1.10 wants to send a packet to 192.168.1.20 but does not know its MAC. Write the steps of ARP request and reply exchange.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ARP / RARP / BOOTP / DHCP (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is data traffic?",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)",
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Data traffic (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Write a UDP socket system call to create a socket for DNS client. Mention the arguments",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5a"
+    ],
+    "matchedTopic": "Socket system calls and socket programming",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is the purpose of socket() system call?",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Socket shorts \u2014 port, bind, setsockopt, sockaddr (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit V",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Differentiate between sockaddr and sockaddr_in structures.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Socket shorts \u2014 port, bind, setsockopt, sockaddr (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the conceptual difference between \"Forwarding\" and \"Routing\" in the context of the network layer. Describe how a router uses a routing table to make forwarding decisions.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Forwarding vs Routing (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "CIE-2 QB",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare ARP, RARP, BOOTP, and DHCP with suitable examples.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)",
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ARP / RARP / BOOTP / DHCP (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare TCP and UDP with respect to reliability and applications.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)",
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b",
+      "DCN_2024 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss congestion control techniques used in TCP.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Congestion control in TCP (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q5a",
+      "DCN_2025 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "CIE-2 QB",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Demonstrate how DNS Resolution is done \u2013 Write steps to implement iterative and recursive resolution using sockets.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "DNS \u2014 working and resolution (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "CIE-2 QB",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Analyze DNS \u2013 Compare Iterative vs Recursive Resolution, Root Server, Authoritative Server. Analyze DNS caching and its issues.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "CIE-2 QB (Nov 2026)"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "DNS \u2014 working and resolution (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": false,
+    "evidence": "CIE-2 QB",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "List the layers of the OSI model.",
+    "co": "CO1",
+    "btl": "BTL1",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2025 Q2b"
+    ],
+    "matchedTopic": "OSI reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q2b",
+      "DCN_2024 Q2b",
+      "DCN_2025 Q2"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is framing in data link layer?",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain logical addressing",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2025 Q1c"
+    ],
+    "matchedTopic": "IPv4 addressing and mask",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q1c"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Differentiate TCP and UDP",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b",
+      "DCN_2024 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is Unicast Routing protocol",
+    "co": "CO4",
+    "btl": "BTL1",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2024 Q4a",
+      "CN_2025 Q4a"
+    ],
+    "matchedTopic": "Distance Vector Routing",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2024 Q4a",
+      "CN_2025 Q4a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "What is socket programming?",
+    "co": "CO6",
+    "btl": "BTL1",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5a"
+    ],
+    "matchedTopic": "Socket system calls and socket programming",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare OSI and TCP/IP protocol suites in detail.",
+    "co": "CO1",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2024 Q2a"
+    ],
+    "matchedTopic": "TCP/IP reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q2a",
+      "DCN_2024 Q2b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Analyze the significance of protocols and standards in networking.",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "A sender wants to transmit the data 1101011011 using the CRC method. The generator polynomial is 10011. Perform CRC encoding and determine the transmitted frame.  Show the division steps clearly.  At the receiver side, verify whether the received frame has errors or not.",
+    "co": "CO2",
+    "btl": "BTL3",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2025 Q7a"
+    ],
+    "matchedTopic": "CRC \u2014 numerical",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q7a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 4,
+    "question": "Explain tunneling and internetworking concepts",
+    "co": "CO3",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Tunnelling (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [
+      "DCN_2025 Q1f"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 8,
+    "question": "Analyze the functions of ICMP and IGMP protocols.",
+    "co": "CO4",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ICMP \u2014 purpose, error and query messages (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the services provided by the transport layer.",
+    "co": "CO5",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2024 Q1d",
+      "CN_2025 Q1d"
+    ],
+    "matchedTopic": "Transport layer services / elements",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2024 Q1d",
+      "CN_2025 Q1d",
+      "DCN_2024 Q5a"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Compare TCP and UDP protocols with suitable examples.",
+    "co": "CO5",
+    "btl": "BTL3",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b"
+    ],
+    "matchedTopic": "UDP and TCP vs UDP (headers)",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q5a",
+      "CN_2025 Q5b",
+      "DCN_2024 Q1d"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 62
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Discuss elementary and advanced socket system calls with syntax",
+    "co": "CO6",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5a"
+    ],
+    "matchedTopic": "Socket system calls and socket programming",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Illustrate client-server communication using socket programming.",
+    "co": "CO6",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5a"
+    ],
+    "matchedTopic": "Socket system calls and socket programming",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 12,
+    "question": "Explain multiplexing techniques: FDM, WDM, synchronous TDM, and statistical TDM with neat diagrams",
+    "co": "CO1",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-1"
+    ],
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit I",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain logical and physical addressing in brief",
+    "co": "CO1",
+    "btl": "BTL1",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit II",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Outline the services provided by the Data link layer.",
+    "co": "CO2",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Explain the purpose of ICMP.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ICMP \u2014 purpose, error and query messages (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "SAQ",
+    "marks": 2,
+    "question": "Show how setsockopt() is used to reuse address. Give example.",
+    "co": "CO6",
+    "btl": "BTL3",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Socket shorts \u2014 port, bind, setsockopt, sockaddr (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 8,
+    "question": "Illustrate the TCP/IP architecture and explain the role of each layer",
+    "co": "CO1",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "CN_2024 Q2a"
+    ],
+    "matchedTopic": "TCP/IP reference model",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q2a",
+      "DCN_2024 Q2b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit I",
+    "kind": "LAQ",
+    "marks": 4,
+    "question": "Evaluate the importance of layered tasks in network communication",
+    "co": "CO1",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": null,
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Analyze Pure ALOHA and Slotted ALOHA protocols.",
+    "co": "CO2",
+    "btl": "BTL3",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ALOHA \u2014 Pure and Slotted (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [
+      "DCN_2024 Q3b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit II",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain the operation of CSMA/CD and CSMA/CA protocols.",
+    "co": "CO2",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "CN_2024 Q3b",
+      "CN_2025 Q7b"
+    ],
+    "matchedTopic": "CSMA / CSMA-CD",
+    "tier": "HIGH",
+    "isNew": false,
+    "years": [
+      2024,
+      2025
+    ],
+    "papers": [
+      "CN_2024 Q3b",
+      "CN_2025 Q7b",
+      "DCN_2024 Q1f",
+      "DCN_2024 Q3b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2024, 2025 \u00b7 SEE Model Paper",
+    "predictionPct": 84
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain IPv4 header format with neat diagram. Explain fragmentation fields.",
+    "co": "CO3",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "CN_2025 Q4b"
+    ],
+    "matchedTopic": "IPv4 header format",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q4b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain IPv4 header format in detail with neat diagram",
+    "co": "CO3",
+    "btl": "BTL-3",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "CN_2025 Q4b"
+    ],
+    "matchedTopic": "IPv4 header format",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2025
+    ],
+    "papers": [
+      "CN_2025 Q4b"
+    ],
+    "inImp": false,
+    "inModelPaper": true,
+    "evidence": "2025 \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Analyze ICMP error reporting and query messages.",
+    "co": "CO4",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "ICMP \u2014 purpose, error and query messages (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain process-to-process delivery and TCP features.",
+    "co": "CO5",
+    "btl": "BTL-2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Process-to-process delivery and TCP features (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit IV",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain socket programming with client-server model.",
+    "co": "CO6",
+    "btl": "BTL4",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [
+      "CN_2024 Q5a"
+    ],
+    "matchedTopic": "Socket system calls and socket programming",
+    "tier": "MEDIUM",
+    "isNew": false,
+    "years": [
+      2024
+    ],
+    "papers": [
+      "CN_2024 Q5a"
+    ],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "2024 \u00b7 CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": 55
+  },
+  {
+    "unit": "Unit V",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Analyze Email system architecture and working.",
+    "co": "CO6",
+    "btl": "BTL2",
+    "sources": [
+      "SEE Model Paper SET-2"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Email system \u2014 architecture and working (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  },
+  {
+    "unit": "Unit III",
+    "kind": "LAQ",
+    "marks": 6,
+    "question": "Explain in brief the process of routing in computer networks. Define routing.",
+    "co": "CO3",
+    "btl": "\u2014",
+    "sources": [
+      "CN Analysis Bank"
+    ],
+    "rawCitations": [],
+    "matchedTopic": "Routing \u2014 process and definition (NEW)",
+    "tier": "LOW",
+    "isNew": true,
+    "years": [],
+    "papers": [],
+    "inImp": true,
+    "inModelPaper": true,
+    "evidence": "CIE-2 QB \u00b7 SEE Model Paper",
+    "predictionPct": null
+  }
+]
